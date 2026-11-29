@@ -34,17 +34,147 @@
         <div class="flex items-center gap-1.5">
           <label for="hubSelect" class="sr-only">Select Region</label>
           <select id="hubSelect" class="px-3 py-2 text-xs sm:text-sm font-semibold rounded-lg bg-slate-100 text-emerald-800 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 cursor-pointer">
-            <option value="wgv">World Golf Village, FL</option>
-            <option value="jax">Jacksonville, FL</option>
-            <option value="orl">Orlando, FL</option>
-            <option value="rc">Rancho Cucamonga, CA</option>
-            <option value="corona">Corona, CA</option>
-            <option value="hb">Huntington Beach, CA</option>
-            <option value="sb">Santa Barbara, CA</option>
-            <option value="sjc">San Juan Capistrano, CA</option>
-            <option value="ps">Palm Springs, CA</option>
-            <option value="lax">LAX / LA Westside, CA</option>
-            <option value="sd">San Diego County, CA</option>
+            <optgroup label="Florida">
+              <option value="wgv">St. Augustine / WGV, FL</option>
+              <option value="jax">Jacksonville, FL</option>
+              <option value="fll">Fort Lauderdale, FL</option>
+              <option value="gnv">Gainesville, FL</option>
+              <option value="mia">Miami / South FL</option>
+              <option value="orl">Orlando, FL</option>
+              <option value="pbc">Palm Beach, FL</option>
+              <option value="tpa">Tampa Bay, FL</option>
+            </optgroup>
+            <optgroup label="California">
+              <option value="fat">Fresno, CA</option>
+              <option value="ie">Inland Empire, CA</option>
+              <option value="lax">LA / Westside, CA</option>
+              <option value="mry">Monterey / Carmel, CA</option>
+              <option value="noc">Orange County - North, CA</option>
+              <option value="soc">Orange County - South, CA</option>
+              <option value="ps">Palm Springs, CA</option>
+              <option value="sd">San Diego County, CA</option>
+              <option value="sbp">San Luis Obispo, CA</option>
+              <option value="sb">Santa Barbara, CA</option>
+              <option value="sfo">SF / Bay Area, CA</option>
+              <option value="oxr">Ventura, CA</option>
+            </optgroup>
+            <optgroup label="Arizona">
+              <option value="phx">Phoenix / Scottsdale, AZ</option>
+              <option value="sdx">Sedona, AZ</option>
+              <option value="tus">Tucson, AZ</option>
+            </optgroup>
+            <optgroup label="Texas">
+              <option value="ama">Amarillo, TX</option>
+              <option value="aus">Austin, TX</option>
+              <option value="dfw">Dallas / Fort Worth, TX</option>
+              <option value="elp">El Paso, TX</option>
+              <option value="hou">Houston, TX</option>
+              <option value="lbb">Lubbock, TX</option>
+              <option value="sat">San Antonio, TX</option>
+            </optgroup>
+            <optgroup label="Colorado">
+              <option value="ase">Aspen / Mountain, CO</option>
+              <option value="den">Denver / Front Range, CO</option>
+            </optgroup>
+            <optgroup label="Connecticut">
+              <option value="bdl">Hartford / Cromwell, CT</option>
+            </optgroup>
+            <optgroup label="Georgia">
+              <option value="atl">Atlanta, GA</option>
+              <option value="aug">Augusta, GA</option>
+              <option value="sav">Savannah / Coastal GA</option>
+            </optgroup>
+            <optgroup label="Hawaii">
+              <option value="lih">Kauai, HI</option>
+              <option value="ogg">Maui, HI</option>
+              <option value="hnl">Oahu / Honolulu, HI</option>
+            </optgroup>
+            <optgroup label="Idaho">
+              <option value="boi">Boise, ID</option>
+              <option value="coe">Coeur d&apos;Alene, ID</option>
+            </optgroup>
+            <optgroup label="Illinois">
+              <option value="ord">Chicago, IL</option>
+              <option value="mli">Quad Cities, IL / IA</option>
+            </optgroup>
+            <optgroup label="Kentucky">
+              <option value="sdf">Louisville, KY</option>
+            </optgroup>
+            <optgroup label="Louisiana">
+              <option value="msy">New Orleans / Baton Rouge, LA</option>
+            </optgroup>
+            <optgroup label="Maryland">
+              <option value="bwi">Baltimore &amp; Montgomery Co., MD</option>
+              <option value="oce">Ocean City, MD</option>
+            </optgroup>
+            <optgroup label="Massachusetts">
+              <option value="bos">Boston Metro, MA</option>
+              <option value="pym">Cape Cod &amp; Plymouth, MA</option>
+            </optgroup>
+            <optgroup label="Michigan">
+              <option value="dtw">Detroit Metro, MI</option>
+              <option value="tvc">Northern Michigan (Arcadia)</option>
+            </optgroup>
+            <optgroup label="Minnesota">
+              <option value="msp">Minneapolis / St. Paul, MN</option>
+              <option value="brd">Northern MN / Giants Ridge</option>
+            </optgroup>
+            <optgroup label="Missouri">
+              <option value="mci">Kansas City, MO</option>
+              <option value="stl">St. Louis, MO</option>
+            </optgroup>
+            <optgroup label="Nevada">
+              <option value="las">Las Vegas, NV</option>
+              <option value="mes">Mesquite, NV</option>
+              <option value="rno">Reno / Lake Tahoe, NV</option>
+            </optgroup>
+            <optgroup label="New Mexico">
+              <option value="abq">Albuquerque / Santa Fe, NM</option>
+            </optgroup>
+            <optgroup label="New York">
+              <option value="nyc">NYC &amp; Long Island, NY</option>
+              <option value="alb">Saratoga Springs / Upstate, NY</option>
+            </optgroup>
+            <optgroup label="North Carolina">
+              <option value="avl">Asheville / Arden, NC</option>
+              <option value="clt">Charlotte, NC</option>
+              <option value="gso">Greensboro / Triad, NC</option>
+              <option value="sop">Pinehurst / Sandhills, NC</option>
+              <option value="rdu">Raleigh / Durham, NC</option>
+            </optgroup>
+            <optgroup label="Ohio">
+              <option value="cvg">Cincinnati, OH</option>
+              <option value="cle">Cleveland Metroparks, OH</option>
+              <option value="cmh">Columbus, OH</option>
+            </optgroup>
+            <optgroup label="Oregon">
+              <option value="bdn">Bandon, OR</option>
+              <option value="pdx">Portland, OR</option>
+            </optgroup>
+            <optgroup label="Pennsylvania">
+              <option value="phl">Philadelphia, PA</option>
+              <option value="pit">Pittsburgh, PA</option>
+            </optgroup>
+            <optgroup label="South Carolina">
+              <option value="chs">Charleston / Hilton Head, SC</option>
+              <option value="myr">Myrtle Beach, SC</option>
+            </optgroup>
+            <optgroup label="Tennessee">
+              <option value="mem">Memphis, TN</option>
+              <option value="bna">Nashville, TN</option>
+            </optgroup>
+            <optgroup label="Utah">
+              <option value="slc">Salt Lake City, UT</option>
+              <option value="sgu">St. George, UT</option>
+            </optgroup>
+            <optgroup label="Washington">
+              <option value="sea">Seattle / Tacoma, WA</option>
+              <option value="geg">Spokane, WA</option>
+            </optgroup>
+            <optgroup label="Wisconsin">
+              <option value="grb">Great Lakes, WI</option>
+              <option value="mke">Milwaukee / Kohler, WI</option>
+            </optgroup>
           </select>
         </div>
 
@@ -89,7 +219,7 @@
             Northeast Florida · 14-Day Tee Time Pool
           </span>
           <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Find the Best Walking &amp; Cart Green Fees</h2>
-          <p class="text-xs sm:text-sm text-emerald-50/90">Compare local tee times within 50 miles across GolfNow, Course Direct, Supreme Golf, and RapidTee.</p>
+          <p class="text-xs sm:text-sm text-emerald-50/90">Compare local tee times within 100 miles across GolfNow, Course Direct, Supreme Golf, and RapidTee.</p>
         </div>
       </div>
       <div class="hidden sm:flex absolute right-4 bottom-4 w-36 h-24 rounded-xl overflow-hidden border-2 border-white/80 shadow-lg">
@@ -145,18 +275,18 @@
           </div>
         </div>
 
-        <!-- Radius Slider (up to 50 mi) -->
+        <!-- Radius Slider (up to 100 mi) -->
         <div>
           <div class="flex items-center justify-between mb-1.5">
             <label for="radiusSlider" class="text-xs font-semibold text-slate-700">Radius</label>
             <span id="radiusValue" class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md">25 mi</span>
           </div>
-          <input id="radiusSlider" type="range" min="3" max="50" step="1" value="25" class="w-full cursor-pointer mt-2" />
+          <input id="radiusSlider" type="range" min="3" max="100" step="1" value="25" class="w-full cursor-pointer mt-2" />
           <div class="flex justify-between text-[11px] text-slate-400 mt-1">
             <span>3 mi</span>
-            <span>15 mi</span>
-            <span>30 mi</span>
+            <span>25 mi</span>
             <span>50 mi</span>
+            <span>100 mi</span>
           </div>
         </div>
 
@@ -304,83 +434,89 @@
 
   <script>
     const HUBS = {
-      wgv: {
-        id: 'wgv',
-        name: 'World Golf Village, FL',
-        zip: '32092',
-        label: 'WGV, FL',
-        subtitle: 'World Golf Village, FL (32092) · 14-day multi-site & walking/cart comparison'
-      },
-      jax: {
-        id: 'jax',
-        name: 'Jacksonville, FL',
-        zip: '32202',
-        label: 'Jacksonville, FL',
-        subtitle: 'Jacksonville, FL (32202) · 14-day multi-site & walking/cart comparison'
-      },
-      corona: {
-        id: 'corona',
-        name: 'Corona, CA',
-        zip: '92882',
-        label: 'Corona, CA',
-        subtitle: 'Corona, CA (92882) · 14-day multi-site & walking/cart comparison'
-      },
-      hb: {
-        id: 'hb',
-        name: 'Huntington Beach, CA',
-        zip: '92648',
-        label: 'Huntington Beach, CA',
-        subtitle: 'Huntington Beach, CA (92648) · 14-day multi-site & walking/cart comparison'
-      },
-      sb: {
-        id: 'sb',
-        name: 'Santa Barbara, CA',
-        zip: '93101',
-        label: 'Santa Barbara, CA',
-        subtitle: 'Santa Barbara, CA (93101) · 14-day multi-site & walking/cart comparison'
-      },
-      sjc: {
-        id: 'sjc',
-        name: 'San Juan Capistrano, CA',
-        zip: '92675',
-        label: 'San Juan Capistrano, CA',
-        subtitle: 'San Juan Capistrano, CA (92675) · 14-day multi-site & walking/cart comparison'
-      },
-      rc: {
-        id: 'rc',
-        name: 'Rancho Cucamonga, CA',
-        zip: '91730',
-        label: 'Rancho Cucamonga, CA',
-        subtitle: 'Rancho Cucamonga, CA (91730) · 14-day multi-site & walking/cart comparison'
-      },
-      sd: {
-        id: 'sd',
-        name: 'San Diego County, CA',
-        zip: '92101',
-        label: 'San Diego County, CA',
-        subtitle: 'San Diego County, CA (92101) · 14-day multi-site & walking/cart comparison'
-      },
-      lax: {
-        id: 'lax',
-        name: 'LAX / LA Westside, CA',
-        zip: '90045',
-        label: 'LAX / LA Westside, CA',
-        subtitle: 'LAX / LA Westside, CA (90045) · 14-day multi-site & walking/cart comparison'
-      },
-      ps: {
-        id: 'ps',
-        name: 'Palm Springs, CA',
-        zip: '92262',
-        label: 'Palm Springs, CA',
-        subtitle: 'Palm Springs, CA (92262) · 14-day multi-site & walking/cart comparison'
-      },
-      orl: {
-        id: 'orl',
-        name: 'Orlando, FL',
-        zip: '32801',
-        label: 'Orlando, FL',
-        subtitle: 'Orlando, FL (32801) · 14-day multi-site & walking/cart comparison'
-      }
+      wgv: { id: 'wgv', name: 'St. Augustine / WGV, FL', zip: '32092', label: 'WGV / St. Augustine', subtitle: 'St. Augustine & World Golf Village, FL (32092) · 14-day multi-site & walking/cart comparison' },
+      jax: { id: 'jax', name: 'Jacksonville, FL', zip: '32202', label: 'Jacksonville, FL', subtitle: 'Jacksonville, FL (32202) · 14-day multi-site & walking/cart comparison' },
+      orl: { id: 'orl', name: 'Orlando, FL', zip: '32801', label: 'Orlando, FL', subtitle: 'Orlando, FL (32801) · 14-day multi-site & walking/cart comparison' },
+      tpa: { id: 'tpa', name: 'Tampa Bay, FL', zip: '33602', label: 'Tampa Bay, FL', subtitle: 'Tampa & St. Petersburg, FL (33602) · 14-day multi-site & walking/cart comparison' },
+      pbc: { id: 'pbc', name: 'Palm Beach, FL', zip: '33401', label: 'Palm Beach, FL', subtitle: 'West Palm Beach & Boca Raton, FL (33401) · 14-day multi-site & walking/cart comparison' },
+      gnv: { id: 'gnv', name: 'Gainesville, FL', zip: '32601', label: 'Gainesville, FL', subtitle: 'Gainesville & Alachua County, FL (32601) · 14-day multi-site & walking/cart comparison' },
+      fll: { id: 'fll', name: 'Fort Lauderdale, FL', zip: '33301', label: 'Fort Lauderdale, FL', subtitle: 'Fort Lauderdale & Broward County, FL (33301) · 14-day multi-site & walking/cart comparison' },
+      mia: { id: 'mia', name: 'Miami / South FL', zip: '33131', label: 'Miami / South FL', subtitle: 'Miami & Key Biscayne, FL (33131) · 14-day multi-site & walking/cart comparison' },
+      atl: { id: 'atl', name: 'Atlanta, GA', zip: '30303', label: 'Atlanta, GA', subtitle: 'Metro Atlanta, GA (30303) · 14-day multi-site & walking/cart comparison' },
+      sav: { id: 'sav', name: 'Savannah / Coastal GA', zip: '31401', label: 'Savannah / Coastal GA', subtitle: 'Savannah & Jekyll Island, GA (31401) · 14-day multi-site & walking/cart comparison' },
+      aug: { id: 'aug', name: 'Augusta, GA', zip: '30901', label: 'Augusta, GA', subtitle: 'Augusta & Evans, GA (30901) · 14-day multi-site & walking/cart comparison' },
+      phx: { id: 'phx', name: 'Phoenix / Scottsdale, AZ', zip: '85251', label: 'Phoenix / Scottsdale, AZ', subtitle: 'Phoenix & Scottsdale, AZ (85251) · 14-day multi-site & walking/cart comparison' },
+      tus: { id: 'tus', name: 'Tucson, AZ', zip: '85701', label: 'Tucson, AZ', subtitle: 'Tucson, AZ (85701) · 14-day multi-site & walking/cart comparison' },
+      ie:  { id: 'ie',  name: 'Inland Empire, CA', zip: '91730', label: 'Inland Empire, CA', subtitle: 'Rancho Cucamonga, Corona & Riverside, CA · 14-day multi-site & walking/cart comparison' },
+      noc: { id: 'noc', name: 'Orange County - North, CA', zip: '92648', label: 'Orange County - North, CA', subtitle: 'Huntington Beach, Costa Mesa & Fountain Valley, CA · 14-day multi-site & walking/cart comparison' },
+      soc: { id: 'soc', name: 'Orange County - South, CA', zip: '92675', label: 'Orange County - South, CA', subtitle: 'San Juan Capistrano, San Clemente & Mission Viejo, CA · 14-day multi-site & walking/cart comparison' },
+      lax: { id: 'lax', name: 'LA / Westside, CA', zip: '90045', label: 'LA / Westside, CA', subtitle: 'LAX, Venice, Westside & South Bay, CA · 14-day multi-site & walking/cart comparison' },
+      sd:  { id: 'sd',  name: 'San Diego County, CA', zip: '92101', label: 'San Diego County, CA', subtitle: 'San Diego, La Jolla & North County, CA · 14-day multi-site & walking/cart comparison' },
+      ps:  { id: 'ps',  name: 'Palm Springs, CA', zip: '92262', label: 'Palm Springs, CA', subtitle: 'Palm Springs & Coachella Valley, CA · 14-day multi-site & walking/cart comparison' },
+      sb:  { id: 'sb',  name: 'Santa Barbara, CA', zip: '93101', label: 'Santa Barbara, CA', subtitle: 'Santa Barbara & Goleta, CA · 14-day multi-site & walking/cart comparison' },
+      mry: { id: 'mry', name: 'Monterey / Carmel, CA', zip: '93940', label: 'Monterey / Carmel, CA', subtitle: 'Monterey & Pacific Grove, CA · 14-day multi-site & walking/cart comparison' },
+      sfo: { id: 'sfo', name: 'SF / Bay Area, CA', zip: '94102', label: 'SF / Bay Area, CA', subtitle: 'San Francisco & East Bay, CA · 14-day multi-site & walking/cart comparison' },
+      las: { id: 'las', name: 'Las Vegas, NV', zip: '89109', label: 'Las Vegas, NV', subtitle: 'Las Vegas & Henderson, NV · 14-day multi-site & walking/cart comparison' },
+      mes: { id: 'mes', name: 'Mesquite, NV', zip: '89027', label: 'Mesquite, NV', subtitle: 'Mesquite & Virgin River Valley, NV · 14-day multi-site & walking/cart comparison' },
+      rno: { id: 'rno', name: 'Reno / Lake Tahoe, NV', zip: '89501', label: 'Reno / Tahoe, NV', subtitle: 'Reno, Sparks & Lake Tahoe, NV · 14-day multi-site & walking/cart comparison' },
+      den: { id: 'den', name: 'Denver / Front Range, CO', zip: '80202', label: 'Denver, CO', subtitle: 'Denver & Golden, CO · 14-day multi-site & walking/cart comparison' },
+      ase: { id: 'ase', name: 'Aspen / Mountain, CO', zip: '81611', label: 'Aspen, CO', subtitle: 'Aspen & Snowmass, CO · 14-day multi-site & walking/cart comparison' },
+      slc: { id: 'slc', name: 'Salt Lake City, UT', zip: '84101', label: 'Salt Lake City, UT', subtitle: 'Salt Lake Valley & Wasatch Back, UT · 14-day multi-site & walking/cart comparison' },
+      sgu: { id: 'sgu', name: 'St. George, UT', zip: '84770', label: 'St. George, UT', subtitle: 'St. George & Hurricane, UT · 14-day multi-site & walking/cart comparison' },
+      myr: { id: 'myr', name: 'Myrtle Beach, SC', zip: '29577', label: 'Myrtle Beach, SC', subtitle: 'Myrtle Beach & Pawleys Island, SC · 14-day multi-site & walking/cart comparison' },
+      chs: { id: 'chs', name: 'Charleston / Hilton Head, SC', zip: '29401', label: 'Charleston / HHI, SC', subtitle: 'Charleston & Hilton Head Island, SC · 14-day multi-site & walking/cart comparison' },
+      sop: { id: 'sop', name: 'Pinehurst / Sandhills, NC', zip: '28374', label: 'Pinehurst, NC', subtitle: 'Pinehurst & Sandhills, NC · 14-day multi-site & walking/cart comparison' },
+      rdu: { id: 'rdu', name: 'Raleigh / Durham, NC', zip: '27601', label: 'Raleigh / Durham, NC', subtitle: 'Raleigh, Durham & Triangle, NC · 14-day multi-site & walking/cart comparison' },
+      bna: { id: 'bna', name: 'Nashville, TN', zip: '37201', label: 'Nashville, TN', subtitle: 'Nashville & Middle Tennessee · 14-day multi-site & walking/cart comparison' },
+      msy: { id: 'msy', name: 'New Orleans / Baton Rouge, LA', zip: '70112', label: 'New Orleans / LA', subtitle: 'New Orleans & Baton Rouge, LA · 14-day multi-site & walking/cart comparison' },
+      aus: { id: 'aus', name: 'Austin, TX', zip: '78701', label: 'Austin, TX', subtitle: 'Austin & Hill Country, TX · 14-day multi-site & walking/cart comparison' },
+      hou: { id: 'hou', name: 'Houston, TX', zip: '77002', label: 'Houston, TX', subtitle: 'Greater Houston, TX · 14-day multi-site & walking/cart comparison' },
+      dfw: { id: 'dfw', name: 'Dallas / Fort Worth, TX', zip: '75201', label: 'Dallas / Fort Worth, TX', subtitle: 'Dallas, Fort Worth & Metroplex, TX · 14-day multi-site & walking/cart comparison' },
+      sat: { id: 'sat', name: 'San Antonio, TX', zip: '78205', label: 'San Antonio, TX', subtitle: 'San Antonio & Alamo City Golf Trail, TX · 14-day multi-site & walking/cart comparison' },
+      lbb: { id: 'lbb', name: 'Lubbock, TX', zip: '79401', label: 'Lubbock, TX', subtitle: 'Lubbock & South Plains, TX · 14-day multi-site & walking/cart comparison' },
+      ama: { id: 'ama', name: 'Amarillo, TX', zip: '79101', label: 'Amarillo, TX', subtitle: 'Amarillo & Texas Panhandle, TX · 14-day multi-site & walking/cart comparison' },
+      elp: { id: 'elp', name: 'El Paso, TX', zip: '79901', label: 'El Paso, TX', subtitle: 'El Paso & Borderland, TX · 14-day multi-site & walking/cart comparison' },
+      abq: { id: 'abq', name: 'Albuquerque / Santa Fe, NM', zip: '87102', label: 'Albuquerque / NM', subtitle: 'Albuquerque & Sandia Park, NM · 14-day multi-site & walking/cart comparison' },
+      pdx: { id: 'pdx', name: 'Portland, OR', zip: '97204', label: 'Portland, OR', subtitle: 'Portland & Willamette Valley, OR · 14-day multi-site & walking/cart comparison' },
+      sea: { id: 'sea', name: 'Seattle / Tacoma, WA', zip: '98101', label: 'Seattle / Tacoma, WA', subtitle: 'Seattle, Tacoma & Puget Sound, WA · 14-day multi-site & walking/cart comparison' },
+      dtw: { id: 'dtw', name: 'Detroit Metro, MI', zip: '48226', label: 'Detroit Metro, MI', subtitle: 'Metro Detroit & Ann Arbor, MI · 14-day multi-site & walking/cart comparison' },
+      tvc: { id: 'tvc', name: 'Northern Michigan', zip: '49684', label: 'Northern Michigan', subtitle: 'Arcadia & Traverse City, MI · 14-day multi-site & walking/cart comparison' },
+      mke: { id: 'mke', name: 'Milwaukee / Kohler, WI', zip: '53202', label: 'Milwaukee / WI', subtitle: 'Milwaukee, Erin Hills & Kohler, WI · 14-day multi-site & walking/cart comparison' },
+      bos: { id: 'bos', name: 'Boston Metro, MA', zip: '02108', label: 'Boston, MA', subtitle: 'Boston Municipal & Metro Golf, MA · 14-day multi-site & walking/cart comparison' },
+      pym: { id: 'pym', name: 'Cape Cod & Plymouth, MA', zip: '02360', label: 'Cape Cod / Plymouth, MA', subtitle: 'Plymouth & Cape Cod, MA · 14-day multi-site & walking/cart comparison' },
+      nyc: { id: 'nyc', name: 'NYC & Long Island, NY', zip: '10001', label: 'NYC / Long Island, NY', subtitle: 'NYC Parks & Bethpage State Park, NY · 14-day multi-site & walking/cart comparison' },
+      alb: { id: 'alb', name: 'Saratoga Springs / Upstate, NY', zip: '12866', label: 'Saratoga / Upstate, NY', subtitle: 'Saratoga Springs & Capital Region, NY · 14-day multi-site & walking/cart comparison' },
+      bwi: { id: 'bwi', name: 'Baltimore & Montgomery Co., MD', zip: '21201', label: 'Baltimore / DC Suburbs, MD', subtitle: 'Baltimore County & MCG Golf, MD · 14-day multi-site & walking/cart comparison' },
+      oce: { id: 'oce', name: 'Ocean City, MD', zip: '21811', label: 'Ocean City, MD', subtitle: 'Ocean City & Berlin Coastal Links, MD · 14-day multi-site & walking/cart comparison' },
+      cle: { id: 'cle', name: 'Cleveland Metroparks, OH', zip: '44114', label: 'Cleveland, OH', subtitle: 'Cleveland Metroparks & Northeast Ohio · 14-day multi-site & walking/cart comparison' },
+      cmh: { id: 'cmh', name: 'Columbus, OH', zip: '43215', label: 'Columbus, OH', subtitle: 'Columbus Recreation & Parks, OH · 14-day multi-site & walking/cart comparison' },
+      msp: { id: 'msp', name: 'Minneapolis / St. Paul, MN', zip: '55401', label: 'Twin Cities, MN', subtitle: 'Minneapolis, Edina & St. Paul, MN · 14-day multi-site & walking/cart comparison' },
+      brd: { id: 'brd', name: 'Northern MN / Giants Ridge', zip: '55708', label: 'Giants Ridge / Brainerd, MN', subtitle: 'Giants Ridge & Northern Minnesota · 14-day multi-site & walking/cart comparison' },
+      hnl: { id: 'hnl', name: 'Oahu / Honolulu, HI', zip: '96815', label: 'Oahu / Honolulu, HI', subtitle: 'Honolulu Municipal & Oahu Resorts, HI · 14-day multi-site & walking/cart comparison' },
+      ogg: { id: 'ogg', name: 'Maui, HI', zip: '96753', label: 'Maui, HI', subtitle: 'Wailea, Wailuku & Maui, HI · 14-day multi-site & walking/cart comparison' },
+      lih: { id: 'lih', name: 'Kauai, HI', zip: '96766', label: 'Kauai, HI', subtitle: 'Wailua & Kauai Coast, HI · 14-day multi-site & walking/cart comparison' },
+      clt: { id: 'clt', name: 'Charlotte, NC', zip: '28202', label: 'Charlotte, NC', subtitle: 'Charlotte & Mecklenburg County, NC · 14-day multi-site & walking/cart comparison' },
+      avl: { id: 'avl', name: 'Asheville / Arden, NC', zip: '28801', label: 'Asheville, NC', subtitle: 'Asheville, Arden & Blue Ridge, NC · 14-day multi-site & walking/cart comparison' },
+      gso: { id: 'gso', name: 'Greensboro / Triad, NC', zip: '27401', label: 'Greensboro, NC', subtitle: 'Greensboro, Sedgefield & Triad, NC · 14-day multi-site & walking/cart comparison' },
+      mem: { id: 'mem', name: 'Memphis, TN', zip: '38103', label: 'Memphis, TN', subtitle: 'Memphis Public Links & Mid-South, TN · 14-day multi-site & walking/cart comparison' },
+      phl: { id: 'phl', name: 'Philadelphia, PA', zip: '19102', label: 'Philadelphia, PA', subtitle: 'Philadelphia & Main Line, PA · 14-day multi-site & walking/cart comparison' },
+      ord: { id: 'ord', name: 'Chicago, IL', zip: '60601', label: 'Chicago, IL', subtitle: 'Chicago Park District & Lemont, IL · 14-day multi-site & walking/cart comparison' },
+      mli: { id: 'mli', name: 'Quad Cities, IL / IA', zip: '61282', label: 'Quad Cities, IL/IA', subtitle: 'Silvis, Moline & Bettendorf, IL/IA · 14-day multi-site & walking/cart comparison' },
+      stl: { id: 'stl', name: 'St. Louis, MO', zip: '63101', label: 'St. Louis, MO', subtitle: 'St. Louis & Metro East, MO/IL · 14-day multi-site & walking/cart comparison' },
+      bdl: { id: 'bdl', name: 'Hartford / Cromwell, CT', zip: '06103', label: 'Hartford, CT', subtitle: 'Hartford & Cromwell, CT · 14-day multi-site & walking/cart comparison' },
+      sdf: { id: 'sdf', name: 'Louisville, KY', zip: '40202', label: 'Louisville, KY', subtitle: 'Louisville Metro Parks & Kentuckiana, KY · 14-day multi-site & walking/cart comparison' },
+      sdx: { id: 'sdx', name: 'Sedona, AZ', zip: '86336', label: 'Sedona, AZ', subtitle: 'Sedona & Red Rock Country, AZ · 14-day multi-site & walking/cart comparison' },
+      mci: { id: 'mci', name: 'Kansas City, MO', zip: '64106', label: 'Kansas City, MO', subtitle: 'Kansas City Metro, MO/KS · 14-day multi-site & walking/cart comparison' },
+      cvg: { id: 'cvg', name: 'Cincinnati, OH', zip: '45202', label: 'Cincinnati, OH', subtitle: 'Cincinnati Recreation & Tri-State, OH · 14-day multi-site & walking/cart comparison' },
+      bdn: { id: 'bdn', name: 'Bandon, OR', zip: '97411', label: 'Bandon, OR', subtitle: 'Bandon Dunes & Southern Oregon Coast · 14-day multi-site & walking/cart comparison' },
+      geg: { id: 'geg', name: 'Spokane, WA', zip: '99201', label: 'Spokane, WA', subtitle: 'Spokane City & Inland Northwest, WA · 14-day multi-site & walking/cart comparison' },
+      boi: { id: 'boi', name: 'Boise, ID', zip: '83702', label: 'Boise, ID', subtitle: 'Boise & Treasure Valley, ID · 14-day multi-site & walking/cart comparison' },
+      coe: { id: 'coe', name: "Coeur d'Alene, ID", zip: '83814', label: "Coeur d'Alene, ID", subtitle: "Coeur d'Alene & North Idaho · 14-day multi-site & walking/cart comparison" },
+      pit: { id: 'pit', name: 'Pittsburgh, PA', zip: '15222', label: 'Pittsburgh, PA', subtitle: 'Pittsburgh, Allegheny County & Western PA · 14-day multi-site & walking/cart comparison' },
+      grb: { id: 'grb', name: 'Great Lakes, WI', zip: '54211', label: 'Great Lakes, WI', subtitle: 'Door County, Sheboygan & Lake Michigan, WI · 14-day multi-site & walking/cart comparison' },
+      fat: { id: 'fat', name: 'Fresno, CA', zip: '93721', label: 'Fresno, CA', subtitle: 'Fresno & Central Valley, CA · 14-day multi-site & walking/cart comparison' },
+      sbp: { id: 'sbp', name: 'San Luis Obispo, CA', zip: '93401', label: 'San Luis Obispo, CA', subtitle: 'SLO, Morro Bay & Central Coast, CA · 14-day multi-site & walking/cart comparison' },
+      oxr: { id: 'oxr', name: 'Ventura, CA', zip: '93001', label: 'Ventura, CA', subtitle: 'Ventura, Oxnard & Moorpark, CA · 14-day multi-site & walking/cart comparison' }
     };
 
     // Rolling 14-day calendar starting from today's local date
@@ -538,7 +674,7 @@
 
       // --- CORONA, CA ---
       {
-        id: 'cresta-verde', hub: 'corona', name: 'Cresta Verde Golf Course', city: 'Corona, CA', distance: 2.5, rating: 3.8,
+        id: 'cresta-verde', hub: 'ie', name: 'Cresta Verde Golf Course', city: 'Corona, CA', distance: 2.5, rating: 3.8,
         peakCart: 51.99, cartRange: '$40.99–$51.99 (GolfNow)', walkPrice: null, walkPolicy: 'Call (951) 737-2255 for walk rate', twilightPrice: 40.99,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/course-directory/us/ca/15529-corona' }],
         slots: [
@@ -547,7 +683,7 @@
         ]
       },
       {
-        id: 'dos-lagos', hub: 'corona', name: 'Dos Lagos Golf Course', city: 'Corona, CA', distance: 4.8, rating: 4.2,
+        id: 'dos-lagos', hub: 'ie', name: 'Dos Lagos Golf Course', city: 'Corona, CA', distance: 4.8, rating: 4.2,
         peakCart: 45.99, cartRange: '$42.99–$45.99 (GolfNow)', walkPrice: null, walkPolicy: 'Cart included on GolfNow', twilightPrice: 42.99,
         links: [
           { source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/3510-dos-lagos-golf-course/search' },
@@ -559,7 +695,7 @@
         ]
       },
       {
-        id: 'eagle-glen', hub: 'corona', name: 'Eagle Glen Golf Club', city: 'Corona, CA', distance: 5.5, rating: 4.3,
+        id: 'eagle-glen', hub: 'ie', name: 'Eagle Glen Golf Club', city: 'Corona, CA', distance: 5.5, rating: 4.3,
         peakCart: 57.99, cartRange: '$47.99–$57.99 (GolfNow)', walkPrice: null, walkPolicy: 'Call (951) 272-4653 for walk policy', twilightPrice: 47.99,
         links: [
           { source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/350-eagle-glen-golf-club/search' },
@@ -571,7 +707,7 @@
         ]
       },
       {
-        id: 'green-river', hub: 'corona', name: 'Green River Golf Club', city: 'Corona, CA', distance: 6.2, rating: 3.9,
+        id: 'green-river', hub: 'ie', name: 'Green River Golf Club', city: 'Corona, CA', distance: 6.2, rating: 3.9,
         peakCart: 74.48, cartRange: '$41–$74.48 (Course / GolfPass)', walkPrice: 27, walkPolicy: 'Walking published ($20–$27)', twilightPrice: 43,
         links: [
           { source: 'Course Direct', url: 'https://playgreenriver.com/rates/' },
@@ -583,7 +719,7 @@
         ]
       },
       {
-        id: 'goose-creek', hub: 'corona', name: 'Goose Creek Golf Club', city: 'Mira Loma, CA', distance: 9.5, rating: 4.5,
+        id: 'goose-creek', hub: 'ie', name: 'Goose Creek Golf Club', city: 'Mira Loma, CA', distance: 9.5, rating: 4.5,
         peakCart: 55, cartRange: 'Cart fee +$6 (Twilight $39)', walkPrice: 33, walkPolicy: 'Walking published (Twilight $33)', twilightPrice: 39,
         links: [{ source: 'Course Direct', url: 'https://goosecreekgc.com/rates/' }],
         slots: [
@@ -591,7 +727,7 @@
         ]
       },
       {
-        id: 'oak-quarry', hub: 'corona', name: 'Oak Quarry Golf Club', city: 'Riverside, CA', distance: 15.0, rating: 4.4,
+        id: 'oak-quarry', hub: 'ie', name: 'Oak Quarry Golf Club', city: 'Riverside, CA', distance: 15.0, rating: 4.4,
         peakCart: 115, cartRange: 'Call (951) 685-1440', walkPrice: null, walkPolicy: 'Cart recommended', twilightPrice: null,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/course-directory/us/ca/15529-corona' }],
         slots: [
@@ -599,7 +735,7 @@
         ]
       },
       {
-        id: 'bear-creek-murrieta', hub: 'corona', name: 'Bear Creek Golf Club', city: 'Murrieta, CA', distance: 34.0, rating: 4.7,
+        id: 'bear-creek-murrieta', hub: 'ie', name: 'Bear Creek Golf Club', city: 'Murrieta, CA', distance: 34.0, rating: 4.7,
         peakCart: 125, cartRange: 'Within 50 mi of Corona', walkPrice: null, walkPolicy: 'Call (951) 677-8621', twilightPrice: null,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/course-directory/us/ca/15529-corona' }],
         slots: [
@@ -609,7 +745,7 @@
 
       // --- HUNTINGTON BEACH, CA ---
       {
-        id: 'costa-mesa-cc', hub: 'hb', name: 'Costa Mesa CC (Los Lagos / Mesa Linda)', city: 'Costa Mesa, CA', distance: 4.0, rating: 3.9,
+        id: 'costa-mesa-cc', hub: 'noc', name: 'Costa Mesa CC (Los Lagos / Mesa Linda)', city: 'Costa Mesa, CA', distance: 4.0, rating: 3.9,
         peakCart: 76, cartRange: 'Walking base + $36 cart ($30 twilight)', walkPrice: 40, walkPolicy: 'Walking base rate', twilightPrice: 55,
         links: [{ source: 'Course Direct', url: 'https://www.costamesacountryclub.com/course/los-lagos-rates/' }],
         slots: [
@@ -617,7 +753,7 @@
         ]
       },
       {
-        id: 'meadowlark', hub: 'hb', name: 'Meadowlark Golf Club', city: 'Huntington Beach, CA', distance: 4.5, rating: 4.1,
+        id: 'meadowlark', hub: 'noc', name: 'Meadowlark Golf Club', city: 'Huntington Beach, CA', distance: 4.5, rating: 4.1,
         peakCart: 89, cartRange: '$31.48–$58.48 weekday / ~$89 wknd', walkPrice: null, walkPolicy: 'Walking allowed (call pro shop)', twilightPrice: 31.48,
         links: [
           { source: 'GolfNow', url: 'https://www.golfnow.com/courses/1027522-meadowlark-golf-club-details' },
@@ -629,7 +765,7 @@
         ]
       },
       {
-        id: 'mile-square', hub: 'hb', name: 'Mile Square Golf Course', city: 'Fountain Valley, CA', distance: 5.0, rating: 4.2,
+        id: 'mile-square', hub: 'noc', name: 'Mile Square Golf Course', city: 'Fountain Valley, CA', distance: 5.0, rating: 4.2,
         peakCart: 116, cartRange: '$88 M–Th / $97 Fri / $116 Wknd w/ cart', walkPrice: 52, walkPolicy: 'Walking $52 M–Th, $61 Fri, $80 Wknd', twilightPrice: 34,
         links: [{ source: 'Course Direct', url: 'https://milesquaregolfcourse.com/rates/' }],
         slots: [
@@ -638,7 +774,7 @@
         ]
       },
       {
-        id: 'newport-beach-gc', hub: 'hb', name: 'Newport Beach Golf Course', city: 'Newport Beach, CA', distance: 6.8, rating: 3.9,
+        id: 'newport-beach-gc', hub: 'noc', name: 'Newport Beach Golf Course', city: 'Newport Beach, CA', distance: 6.8, rating: 3.9,
         peakCart: 38, cartRange: '$23.79+ (GolfNow)', walkPrice: 23.79, walkPolicy: 'Executive course, walkable', twilightPrice: 23.79,
         links: [
           { source: 'GolfNow', url: 'https://www.golfnow.com/destinations/648-huntington-beach' },
@@ -649,7 +785,7 @@
         ]
       },
       {
-        id: 'rancho-san-joaquin', hub: 'hb', name: 'Rancho San Joaquin Golf Course', city: 'Irvine, CA', distance: 9.6, rating: 3.7,
+        id: 'rancho-san-joaquin', hub: 'noc', name: 'Rancho San Joaquin Golf Course', city: 'Irvine, CA', distance: 9.6, rating: 3.7,
         peakCart: 65, cartRange: '$35.99+ (GolfNow)', walkPrice: null, walkPolicy: 'Call (424) 728-1102', twilightPrice: 35.99,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/destinations/648-huntington-beach' }],
         slots: [
@@ -657,7 +793,7 @@
         ]
       },
       {
-        id: 'rec-park-18', hub: 'hb', name: 'Recreation Park Golf Course 18', city: 'Long Beach, CA', distance: 15.5, rating: 4.3,
+        id: 'rec-park-18', hub: 'noc', name: 'Recreation Park Golf Course 18', city: 'Long Beach, CA', distance: 15.5, rating: 4.3,
         peakCart: 72, cartRange: 'Cart $14.25–$17.50 extra', walkPrice: 54, walkPolicy: 'Walking allowed (LBCGolf)', twilightPrice: 38,
         links: [
           { source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/937-recreation-park-golf-course-18/search' },
@@ -668,7 +804,7 @@
         ]
       },
       {
-        id: 'oak-quarry-hb', hub: 'hb', name: 'Oak Quarry Golf Club', city: 'Riverside, CA', distance: 41.4, rating: 4.4,
+        id: 'oak-quarry-hb', hub: 'noc', name: 'Oak Quarry Golf Club', city: 'Riverside, CA', distance: 41.4, rating: 4.4,
         peakCart: 115, cartRange: 'Within 50 mi of Huntington Beach', walkPrice: null, walkPolicy: 'Cart recommended', twilightPrice: null,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/destinations/648-huntington-beach' }],
         slots: [
@@ -723,7 +859,7 @@
 
       // --- SAN JUAN CAPISTRANO, CA ---
       {
-        id: 'san-juan-hills', hub: 'sjc', name: 'San Juan Hills Golf Club', city: 'San Juan Capistrano, CA', distance: 1.5, rating: 4.5,
+        id: 'san-juan-hills', hub: 'soc', name: 'San Juan Hills Golf Club', city: 'San Juan Capistrano, CA', distance: 1.5, rating: 4.5,
         peakCart: 95, cartRange: 'Public daily fee (Rate Card)', walkPrice: null, walkPolicy: 'Call (949) 493-1167 for walk policy', twilightPrice: null,
         links: [
           { source: 'Course Direct', url: 'https://www.sanjuanhillsgolf.com/tee-times' },
@@ -734,7 +870,7 @@
         ]
       },
       {
-        id: 'shorecliffs', hub: 'sjc', name: 'Shorecliffs Golf Club', city: 'San Clemente, CA', distance: 4.5, rating: 3.6,
+        id: 'shorecliffs', hub: 'soc', name: 'Shorecliffs Golf Club', city: 'San Clemente, CA', distance: 4.5, rating: 3.6,
         peakCart: 70, cartRange: 'Public 18-hole rates', walkPrice: null, walkPolicy: 'Call (949) 492-1178', twilightPrice: null,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/course-directory/us/ca/17238-san-juan-capistrano' }],
         slots: [
@@ -742,7 +878,7 @@
         ]
       },
       {
-        id: 'san-clemente-muni', hub: 'sjc', name: 'San Clemente Municipal GC', city: 'San Clemente, CA', distance: 6.0, rating: 4.5,
+        id: 'san-clemente-muni', hub: 'soc', name: 'San Clemente Municipal GC', city: 'San Clemente, CA', distance: 6.0, rating: 4.5,
         peakCart: 64, cartRange: '$34–$42 walk (+$14 cart) / $64 visitor', walkPrice: 34, walkPolicy: 'Walking $34 wkday / $42 wknd', twilightPrice: 34,
         links: [
           { source: 'GolfNow', url: 'https://www.golfnow.com/course-directory/us/ca/17238-san-juan-capistrano' },
@@ -754,7 +890,7 @@
         ]
       },
       {
-        id: 'arroyo-trabuco', hub: 'sjc', name: 'Arroyo Trabuco Golf Club', city: 'Mission Viejo, CA', distance: 6.5, rating: 4.4,
+        id: 'arroyo-trabuco', hub: 'soc', name: 'Arroyo Trabuco Golf Club', city: 'Mission Viejo, CA', distance: 6.5, rating: 4.4,
         peakCart: 125, cartRange: 'Public championship daily fee', walkPrice: null, walkPolicy: 'Walking-friendly (call pro shop)', twilightPrice: null,
         links: [
           { source: 'Course Direct', url: 'https://www.arroyotrabuco.com/' },
@@ -765,7 +901,7 @@
         ]
       },
       {
-        id: 'rancho-sj-sjc', hub: 'sjc', name: 'Rancho San Joaquin Golf Course', city: 'Irvine, CA', distance: 17.0, rating: 3.7,
+        id: 'rancho-sj-sjc', hub: 'soc', name: 'Rancho San Joaquin Golf Course', city: 'Irvine, CA', distance: 17.0, rating: 3.7,
         peakCart: 65, cartRange: '$35.99+ (GolfNow)', walkPrice: null, walkPolicy: 'Call (424) 728-1102', twilightPrice: 35.99,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/destinations/648-huntington-beach' }],
         slots: [
@@ -773,7 +909,7 @@
         ]
       },
       {
-        id: 'mile-square-sjc', hub: 'sjc', name: 'Mile Square Golf Course', city: 'Fountain Valley, CA', distance: 24.5, rating: 4.2,
+        id: 'mile-square-sjc', hub: 'soc', name: 'Mile Square Golf Course', city: 'Fountain Valley, CA', distance: 24.5, rating: 4.2,
         peakCart: 116, cartRange: '$88 M–Th / $97 Fri / $116 Wknd w/ cart', walkPrice: 52, walkPolicy: 'Walking $52 M–Th, $61 Fri, $80 Wknd', twilightPrice: 34,
         links: [{ source: 'Course Direct', url: 'https://milesquaregolfcourse.com/rates/' }],
         slots: [
@@ -783,7 +919,7 @@
 
       // --- RANCHO CUCAMONGA, CA ---
       {
-        id: 'upland-hills', hub: 'rc', name: 'Upland Hills Country Club', city: 'Upland, CA', distance: 2.7, rating: 4.2,
+        id: 'upland-hills', hub: 'ie', name: 'Upland Hills Country Club', city: 'Upland, CA', distance: 2.7, rating: 4.2,
         peakCart: 48, cartRange: 'From $33.00 (GolfNow)', walkPrice: null, walkPolicy: 'Call (909) 946-4711', twilightPrice: 33,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/city/rancho-cucamonga/state/ca/search' }],
         slots: [
@@ -792,7 +928,7 @@
         ]
       },
       {
-        id: 'whispering-lakes', hub: 'rc', name: 'Whispering Lakes Golf Course', city: 'Ontario, CA', distance: 6.0, rating: 3.8,
+        id: 'whispering-lakes', hub: 'ie', name: 'Whispering Lakes Golf Course', city: 'Ontario, CA', distance: 6.0, rating: 3.8,
         peakCart: 42, cartRange: '$19.00–$31.99 twilight (GolfNow)', walkPrice: null, walkPolicy: 'Call (909) 923-3673', twilightPrice: 21.99,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/city/rancho-cucamonga/state/ca/search' }],
         slots: [
@@ -800,7 +936,7 @@
         ]
       },
       {
-        id: 'sierra-lakes', hub: 'rc', name: 'Sierra Lakes Golf Club', city: 'Fontana, CA', distance: 9.0, rating: 4.4,
+        id: 'sierra-lakes', hub: 'ie', name: 'Sierra Lakes Golf Club', city: 'Fontana, CA', distance: 9.0, rating: 4.4,
         peakCart: 65, cartRange: 'From $49.00–$51.99 (GolfNow)', walkPrice: null, walkPolicy: 'Call (909) 350-2500', twilightPrice: 49,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/city/rancho-cucamonga/state/ca/search' }],
         slots: [
@@ -809,7 +945,7 @@
         ]
       },
       {
-        id: 'marshall-canyon', hub: 'rc', name: 'Marshall Canyon Golf Course', city: 'La Verne, CA', distance: 9.6, rating: 4.2,
+        id: 'marshall-canyon', hub: 'ie', name: 'Marshall Canyon Golf Course', city: 'La Verne, CA', distance: 9.6, rating: 4.2,
         peakCart: 68, cartRange: '$41.50–$51.50 walk / Twilight $21.25–$29.75', walkPrice: 41.5, walkPolicy: 'Walking $41.50 M–Th / $43 Fri / $51.50 Wknd', twilightPrice: 21.25,
         links: [
           { source: 'Course Direct', url: 'https://www.marshallcanyon.com/golf-tee-times/view-course-rates/' },
@@ -821,7 +957,7 @@
         ]
       },
       {
-        id: 'goose-creek-rc', hub: 'rc', name: 'Goose Creek Golf Club', city: 'Mira Loma, CA', distance: 10.4, rating: 4.5,
+        id: 'goose-creek-rc', hub: 'ie', name: 'Goose Creek Golf Club', city: 'Mira Loma, CA', distance: 10.4, rating: 4.5,
         peakCart: 55, cartRange: 'Twilight $33 walk / $39 w/ cart', walkPrice: 33, walkPolicy: 'Walking published (Twilight $33)', twilightPrice: 39,
         links: [{ source: 'Course Direct', url: 'https://goosecreekgc.com/rates/' }],
         slots: [
@@ -829,7 +965,7 @@
         ]
       },
       {
-        id: 'oak-quarry-rc', hub: 'rc', name: 'Oak Quarry Golf Club', city: 'Riverside, CA', distance: 10.7, rating: 4.4,
+        id: 'oak-quarry-rc', hub: 'ie', name: 'Oak Quarry Golf Club', city: 'Riverside, CA', distance: 10.7, rating: 4.4,
         peakCart: 115, cartRange: 'From $84.00 (GolfNow)', walkPrice: null, walkPolicy: 'Cart recommended', twilightPrice: 84,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/city/rancho-cucamonga/state/ca/search' }],
         slots: [
@@ -837,7 +973,7 @@
         ]
       },
       {
-        id: 'el-prado-rc', hub: 'rc', name: 'El Prado Golf Courses', city: 'Chino, CA', distance: 11.6, rating: 4.0,
+        id: 'el-prado-rc', hub: 'ie', name: 'El Prado Golf Courses', city: 'Chino, CA', distance: 11.6, rating: 4.0,
         peakCart: 48, cartRange: 'From $30.00 (GolfNow)', walkPrice: null, walkPolicy: 'Call (844) 317-2851', twilightPrice: 30,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/city/rancho-cucamonga/state/ca/search' }],
         slots: [
@@ -845,7 +981,7 @@
         ]
       },
       {
-        id: 'morongo-rc', hub: 'rc', name: 'Morongo GC at Tukwet Canyon', city: 'Beaumont, CA', distance: 27.1, rating: 4.3,
+        id: 'morongo-rc', hub: 'ie', name: 'Morongo GC at Tukwet Canyon', city: 'Beaumont, CA', distance: 27.1, rating: 4.3,
         peakCart: 95, cartRange: 'Within 50 mi of Rancho Cucamonga', walkPrice: null, walkPolicy: 'Walking-friendly', twilightPrice: null,
         links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/public-golf-courses-in-san-bernardino-ca/search' }],
         slots: [
@@ -1216,6 +1352,1691 @@
           { time: '08:50 AM', minutes: 530, window: 'morning', cartPrice: 91.99, walkPrice: null, source: 'GolfNow', url: 'https://www.golfnow.com/courses/1039114-cimarrone-golf-club-details', note: 'GolfNow $37.99–$91.99 range' },
           { time: '02:00 PM', minutes: 840, window: 'twilight', cartPrice: 37.99, walkPrice: null, source: 'GolfNow', url: 'https://www.golfnow.com/courses/1039114-cimarrone-golf-club-details', note: 'GolfNow afternoon deal' }
         ]
+      },
+
+      // --- TAMPA BAY, FL ---
+      {
+        id: 'rogers-park-tpa', hub: 'tpa', name: 'Rogers Park Golf Course', city: 'Tampa, FL', distance: 5.1, rating: 4.0,
+        peakCart: 55, cartRange: 'Tampa municipal 18-hole', walkPrice: 35, walkPolicy: 'Walking allowed', twilightPrice: 32,
+        links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/7539-tpc-tampa-bay/search' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 55.00, walkPrice: 35.00, source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/7539-tpc-tampa-bay/search', note: 'Tampa public muni' }
+        ]
+      },
+      {
+        id: 'westchase-tpa', hub: 'tpa', name: 'Westchase Golf Club', city: 'Tampa, FL', distance: 11.7, rating: 4.4,
+        peakCart: 89, cartRange: 'Daily fee championship', walkPrice: null, walkPolicy: 'Call (813) 854-2331', twilightPrice: 55,
+        links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/courses/1040993-tpc-tampa-bay-details' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 89.00, walkPrice: null, source: 'GolfNow', url: 'https://www.golfnow.com/courses/1040993-tpc-tampa-bay-details', note: 'Westchase daily fee' }
+        ]
+      },
+      {
+        id: 'mangrove-bay-tpa', hub: 'tpa', name: 'Mangrove Bay Golf Course', city: 'St. Petersburg, FL', distance: 13.1, rating: 4.0,
+        peakCart: 62, cartRange: 'St. Pete municipal (pull carts available)', walkPrice: 42, walkPolicy: 'Walking & pull carts allowed', twilightPrice: 36,
+        links: [
+          { source: 'Course Direct', url: 'https://golfstpete.com/mangrove-bay/' },
+          { source: 'GolfNow', url: 'https://www.golfnow.com/courses/1028545-mangrove-bay-golf-course-details' }
+        ],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 62.00, walkPrice: 42.00, source: 'Course Direct', url: 'https://golfstpete.com/mangrove-bay/', note: 'St. Pete municipal 18' }
+        ]
+      },
+      {
+        id: 'tpc-tampa-bay', hub: 'tpa', name: 'TPC Tampa Bay', city: 'Lutz, FL', distance: 14.7, rating: 4.1,
+        peakCart: 145, cartRange: '~$100 Hot Deal sample (GolfNow)', walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 100,
+        links: [
+          { source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/7539-tpc-tampa-bay/search' },
+          { source: 'Course Direct', url: 'https://www.tpctampabay.com/' }
+        ],
+        slots: [
+          { time: '01:00 PM', minutes: 780, window: 'midday', cartPrice: 100.00, walkPrice: null, source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/7539-tpc-tampa-bay/search', note: 'GolfNow Hot Deal sample' }
+        ]
+      },
+
+      // --- PALM BEACH, FL ---
+      {
+        id: 'npb-cc', hub: 'pbc', name: 'North Palm Beach Country Club', city: 'North Palm Beach, FL', distance: 7.5, rating: 4.3,
+        peakCart: 105, cartRange: '$105 open–2 PM / $75 after 2 PM', walkPrice: null, walkPolicy: 'Walking allowed (call pro shop)', twilightPrice: 75,
+        links: [{ source: 'Course Direct', url: 'https://www.village-npb.org/684/Golf-Rates' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 105.00, walkPrice: null, source: 'Course Direct', url: 'https://www.village-npb.org/684/Golf-Rates', note: 'Published daily rate' },
+          { time: '02:15 PM', minutes: 855, window: 'twilight', cartPrice: 75.00, walkPrice: null, source: 'Course Direct', url: 'https://www.village-npb.org/684/Golf-Rates', note: 'Published after 2 PM rate' }
+        ]
+      },
+      {
+        id: 'okeeheelee-pbc', hub: 'pbc', name: 'Okeeheelee Golf Course', city: 'West Palm Beach, FL', distance: 9.0, rating: 4.4,
+        peakCart: 68, cartRange: 'PBC 27-hole public (walking rates available)', walkPrice: 44, walkPolicy: 'Walking rates available (PBC Golf)', twilightPrice: 38,
+        links: [{ source: 'Course Direct', url: 'https://pbcokeeheeleegolf.com/rates-and-hours/' }],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 68.00, walkPrice: 44.00, source: 'Course Direct', url: 'https://pbcokeeheeleegolf.com/rates-and-hours/', note: 'Palm Beach County 27-hole facility' }
+        ]
+      },
+      {
+        id: 'osprey-point-pbc', hub: 'pbc', name: 'Osprey Point Golf Course', city: 'Boca Raton, FL', distance: 22.0, rating: 4.6,
+        peakCart: 78, cartRange: 'PBC Golf (walking rates available)', walkPrice: 49, walkPolicy: 'Walking rates available (PBC Golf)', twilightPrice: 42,
+        links: [{ source: 'Course Direct', url: 'https://pbcospreypointgolf.com/rates-and-hours/' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 78.00, walkPrice: 49.00, source: 'Course Direct', url: 'https://pbcospreypointgolf.com/rates-and-hours/', note: 'Boca Raton PBC Golf' }
+        ]
+      },
+
+      // --- MIAMI / SOUTH FL ---
+      {
+        id: 'miami-beach-gc', hub: 'mia', name: 'Miami Beach Golf Club', city: 'Miami Beach, FL', distance: 4.5, rating: 4.6,
+        peakCart: 195, cartRange: 'Walking allowed (call pro shop)', walkPrice: null, walkPolicy: 'Walking allowed', twilightPrice: 115,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/florida/miami/walking-golf-courses' }],
+        slots: [
+          { time: '08:50 AM', minutes: 530, window: 'morning', cartPrice: 195.00, walkPrice: null, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/florida/miami/walking-golf-courses', note: 'Miami Beach championship' }
+        ]
+      },
+      {
+        id: 'normandy-shores', hub: 'mia', name: 'Normandy Shores Golf Club', city: 'Miami Beach, FL', distance: 7.5, rating: 4.5,
+        peakCart: 145, cartRange: 'Green fee, cart & range balls included', walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 89,
+        links: [{ source: 'Course Direct', url: 'https://www.normandyshoresgolfclub.com/course-rates/' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 145.00, walkPrice: null, source: 'Course Direct', url: 'https://www.normandyshoresgolfclub.com/course-rates/', note: 'Includes cart & range balls' }
+        ]
+      },
+      {
+        id: 'crandon-mia', hub: 'mia', name: 'Crandon Golf at Key Biscayne', city: 'Key Biscayne, FL', distance: 8.0, rating: 4.4,
+        peakCart: 185, cartRange: '$165 wkday / $185 wknd (ask for walk)', walkPrice: null, walkPolicy: 'Walking allowed (ask pro shop)', twilightPrice: 110,
+        links: [
+          { source: 'Course Direct', url: 'https://www.golfcrandon.com/rates-hours/' },
+          { source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/3648-crandon-golf-at-key-biscayne/search' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 165.00, walkPrice: null, dynamicPricing: 'crandon-am', source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/3648-crandon-golf-at-key-biscayne/search', note: 'Published $165 wkday / $185 wknd' }
+        ]
+      },
+
+      // --- MONTEREY / CARMEL, CA ---
+      {
+        id: 'pacific-grove-mry', hub: 'mry', name: 'Pacific Grove Golf Links', city: 'Pacific Grove, CA', distance: 2.5, rating: 4.6,
+        peakCart: 95, cartRange: 'Cart +$25 / Push cart +$15', walkPrice: 70, walkPolicy: 'Walking links (+$25 electric cart)', twilightPrice: 48,
+        links: [{ source: 'Course Direct', url: 'https://www.playpacificgrove.com/course/rates' }],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 95.00, walkPrice: 70.00, source: 'Course Direct', url: 'https://www.playpacificgrove.com/course/rates', note: 'Walking + $25 cart' }
+        ]
+      },
+
+      // --- SF / BAY AREA, CA ---
+      {
+        id: 'presidio-sfo', hub: 'sfo', name: 'Presidio Golf Course', city: 'San Francisco, CA', distance: 3.5, rating: 4.5,
+        peakCart: 137, cartRange: 'From $127 wkday / $137 wknd w/ cart', walkPrice: 105, walkPolicy: 'Walking & push carts allowed', twilightPrice: 79,
+        links: [{ source: 'Course Direct', url: 'https://www.presidiogolf.com/rates-reservations/' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 127.00, walkPrice: 105.00, dynamicPricing: 'presidio-am', source: 'Course Direct', url: 'https://www.presidiogolf.com/rates-reservations/', note: 'From $127 wkday / $137 wknd' }
+        ]
+      },
+      {
+        id: 'tpc-harding-sfo', hub: 'sfo', name: 'TPC Harding Park', city: 'San Francisco, CA', distance: 6.5, rating: 4.6,
+        peakCart: 240, cartRange: 'Dynamic SF pricing + $18 cart', walkPrice: 222, walkPolicy: 'Cart-path-only; walking common', twilightPrice: 135,
+        links: [{ source: 'Course Direct', url: 'https://tpc.com/hardingpark/fleming-current-rates/' }],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 240.00, walkPrice: 222.00, source: 'Course Direct', url: 'https://tpc.com/hardingpark/fleming-current-rates/', note: 'Non-resident dynamic + $18 cart' }
+        ]
+      },
+      {
+        id: 'corica-park-sfo', hub: 'sfo', name: 'Corica Park (South Course)', city: 'Alameda, CA', distance: 12.5, rating: 4.6,
+        peakCart: 95, cartRange: '$70 M–Th public (+$10 push cart)', walkPrice: 70, walkPolicy: 'Walking $70 M–Th (+$10 push cart)', twilightPrice: 48,
+        links: [{ source: 'Course Direct', url: 'https://www.coricapark.com/frequently-asked-questions' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 90.00, walkPrice: 70.00, source: 'Course Direct', url: 'https://www.coricapark.com/frequently-asked-questions', note: 'Mon–Thu $70 walking' }
+        ]
+      },
+
+      // --- GAINESVILLE, FL ---
+      {
+        id: 'mark-bostick-gnv', hub: 'gnv', name: 'Mark Bostick Golf Course (UF)', city: 'Gainesville, FL', distance: 2.4, rating: 4.5,
+        peakCart: 85, cartRange: 'Gainesville avg $20–$105', walkPrice: null, walkPolicy: 'Walking allowed (call pro shop)', twilightPrice: 55,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/florida/gainesville' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 85.00, walkPrice: null, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/florida/gainesville', note: 'UF Donald Ross layout' }
+        ]
+      },
+      {
+        id: 'ironwood-gnv', hub: 'gnv', name: 'Ironwood Golf Course', city: 'Gainesville, FL', distance: 3.1, rating: 3.9,
+        peakCart: 35, cartRange: '$22–$35 city-operated 18', walkPrice: 22, walkPolicy: 'Walking $22–$35', twilightPrice: 22,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/florida/gainesville' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 35.00, walkPrice: 22.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/florida/gainesville', note: 'City-operated Gainesville muni' }
+        ]
+      },
+      {
+        id: 'trenton-gnv', hub: 'gnv', name: 'Trenton Golf Club', city: 'Trenton, FL', distance: 28.0, rating: 4.1,
+        peakCart: 32, cartRange: '$20 weekday (walking allowed)', walkPrice: 20, walkPolicy: 'Walking $20 weekday', twilightPrice: 20,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/florida/gainesville' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 32.00, walkPrice: 20.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/florida/gainesville', note: '28 mi west of Gainesville' }
+        ]
+      },
+
+      // --- FORT LAUDERDALE, FL ---
+      {
+        id: 'plantation-preserve-fll', hub: 'fll', name: 'Plantation Preserve Golf Course', city: 'Plantation, FL', distance: 7.5, rating: 4.3,
+        peakCart: 115, cartRange: 'Broward County public facility', walkPrice: null, walkPolicy: 'Call (954) 585-5020', twilightPrice: 68,
+        links: [{ source: 'Course Direct', url: 'https://www.plantation.org/government/departments/parks-recreation/plantation-preserve-golf-course-club' }],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 115.00, walkPrice: null, source: 'Course Direct', url: 'https://www.plantation.org/government/departments/parks-recreation/plantation-preserve-golf-course-club', note: 'City of Plantation public course' }
+        ]
+      },
+      {
+        id: 'jacaranda-fll', hub: 'fll', name: 'Jacaranda Golf Club (East/West)', city: 'Plantation, FL', distance: 9.0, rating: 4.5,
+        peakCart: 179, cartRange: '$125–$179 seasonal w/ cart', walkPrice: null, walkPolicy: 'Cart included in green fee', twilightPrice: 99,
+        links: [
+          { source: 'Course Direct', url: 'https://jacarandagolfclub.com/' },
+          { source: 'GolfNow', url: 'https://www.golfnow.com/courses/-3234-jacaranda-golf-club-east-course-details' }
+        ],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 149.00, walkPrice: null, source: 'GolfNow', url: 'https://www.golfnow.com/courses/-3234-jacaranda-golf-club-east-course-details', note: '36-hole Fort Lauderdale facility' }
+        ]
+      },
+      {
+        id: 'pompano-beach-fll', hub: 'fll', name: 'Pompano Beach Golf Course', city: 'Pompano Beach, FL', distance: 13.9, rating: 3.5,
+        peakCart: 65, cartRange: '$45–$65 municipal 36-hole', walkPrice: 45, walkPolicy: 'Walking $45 (Palms / Pines)', twilightPrice: 38,
+        links: [
+          { source: 'Course Direct', url: 'https://parks.pompanobeachfl.gov/golf' },
+          { source: 'GolfNow', url: 'https://www.golfnow.com/courses/1028662-pompano-beach-golf-course-details' }
+        ],
+        slots: [
+          { time: '09:20 AM', minutes: 560, window: 'morning', cartPrice: 65.00, walkPrice: 45.00, source: 'GolfNow', url: 'https://www.golfnow.com/courses/1028662-pompano-beach-golf-course-details', note: 'Pompano municipal course' }
+        ]
+      },
+
+      // --- ATLANTA, GA ---
+      {
+        id: 'bobby-jones-atl', hub: 'atl', name: 'Bobby Jones Golf Course', city: 'Atlanta, GA', distance: 4.6, rating: 4.2,
+        peakCart: 95, cartRange: 'Green fee + $30 cart ($22 twilight walk)', walkPrice: 65, walkPolicy: 'Walking ($22 twilight walking)', twilightPrice: 22,
+        links: [
+          { source: 'Course Direct', url: 'https://www.bobbyjonesgc.com/faq/' },
+          { source: 'GolfNow', url: 'https://www.golfnow.com/courses/-5343-bobby-jones-golf-course-details' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 95.00, walkPrice: 65.00, source: 'Course Direct', url: 'https://www.bobbyjonesgc.com/faq/', note: 'Walking + $30 cart' },
+          { time: '03:30 PM', minutes: 930, window: 'twilight', cartPrice: null, walkPrice: 22.00, source: 'Course Direct', url: 'https://www.bobbyjonesgc.com/faq/', note: 'Published twilight walking only ($22)' }
+        ]
+      },
+      {
+        id: 'chastain-park-atl', hub: 'atl', name: 'Chastain Park Golf Course', city: 'Atlanta, GA', distance: 8.5, rating: 4.1,
+        peakCart: 48, cartRange: 'City of Atlanta ($13.50–$25 Fore Pass)', walkPrice: 30, walkPolicy: 'Walking allowed (City of Atlanta)', twilightPrice: 22,
+        links: [{ source: 'Course Direct', url: 'https://www.cityofatlantagolf.com/chastain-park-golf-course/' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 48.00, walkPrice: 30.00, source: 'Course Direct', url: 'https://www.cityofatlantagolf.com/chastain-park-golf-course/', note: 'North Fulton municipal' }
+        ]
+      },
+      {
+        id: 'chicopee-woods-atl', hub: 'atl', name: 'Chicopee Woods Golf Course', city: 'Gainesville, GA', distance: 48.0, rating: 4.4,
+        peakCart: 68, cartRange: 'Within 100 mi of Atlanta', walkPrice: 45, walkPolicy: 'Walking allowed', twilightPrice: 38,
+        links: [{ source: 'Course Direct', url: 'https://www.cityofatlantagolf.com/rates/' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 68.00, walkPrice: 45.00, source: 'Course Direct', url: 'https://www.cityofatlantagolf.com/rates/', note: '48 mi northeast of Atlanta' }
+        ]
+      },
+
+      // --- SAVANNAH / COASTAL GA ---
+      {
+        id: 'savannah-harbor', hub: 'sav', name: 'The Club at Savannah Harbor', city: 'Savannah, GA', distance: 2.5, rating: 4.5,
+        peakCart: 152.78, cartRange: '~$152.78 GolfLink sample', walkPrice: null, walkPolicy: 'Resort cart included', twilightPrice: 95,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/georgia/savannah' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 152.78, walkPrice: null, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/georgia/savannah', note: 'Hutchinson Island resort' }
+        ]
+      },
+      {
+        id: 'bacon-park-sav', hub: 'sav', name: 'Bacon Park Golf Course', city: 'Savannah, GA', distance: 5.2, rating: 3.8,
+        peakCart: 58, cartRange: '$28 walking / $58 w/ cart', walkPrice: 28, walkPolicy: 'Walking $28 (18) / $19 (9)', twilightPrice: 35,
+        links: [
+          { source: 'Course Direct', url: 'https://www.baconparkgolf.com/rates-fees/' },
+          { source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/georgia/savannah/bacon-park-golf-course' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 58.00, walkPrice: 28.00, source: 'Course Direct', url: 'https://www.baconparkgolf.com/rates-fees/', note: 'Donald Ross muni ($28 walk / $58 cart)' }
+        ]
+      },
+      {
+        id: 'jekyll-island-sav', hub: 'sav', name: 'Jekyll Island Golf Club', city: 'Jekyll Island, GA', distance: 78.0, rating: 4.5,
+        peakCart: 89, cartRange: 'Within 100 mi of Savannah', walkPrice: null, walkPolicy: 'Walking allowed after 12 PM', twilightPrice: 55,
+        links: [{ source: 'Course Direct', url: 'https://www.jekyllisland.com/activities/golf/' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 89.00, walkPrice: null, source: 'Course Direct', url: 'https://www.jekyllisland.com/activities/golf/', note: '78 mi south on Golden Isles' }
+        ]
+      },
+
+      // --- AUGUSTA, GA ---
+      {
+        id: 'forest-hills-aug', hub: 'aug', name: 'Forest Hills Golf Course', city: 'Augusta, GA', distance: 1.2, rating: 4.2,
+        peakCart: 85, cartRange: '$40–$50 walk / $70–$85 w/ cart', walkPrice: 40, walkPolicy: 'Walking $40 M–Th / $50 F–Su', twilightPrice: 54.99,
+        links: [
+          { source: 'Course Direct', url: 'https://theforesthillsgolfcourse.com/play-golf/golf-rates/' },
+          { source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/5826-forest-hills-golf-club/search' }
+        ],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 70.00, walkPrice: 40.00, dynamicPricing: 'forest-hills-am', source: 'Course Direct', url: 'https://theforesthillsgolfcourse.com/play-golf/golf-rates/', note: 'Published walking $40/$50 & cart $70/$85' }
+        ]
+      },
+      {
+        id: 'bartram-trail-aug', hub: 'aug', name: 'Bartram Trail Golf Club', city: 'Evans, GA', distance: 11.3, rating: 4.6,
+        peakCart: 63.48, cartRange: '$47.48–$63.48 GolfPass (+$25 cart)', walkPrice: 38.48, walkPolicy: 'Walking allowed (cart $25)', twilightPrice: 47.48,
+        links: [{ source: 'Supreme Golf', url: 'https://www.golfpass.com/travel-advisor/courses/19480-bartram-trail-golf-club' }],
+        slots: [
+          { time: '10:50 AM', minutes: 650, window: 'morning', cartPrice: 63.48, walkPrice: 38.48, source: 'Supreme Golf', url: 'https://www.golfpass.com/travel-advisor/courses/19480-bartram-trail-golf-club', note: 'Evans championship course' }
+        ]
+      },
+
+      // --- PHOENIX / SCOTTSDALE, AZ ---
+      {
+        id: 'papago-phx', hub: 'phx', name: 'Papago Golf Club', city: 'Phoenix, AZ', distance: 3.2, rating: 4.3,
+        peakCart: 135, cartRange: '$110+ (Phoenix City Card discounts)', walkPrice: 110, walkPolicy: 'Walking allowed (Papago)', twilightPrice: 75,
+        links: [
+          { source: 'Course Direct', url: 'https://www.papagogolfclub.com/book-tee-time/' },
+          { source: 'GolfNow', url: 'https://www.golfnow.com/courses/1027109-papago-golf-course-details' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 135.00, walkPrice: 110.00, source: 'Course Direct', url: 'https://www.papagogolfclub.com/book-tee-time/', note: 'Phoenix flagship muni' }
+        ]
+      },
+      {
+        id: 'tpc-scottsdale-phx', hub: 'phx', name: 'TPC Scottsdale (Stadium / Champions)', city: 'Scottsdale, AZ', distance: 11.0, rating: 4.7,
+        peakCart: 245, cartRange: '$120 Champions walk / $195–$245', walkPrice: 120, walkPolicy: 'Walking $120+ (Champions)', twilightPrice: 145,
+        links: [
+          { source: 'Course Direct', url: 'https://tpc.com/scottsdale/special-offers/' },
+          { source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/arizona/scottsdale/walking-golf-courses' }
+        ],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 245.00, walkPrice: 120.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/arizona/scottsdale/walking-golf-courses', note: 'Champions walking / Stadium cart' }
+        ]
+      },
+      {
+        id: 'aguila-phx', hub: 'phx', name: 'Aguila Golf Course', city: 'Laveen, AZ', distance: 15.3, rating: 4.5,
+        peakCart: 59, cartRange: '$50–$59 w/ cart (Phoenix Golf)', walkPrice: 40, walkPolicy: 'Walking allowed (Phoenix Golf)', twilightPrice: 35,
+        links: [{ source: 'Course Direct', url: 'https://www.phoenix.gov/administration/departments/parks/activities-facilities/phoenix-golf-courses/aguila-golf-course.html' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 59.00, walkPrice: 40.00, source: 'Course Direct', url: 'https://www.phoenix.gov/administration/departments/parks/activities-facilities/phoenix-golf-courses/aguila-golf-course.html', note: 'South Mountain skyline views' }
+        ]
+      },
+
+      // --- TUCSON, AZ ---
+      {
+        id: 'randolph-north-tus', hub: 'tus', name: 'Randolph North Golf Course', city: 'Tucson, AZ', distance: 4.3, rating: 4.2,
+        peakCart: 49, cartRange: '$34–$49 winter (Tucson City Golf)', walkPrice: 34, walkPolicy: 'Walking $34–$49 winter', twilightPrice: 28,
+        links: [{ source: 'Course Direct', url: 'https://www.tucsoncitygolf.com/randolph-north-tee-times/' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 49.00, walkPrice: 34.00, source: 'Course Direct', url: 'https://www.tucsoncitygolf.com/randolph-north-tee-times/', note: 'Tucson City Golf winter rates' }
+        ]
+      },
+      {
+        id: 'sewailo-tus', hub: 'tus', name: 'Sewailo Golf Club', city: 'Tucson, AZ', distance: 11.0, rating: 4.5,
+        peakCart: 135, cartRange: '$70–$135 Sonoran Desert resort', walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 70,
+        links: [{ source: 'Course Direct', url: 'https://www.casinodelsol.com/sewailo-golf-club' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 135.00, walkPrice: null, source: 'Course Direct', url: 'https://www.casinodelsol.com/sewailo-golf-club', note: 'Casino Del Sol championship' }
+        ]
+      },
+
+      // --- LAS VEGAS, NV ---
+      {
+        id: 'lv-golf-club', hub: 'las', name: 'Las Vegas Golf Club', city: 'Las Vegas, NV', distance: 3.5, rating: 3.9,
+        peakCart: 50, cartRange: '$30–$50 municipal value', walkPrice: 35, walkPolicy: 'Walking allowed', twilightPrice: 30,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/nevada/las-vegas' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 50.00, walkPrice: 35.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/nevada/las-vegas', note: 'City-operated value course' }
+        ]
+      },
+      {
+        id: 'angel-park-las', hub: 'las', name: 'Angel Park Golf Club', city: 'Las Vegas, NV', distance: 8.2, rating: 4.4,
+        peakCart: 90, cartRange: '$55–$90 (Mountain / Palm)', walkPrice: null, walkPolicy: 'Call (702) 254-4653', twilightPrice: 55,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/nevada/las-vegas' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 90.00, walkPrice: null, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/nevada/las-vegas', note: '36-hole Summerlin public' }
+        ]
+      },
+      {
+        id: 'paiute-las', hub: 'las', name: 'Las Vegas Paiute Golf Resort', city: 'Las Vegas, NV', distance: 16.4, rating: 4.7,
+        peakCart: 139, cartRange: '$119 weekday / $139', walkPrice: null, walkPolicy: 'Cart included (Pete Dye)', twilightPrice: 95,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/nevada/mesquite-nv' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 119.00, walkPrice: null, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/nevada/mesquite-nv', note: 'Snow Mountain / Sun Mountain / Wolf' }
+        ]
+      },
+
+      // --- MESQUITE, NV ---
+      {
+        id: 'wolf-creek-mes', hub: 'mes', name: 'Wolf Creek Golf Club', city: 'Mesquite, NV', distance: 2.0, rating: 4.4,
+        peakCart: 330, cartRange: '$200–$330 seasonal ($280 twilight)', walkPrice: null, walkPolicy: 'Cart included (elevation changes)', twilightPrice: 280,
+        links: [{ source: 'Course Direct', url: 'https://golfwolfcreek.com/tee-time-rates/' }],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 230.00, walkPrice: null, source: 'Course Direct', url: 'https://golfwolfcreek.com/tee-time-rates/', note: 'Published seasonal rack rate' }
+        ]
+      },
+      {
+        id: 'palms-mes', hub: 'mes', name: 'Palms Golf Course', city: 'Mesquite, NV / Littlefield, AZ', distance: 2.5, rating: 4.0,
+        peakCart: 85, cartRange: 'Mesquite resort value', walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 55,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/nevada/mesquite-nv' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 85.00, walkPrice: null, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/nevada/mesquite-nv', note: 'Virgin River valley value' }
+        ]
+      },
+
+      // --- RENO / LAKE TAHOE, NV ---
+      {
+        id: 'lakeridge-rno', hub: 'rno', name: 'Lakeridge Golf Course', city: 'Reno, NV', distance: 4.5, rating: 4.4,
+        peakCart: 110, cartRange: 'Robert Trent Jones Sr. public', walkPrice: 75, walkPolicy: 'Walking allowed', twilightPrice: 65,
+        links: [{ source: 'Course Direct', url: 'https://golfthehighsierra.com/corporate-golf-events/' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 110.00, walkPrice: 75.00, source: 'Course Direct', url: 'https://golfthehighsierra.com/corporate-golf-events/', note: 'Signature island green 15th' }
+        ]
+      },
+      {
+        id: 'red-hawk-rno', hub: 'rno', name: 'Red Hawk Golf and Resort', city: 'Sparks, NV', distance: 10.5, rating: 4.4,
+        peakCart: 105, cartRange: 'Lakes & Hills 36-hole resort', walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 65,
+        links: [{ source: 'Course Direct', url: 'https://golfthehighsierra.com/corporate-golf-events/' }],
+        slots: [
+          { time: '09:20 AM', minutes: 560, window: 'morning', cartPrice: 105.00, walkPrice: null, source: 'Course Direct', url: 'https://golfthehighsierra.com/corporate-golf-events/', note: 'Sparks 36-hole facility' }
+        ]
+      },
+
+      // --- DENVER / FRONT RANGE, CO ---
+      {
+        id: 'city-park-den', hub: 'den', name: 'City Park Golf Course', city: 'Denver, CO', distance: 3.0, rating: 4.4,
+        peakCart: 68, cartRange: 'City of Denver public (walkable)', walkPrice: 48, walkPolicy: 'Walking & push carts welcome', twilightPrice: 32,
+        links: [
+          { source: 'Course Direct', url: 'https://www.cityofdenvergolf.com/info/rates/' },
+          { source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/colorado/denver' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 68.00, walkPrice: 48.00, source: 'Course Direct', url: 'https://www.cityofdenvergolf.com/info/rates/', note: 'Downtown Denver skyline views' }
+        ]
+      },
+      {
+        id: 'fossil-trace-den', hub: 'den', name: 'Fossil Trace Golf Club', city: 'Golden, CO', distance: 14.5, rating: 4.6,
+        peakCart: 135, cartRange: 'Golf Digest Must Play', walkPrice: 105, walkPolicy: 'Walking allowed', twilightPrice: 75,
+        links: [{ source: 'Course Direct', url: 'https://fossiltrace.com/rates/' }],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 135.00, walkPrice: 105.00, source: 'Course Direct', url: 'https://fossiltrace.com/rates/', note: 'Golden foothills championship' }
+        ]
+      },
+
+      // --- ASPEN / MOUNTAIN, CO ---
+      {
+        id: 'aspen-gc', hub: 'ase', name: 'Aspen Golf Club', city: 'Aspen, CO', distance: 2.0, rating: 4.5,
+        peakCart: 165, cartRange: 'Aspen municipal championship', walkPrice: 130, walkPolicy: 'Walking allowed', twilightPrice: 95,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/colorado/denver' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 165.00, walkPrice: 130.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/colorado/denver', note: 'Roaring Fork Valley muni' }
+        ]
+      },
+
+      // --- SALT LAKE CITY, UT ---
+      {
+        id: 'bonneville-slc', hub: 'slc', name: 'Bonneville Golf Course', city: 'Salt Lake City, UT', distance: 4.0, rating: 4.4,
+        peakCart: 62, cartRange: 'SLC east-bench signature muni', walkPrice: 42, walkPolicy: 'Walking allowed', twilightPrice: 30,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/utah/salt-lake-city' }],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 62.00, walkPrice: 42.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/utah/salt-lake-city', note: 'SLC municipal classic' }
+        ]
+      },
+      {
+        id: 'south-mountain-slc', hub: 'slc', name: 'South Mountain Golf Course', city: 'Draper, UT', distance: 15.0, rating: 4.3,
+        peakCart: 66, cartRange: 'Salt Lake County foothills', walkPrice: 46, walkPolicy: 'Walking allowed', twilightPrice: 34,
+        links: [{ source: 'Course Direct', url: 'https://www.saltlakecounty.gov/parks-recreation/facilities-and-golf/golf/south-mountain/' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 66.00, walkPrice: 46.00, source: 'Course Direct', url: 'https://www.saltlakecounty.gov/parks-recreation/facilities-and-golf/golf/south-mountain/', note: 'Wasatch foothill views' }
+        ]
+      },
+      {
+        id: 'wasatch-mtn-slc', hub: 'slc', name: 'Wasatch Mountain Golf Course', city: 'Midway, UT', distance: 42.0, rating: 4.6,
+        peakCart: 78, cartRange: '36 holes (Mountain / Lake)', walkPrice: 54, walkPolicy: 'Walking allowed', twilightPrice: 42,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.top100golfcourses.com/golf-course/wasatch-mountain-mountain' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 78.00, walkPrice: 54.00, source: 'TrueGreenFee', url: 'https://www.top100golfcourses.com/golf-course/wasatch-mountain-mountain', note: '42 mi southeast in Midway' }
+        ]
+      },
+
+      // --- ST. GEORGE, UT ---
+      {
+        id: 'ledges-sgu', hub: 'sgu', name: 'The Ledges of St. George', city: 'St. George, UT', distance: 7.0, rating: 4.4,
+        peakCart: 125, cartRange: 'Red rock desert course', walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 75,
+        links: [{ source: 'Course Direct', url: 'https://golfthehighsierra.com/corporate-golf-events/' }],
+        slots: [
+          { time: '08:50 AM', minutes: 530, window: 'morning', cartPrice: 125.00, walkPrice: null, source: 'Course Direct', url: 'https://golfthehighsierra.com/corporate-golf-events/', note: 'Snow Canyon red rock views' }
+        ]
+      },
+
+      // --- MYRTLE BEACH, SC ---
+      {
+        id: 'myrtlewood-myr', hub: 'myr', name: 'Myrtlewood Golf Club', city: 'Myrtle Beach, SC', distance: 3.5, rating: 4.3,
+        peakCart: 89, cartRange: 'Palmetto & PineHills 36 holes', walkPrice: 65, walkPolicy: 'Walking-friendly', twilightPrice: 55,
+        links: [{ source: 'Course Direct', url: 'https://www.myrtlewoodgolf.com/' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 89.00, walkPrice: 65.00, source: 'Course Direct', url: 'https://www.myrtlewoodgolf.com/', note: 'Heart of Myrtle Beach' }
+        ]
+      },
+      {
+        id: 'caledonia-myr', hub: 'myr', name: 'Caledonia Golf & Fish Club', city: 'Pawleys Island, SC', distance: 24.0, rating: 4.8,
+        peakCart: 245, cartRange: 'Top 100 Public (Pawleys Island)', walkPrice: null, walkPolicy: 'Cart / Finn Scooter', twilightPrice: 155,
+        links: [{ source: 'Course Direct', url: 'https://caledoniagolfandfishclub.com/rates-specials/' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 245.00, walkPrice: null, source: 'Course Direct', url: 'https://caledoniagolfandfishclub.com/rates-specials/', note: 'Hammock Coast classic' }
+        ]
+      },
+      {
+        id: 'true-blue-myr', hub: 'myr', name: 'True Blue Golf Club', city: 'Pawleys Island, SC', distance: 25.0, rating: 4.7,
+        peakCart: 215, cartRange: 'Mike Strantz championship', walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 135,
+        links: [{ source: 'Course Direct', url: 'https://www.truebluegolf.com/rates-specials/' }],
+        slots: [
+          { time: '09:20 AM', minutes: 560, window: 'morning', cartPrice: 215.00, walkPrice: null, source: 'Course Direct', url: 'https://www.truebluegolf.com/rates-specials/', note: 'Sister course to Caledonia' }
+        ]
+      },
+
+      // --- CHARLESTON / HILTON HEAD, SC ---
+      {
+        id: 'shipyard-chs', hub: 'chs', name: 'Shipyard Golf Club', city: 'Hilton Head Island, SC', distance: 92.0, rating: 3.9,
+        peakCart: 125, cartRange: '27-hole Hilton Head resort', walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 79,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/georgia/savannah/bacon-park-golf-course' }],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 125.00, walkPrice: null, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/georgia/savannah/bacon-park-golf-course', note: 'Hilton Head Island (92 mi)' }
+        ]
+      },
+
+      // --- PINEHURST / SANDHILLS, NC ---
+      {
+        id: 'pinehurst-sop', hub: 'sop', name: 'Pinehurst Resort (No. 2 / No. 4)', city: 'Pinehurst, NC', distance: 1.0, rating: 4.8,
+        peakCart: 525, cartRange: 'Resort / caddie / cart-path-only', walkPrice: 495, walkPolicy: 'Walking & caddie tradition', twilightPrice: null,
+        links: [{ source: 'Course Direct', url: 'https://www.pinehurst.com/golf/' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 525.00, walkPrice: 495.00, source: 'Course Direct', url: 'https://www.pinehurst.com/golf/', note: 'Carts restricted to paths' }
+        ]
+      },
+      {
+        id: 'tobacco-road-sop', hub: 'sop', name: 'Tobacco Road Golf Club', city: 'Sanford, NC', distance: 26.0, rating: 4.8,
+        peakCart: 245, cartRange: 'Mike Strantz Sandhills icon', walkPrice: 215, walkPolicy: 'Push-cart walkable', twilightPrice: 145,
+        links: [{ source: 'Course Direct', url: 'https://tobaccoroadgolf.com/need-to-know/' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 245.00, walkPrice: 215.00, source: 'Course Direct', url: 'https://tobaccoroadgolf.com/need-to-know/', note: '30 min from Pinehurst & Raleigh' }
+        ]
+      },
+
+      // --- RALEIGH / DURHAM, NC ---
+      {
+        id: 'lonnie-poole-rdu', hub: 'rdu', name: 'Lonnie Poole Golf Course', city: 'Raleigh, NC', distance: 3.5, rating: 4.6,
+        peakCart: 115, cartRange: 'Arnold Palmer Signature (NC State)', walkPrice: 85, walkPolicy: 'Walking rates available', twilightPrice: 65,
+        links: [{ source: 'Course Direct', url: 'https://lonniepoolegolfcourse.com/daily-rates/' }],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 115.00, walkPrice: 85.00, source: 'Course Direct', url: 'https://lonniepoolegolfcourse.com/daily-rates/', note: 'NC State University course' }
+        ]
+      },
+      {
+        id: 'duke-golf-rdu', hub: 'rdu', name: 'Duke University Golf Club', city: 'Durham, NC', distance: 24.0, rating: 4.6,
+        peakCart: 145, cartRange: 'RTJ championship (+$25 push cart)', walkPrice: 115, walkPolicy: 'Walking allowed ($25 push cart)', twilightPrice: 85,
+        links: [{ source: 'Course Direct', url: 'https://golf.duke.edu/golf/course-rates/' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 145.00, walkPrice: 115.00, source: 'Course Direct', url: 'https://golf.duke.edu/golf/course-rates/', note: 'Durham championship layout' }
+        ]
+      },
+
+      // --- NASHVILLE, TN ---
+      {
+        id: 'harpeth-hills-bna', hub: 'bna', name: 'Harpeth Hills Golf Course', city: 'Nashville, TN', distance: 9.5, rating: 4.5,
+        peakCart: 58, cartRange: 'Nashville Metro municipal', walkPrice: 38, walkPolicy: 'Walking allowed', twilightPrice: 30,
+        links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/' }],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 58.00, walkPrice: 38.00, source: 'GolfNow', url: 'https://www.golfnow.com/', note: 'Nashville Metro muni' }
+        ]
+      },
+      {
+        id: 'hermitage-bna', hub: 'bna', name: 'Hermitage Golf Course', city: 'Old Hickory, TN', distance: 14.5, rating: 4.6,
+        peakCart: 115, cartRange: "President's Reserve / General's Retreat", walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 69,
+        links: [{ source: 'GolfNow', url: 'https://www.golfnow.com/' }],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 115.00, walkPrice: null, source: 'GolfNow', url: 'https://www.golfnow.com/', note: '36-hole Old Hickory facility' }
+        ]
+      },
+
+      // --- NEW ORLEANS / BATON ROUGE, LA ---
+      {
+        id: 'bayou-oaks-msy', hub: 'msy', name: 'Bayou Oaks at City Park', city: 'New Orleans, LA', distance: 4.5, rating: 4.0,
+        peakCart: 95, cartRange: 'South / North Courses', walkPrice: 65, walkPolicy: 'Walking allowed', twilightPrice: 55,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/louisiana/new-orleans' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 95.00, walkPrice: 65.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/louisiana/new-orleans', note: 'New Orleans City Park' }
+        ]
+      },
+      {
+        id: 'bartholomew-msy', hub: 'msy', name: 'Joseph M. Bartholomew Muni', city: 'New Orleans, LA', distance: 6.0, rating: 4.2,
+        peakCart: 43, cartRange: '$43 weekday (+cart)', walkPrice: 33, walkPolicy: 'Walking allowed', twilightPrice: 28,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/louisiana/new-orleans' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 43.00, walkPrice: 33.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/louisiana/new-orleans', note: 'New Orleans municipal 18' }
+        ]
+      },
+      {
+        id: 'santa-maria-msy', hub: 'msy', name: 'Santa Maria Golf Course', city: 'Baton Rouge, LA', distance: 68.0, rating: 4.4,
+        peakCart: 58, cartRange: '$48–$58 w/ cart (BREC)', walkPrice: 38, walkPolicy: 'Walking allowed', twilightPrice: 34,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/louisiana/new-orleans' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 58.00, walkPrice: 38.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/louisiana/new-orleans', note: 'Baton Rouge Audubon Trail' }
+        ]
+      },
+
+      // --- AUSTIN, TX ---
+      {
+        id: 'hancock-aus', hub: 'aus', name: 'Hancock Golf Course (9-Hole)', city: 'Austin, TX', distance: 3.0, rating: 4.4,
+        peakCart: null, cartRange: '$20 flat walking-only', walkPrice: 20, walkPolicy: 'Walking only ($20 flat)', twilightPrice: 20,
+        links: [{ source: 'Course Direct', url: 'https://thegrassyissue.com/field-guide' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: null, walkPrice: 20.00, source: 'Course Direct', url: 'https://thegrassyissue.com/field-guide', note: 'Oldest course in TX ($20 walking only)' }
+        ]
+      },
+      {
+        id: 'lions-muni-aus', hub: 'aus', name: 'Lions Municipal Golf Course', city: 'Austin, TX', distance: 3.5, rating: 4.3,
+        peakCart: 62, cartRange: '$35 M–Th / $41 Fri / $44 Wknd (+cart)', walkPrice: 35, walkPolicy: 'Walking $35–$44 ($28 sunset)', twilightPrice: 28,
+        links: [{ source: 'Course Direct', url: 'https://thegrassyissue.com/field-guide' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 55.00, walkPrice: 35.00, dynamicPricing: 'austin-muni', source: 'Course Direct', url: 'https://thegrassyissue.com/field-guide', note: 'Austin muni ($35–$44 walk)' }
+        ]
+      },
+      {
+        id: 'roy-kizer-aus', hub: 'aus', name: 'Roy Kizer Golf Course', city: 'Austin, TX', distance: 7.0, rating: 4.3,
+        peakCart: 62, cartRange: '$35 M–Th / $41 Fri / $44 Wknd (+cart)', walkPrice: 35, walkPolicy: 'Walking $35–$44 ($28 sunset)', twilightPrice: 28,
+        links: [{ source: 'Course Direct', url: 'https://thegrassyissue.com/field-guide' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 55.00, walkPrice: 35.00, dynamicPricing: 'austin-muni', source: 'Course Direct', url: 'https://thegrassyissue.com/field-guide', note: 'Links-style Austin muni' }
+        ]
+      },
+
+      // --- HOUSTON, TX ---
+      {
+        id: 'memorial-park-hou', hub: 'hou', name: 'Memorial Park Golf Course', city: 'Houston, TX', distance: 4.5, rating: 4.5,
+        peakCart: 110, cartRange: '$55 res to $90 non-res wknd (+cart)', walkPrice: 55, walkPolicy: 'Walking allowed (Houston Muni)', twilightPrice: 45,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/texas/houston' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 90.00, walkPrice: 55.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/texas/houston', note: 'Tom Doak PGA Tour venue' }
+        ]
+      },
+      {
+        id: 'hermann-park-hou', hub: 'hou', name: 'Hermann Park Golf Course', city: 'Houston, TX', distance: 4.0, rating: 4.3,
+        peakCart: 58, cartRange: 'Houston public course', walkPrice: 38, walkPolicy: 'Walking allowed', twilightPrice: 32,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/texas/houston' }],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 58.00, walkPrice: 38.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/texas/houston', note: 'Inner-loop Houston muni' }
+        ]
+      },
+
+      // --- DALLAS / FORT WORTH, TX ---
+      {
+        id: 'tenison-dfw', hub: 'dfw', name: 'Tenison Park Golf Course', city: 'Dallas, TX', distance: 5.0, rating: 4.3,
+        peakCart: 66, cartRange: '$41 M–Th / $47 Fri–Sun (+$19 cart)', walkPrice: 41, walkPolicy: 'Walking $41–$47 ($30 twilight)', twilightPrice: 30,
+        links: [
+          { source: 'Course Direct', url: 'https://www.tenisonpark.com/' },
+          { source: 'Dallas Parks', url: 'https://www.dallasparks.org/656/Fees' }
+        ],
+        slots: [
+          { time: '08:10 AM', minutes: 490, window: 'morning', cartPrice: 60.00, walkPrice: 41.00, dynamicPricing: 'dallas-muni', source: 'Course Direct', url: 'https://www.tenisonpark.com/', note: 'City of Dallas ($41 M–Th / $47 Wknd)' },
+          { time: '02:30 PM', minutes: 870, window: 'afternoon', cartPrice: 49.00, walkPrice: 30.00, dynamicPricing: 'dallas-muni', source: 'Dallas Parks', url: 'https://www.dallasparks.org/656/Fees', note: 'Twilight rate ($30 M–Th / $36 Wknd)' }
+        ]
+      },
+      {
+        id: 'gc-dallas-dfw', hub: 'dfw', name: 'The Golf Club of Dallas', city: 'Dallas, TX', distance: 8.5, rating: 4.2,
+        peakCart: 50, cartRange: '$30 walk / $50 w/ cart (M–F)', walkPrice: 30, walkPolicy: 'Walking $30 ($20 twilight #1 / $15 twilight #2)', twilightPrice: 20,
+        links: [{ source: 'Course Direct', url: 'https://www.golfclubdallas.com/rates' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 50.00, walkPrice: 30.00, dynamicPricing: 'daily-fee', source: 'Course Direct', url: 'https://www.golfclubdallas.com/rates', note: 'Open–3 PM ($30 walk / $50 cart)' },
+          { time: '03:15 PM', minutes: 915, window: 'afternoon', cartPrice: 40.00, walkPrice: 20.00, dynamicPricing: 'daily-fee', source: 'Course Direct', url: 'https://www.golfclubdallas.com/rates', note: 'Twilight #1 ($20 walk / $40 cart)' }
+        ]
+      },
+      {
+        id: 'luna-vista-dfw', hub: 'dfw', name: 'Luna Vista Golf Course', city: 'Dallas, TX', distance: 11.5, rating: 4.1,
+        peakCart: 66, cartRange: '$41 M–Th / $47 Fri–Sun (+$19 cart)', walkPrice: 41, walkPolicy: 'Walking $41–$47 ($23–$30 sundown)', twilightPrice: 30,
+        links: [
+          { source: 'Course Direct', url: 'https://www.lunavistagolf.com/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/dallas-fort-worth' }
+        ],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 60.00, walkPrice: 41.00, dynamicPricing: 'dallas-muni', source: 'Course Direct', url: 'https://www.lunavistagolf.com/', note: 'Dallas Parks municipal rate' }
+        ]
+      },
+
+      // --- SAN ANTONIO, TX ---
+      {
+        id: 'brackenridge-sat', hub: 'sat', name: 'Brackenridge Park Golf Course', city: 'San Antonio, TX', distance: 2.0, rating: 4.2,
+        peakCart: 87, cartRange: '$56 wkday / $68 wknd (+$19 cart)', walkPrice: 56, walkPolicy: 'Walking $56 wkday / $68 wknd ($40 twilight)', twilightPrice: 40,
+        links: [
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/san-antonio/walking-golf-courses' },
+          { source: 'Alamo City Trail', url: 'https://www.greenfeetracker.com/texas/san-antonio/alamo-city-golf-trail' }
+        ],
+        slots: [
+          { time: '08:00 AM', minutes: 480, window: 'morning', cartPrice: 75.00, walkPrice: 56.00, dynamicPricing: 'alamo-trail', source: 'Alamo City Trail', url: 'https://www.greenfeetracker.com/texas/san-antonio/walking-golf-courses', note: 'Historic Alamo City Golf Trail ($56 walk)' },
+          { time: '02:45 PM', minutes: 885, window: 'afternoon', cartPrice: 59.00, walkPrice: 40.00, dynamicPricing: 'alamo-trail', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/san-antonio/walking-golf-courses', note: 'Twilight walking $40' }
+        ]
+      },
+      {
+        id: 'riverside-sat', hub: 'sat', name: 'Riverside Golf Course', city: 'San Antonio, TX', distance: 3.1, rating: 4.1,
+        peakCart: 87, cartRange: '$56 wkday / $68 wknd (+$19 cart)', walkPrice: 56, walkPolicy: 'Walking $56 wkday ($40 twilight)', twilightPrice: 40,
+        links: [{ source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/san-antonio/walking-golf-courses' }],
+        slots: [
+          { time: '08:50 AM', minutes: 530, window: 'morning', cartPrice: 75.00, walkPrice: 56.00, dynamicPricing: 'alamo-trail', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/san-antonio/walking-golf-courses', note: 'Walking allowed ($56 wkday)' }
+        ]
+      },
+      {
+        id: 'quarry-sat', hub: 'sat', name: 'The Quarry Golf Course', city: 'San Antonio, TX', distance: 5.1, rating: 4.5,
+        peakCart: 95, cartRange: 'San Antonio daily-fee ($55–$95)', walkPrice: 55, walkPolicy: 'Check course for walking hours', twilightPrice: 45,
+        links: [{ source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/san-antonio' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 75.00, walkPrice: 55.00, dynamicPricing: 'daily-fee', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/san-antonio', note: 'Back nine built in 100-ft limestone quarry' }
+        ]
+      },
+
+      // --- LUBBOCK, TX ---
+      {
+        id: 'meadowbrook-lbb', hub: 'lbb', name: 'Meadowbrook Golf Club', city: 'Lubbock, TX', distance: 1.7, rating: 3.6,
+        peakCart: 45, cartRange: '$20–$30 walk/ride (specials)', walkPrice: 20, walkPolicy: 'Walking $20 (Junior/Senior/Member)', twilightPrice: 20,
+        links: [
+          { source: 'Course Direct', url: 'https://www.meadowbrooklubbock.com/Rates' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/lubbock' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 30.00, walkPrice: 20.00, dynamicPricing: 'lubbock-muni', source: 'Course Direct', url: 'https://www.meadowbrooklubbock.com/Rates', note: 'Lubbock municipal ($20 walk / $30 ride)' }
+        ]
+      },
+      {
+        id: 'rawls-lbb', hub: 'lbb', name: 'The Rawls Course at Texas Tech', city: 'Lubbock, TX', distance: 4.5, rating: 4.6,
+        peakCart: 95, cartRange: 'Includes cart & range balls', walkPrice: 75, walkPolicy: 'Walking allowed (Tom Doak design)', twilightPrice: 55,
+        links: [
+          { source: 'Course Direct', url: 'https://www.therawlscourse.com/rates/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/lubbock' }
+        ],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 95.00, walkPrice: 75.00, dynamicPricing: 'daily-fee', source: 'Course Direct', url: 'https://www.therawlscourse.com/rates/', note: 'Texas Tech championship course' }
+        ]
+      },
+
+      // --- AMARILLO, TX ---
+      {
+        id: 'ross-rogers-ama', hub: 'ama', name: 'Ross Rogers Golf Complex (WildHorse & Mustang)', city: 'Amarillo, TX', distance: 3.5, rating: 4.4,
+        peakCart: 55, cartRange: '$34 M–Th / $37 Fri–Sun (+cart)', walkPrice: 34, walkPolicy: 'Walking $34 M–Th / $37 Fri–Sun', twilightPrice: 26,
+        links: [{ source: 'Course Direct', url: 'https://www.playgolfamarillo.com/comanche-trail/prices-fees-993' }],
+        slots: [
+          { time: '08:20 AM', minutes: 500, window: 'morning', cartPrice: 52.00, walkPrice: 34.00, dynamicPricing: 'amarillo-muni', source: 'Course Direct', url: 'https://www.playgolfamarillo.com/comanche-trail/prices-fees-993', note: 'City of Amarillo 36-hole complex' }
+        ]
+      },
+      {
+        id: 'comanche-trail-ama', hub: 'ama', name: 'Comanche Trail Golf Complex (Arrowhead & Tomahawk)', city: 'Amarillo, TX', distance: 3.3, rating: 4.4,
+        peakCart: 52, cartRange: '$31 M–Th / $34 Fri–Sun (+cart)', walkPrice: 31, walkPolicy: 'Walking $31 M–Th / $34 Fri–Sun', twilightPrice: 24,
+        links: [
+          { source: 'Course Direct', url: 'https://www.playgolfamarillo.com/comanche-trail/prices-fees' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/amarillo/comanche-trail-golf-course' }
+        ],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 49.00, walkPrice: 31.00, dynamicPricing: 'amarillo-muni', source: 'Course Direct', url: 'https://www.playgolfamarillo.com/comanche-trail/prices-fees', note: 'City of Amarillo ($31 M–Th / $34 Wknd)' }
+        ]
+      },
+
+      // --- EL PASO, TX ---
+      {
+        id: 'ascarate-elp', hub: 'elp', name: 'Ascarate Golf Course', city: 'El Paso, TX', distance: 4.5, rating: 4.3,
+        peakCart: 47, cartRange: '$26 Tue–Fri / $31 Wknd (+$16 cart)', walkPrice: 26, walkPolicy: 'Walking $26–$31 ($17 twilight / $16 super)', twilightPrice: 17,
+        links: [{ source: 'El Paso County', url: 'https://www.epcounty.com/821/Greens-Fees' }],
+        slots: [
+          { time: '08:00 AM', minutes: 480, window: 'morning', cartPrice: 42.00, walkPrice: 26.00, dynamicPricing: 'elpaso-muni', source: 'El Paso County', url: 'https://www.epcounty.com/821/Greens-Fees', note: 'Regular Play Tue–Fri ($26 walk + $16 cart)' },
+          { time: '01:30 PM', minutes: 810, window: 'afternoon', cartPrice: 33.00, walkPrice: 17.00, dynamicPricing: 'elpaso-muni', source: 'El Paso County', url: 'https://www.epcounty.com/821/Greens-Fees', note: 'Daily Twilight after 12 PM ($17 walk / $33 cart)' }
+        ]
+      },
+      {
+        id: 'painted-dunes-elp', hub: 'elp', name: 'Painted Dunes Desert Golf Course', city: 'El Paso, TX', distance: 14.2, rating: 4.5,
+        peakCart: 65, cartRange: '$54 wkday / $65 wknd w/ cart', walkPrice: 39, walkPolicy: 'Walking $39 wkday / $49 wknd ($33 twilight)', twilightPrice: 33,
+        links: [
+          { source: 'Course Direct', url: 'https://painteddunes.com/rates/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/texas/el-paso/painted-dunes-desert-golf-course' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 54.00, walkPrice: 39.00, dynamicPricing: 'daily-fee', source: 'Course Direct', url: 'https://painteddunes.com/rates/', note: '27-hole desert layout ($39 walk / $54 cart)' },
+          { time: '02:15 PM', minutes: 855, window: 'afternoon', cartPrice: 43.00, walkPrice: 33.00, dynamicPricing: 'daily-fee', source: 'Course Direct', url: 'https://painteddunes.com/rates/', note: 'Twilight 2 PM ($33 walk / $43 cart)' }
+        ]
+      },
+      {
+        id: 'butterfield-trail-elp', hub: 'elp', name: 'Butterfield Trail Golf Club', city: 'El Paso, TX', distance: 9.6, rating: 4.1,
+        peakCart: 110, cartRange: '$65–$110 Tom Fazio daily-fee', walkPrice: 65, walkPolicy: 'Check pro shop for walking policy', twilightPrice: 55,
+        links: [
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/blog/golf-green-fees-el-paso-2026' },
+          { source: 'GolfNow', url: 'https://www.golfnow.co.uk/tee-times/facility/11971-butterfield-trail-golf-club/search' }
+        ],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 85.00, walkPrice: 65.00, dynamicPricing: 'daily-fee', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/blog/golf-green-fees-el-paso-2026', note: 'Tom Fazio desert dunes ($65–$110)' }
+        ]
+      },
+
+      // --- ALBUQUERQUE / SANTA FE, NM ---
+      {
+        id: 'unm-champ-abq', hub: 'abq', name: 'UNM Championship Golf Course', city: 'Albuquerque, NM', distance: 4.5, rating: 4.5,
+        peakCart: 75, cartRange: 'Public walking & riding', walkPrice: 55, walkPolicy: 'Walking allowed', twilightPrice: 39,
+        links: [{ source: 'Supreme Golf', url: 'https://www.golfpass.com/travel-advisor/courses/22552-championship-golf-course-at-university-of-new-mexico' }],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 75.00, walkPrice: 55.00, source: 'Supreme Golf', url: 'https://www.golfpass.com/travel-advisor/courses/22552-championship-golf-course-at-university-of-new-mexico', note: 'University of New Mexico' }
+        ]
+      },
+      {
+        id: 'paako-ridge-abq', hub: 'abq', name: 'Paa-Ko Ridge Golf Club', city: 'Sandia Park, NM', distance: 22.0, rating: 4.7,
+        peakCart: 140, cartRange: '~$140 Sandias mountain course', walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 95,
+        links: [{ source: 'Supreme Golf', url: 'https://www.golfpass.com/travel-advisor/courses/22672-paa-ko-ridge-golf-club-course-2' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 140.00, walkPrice: null, source: 'Supreme Golf', url: 'https://www.golfpass.com/travel-advisor/courses/22672-paa-ko-ridge-golf-club-course-2', note: 'Sandia Park mountain golf' }
+        ]
+      },
+
+      // --- PORTLAND, OR ---
+      {
+        id: 'eastmoreland-pdx', hub: 'pdx', name: 'Eastmoreland Golf Course', city: 'Portland, OR', distance: 5.5, rating: 4.3,
+        peakCart: 68, cartRange: 'Portland municipal (walkable)', walkPrice: 48, walkPolicy: 'Walking allowed', twilightPrice: 34,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/oregon/portland/walking-golf-courses' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 68.00, walkPrice: 48.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/oregon/portland/walking-golf-courses', note: 'Classic Portland muni' }
+        ]
+      },
+      {
+        id: 'heron-lakes-pdx', hub: 'pdx', name: 'Heron Lakes (Great Blue)', city: 'Portland, OR', distance: 8.5, rating: 4.1,
+        peakCart: 72, cartRange: '$53.48 GolfPass sample', walkPrice: 49.99, walkPolicy: 'Walking allowed', twilightPrice: 36,
+        links: [{ source: 'Supreme Golf', url: 'https://www.golfpass.com/travel-advisor/courses/68-heron-lakes-golf-club-great-blue-course' }],
+        slots: [
+          { time: '11:55 AM', minutes: 715, window: 'midday', cartPrice: 69.99, walkPrice: 49.99, source: 'Supreme Golf', url: 'https://www.golfpass.com/travel-advisor/courses/68-heron-lakes-golf-club-great-blue-course', note: 'Great Blue / Greenback' }
+        ]
+      },
+      {
+        id: 'chehalem-glenn-pdx', hub: 'pdx', name: 'Chehalem Glenn Golf Course', city: 'Newberg, OR', distance: 23.0, rating: 4.3,
+        peakCart: 67, cartRange: '$49 wkday / $67 wknd / $38 twilight', walkPrice: 49, walkPolicy: 'Walking $49 wkday / $67 wknd', twilightPrice: 38,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/oregon/portland' }],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 69.00, walkPrice: 49.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/oregon/portland', note: '23 mi SW in Newberg' }
+        ]
+      },
+
+      // --- SEATTLE / TACOMA, WA ---
+      {
+        id: 'west-seattle-sea', hub: 'sea', name: 'West Seattle Golf Course', city: 'Seattle, WA', distance: 5.5, rating: 4.3,
+        peakCart: 75.5, cartRange: '$47.50 M–F / $53.50 Wknd (+$22 cart)', walkPrice: 47.5, walkPolicy: 'Walking $47.50 M–F / $53.50 Wknd', twilightPrice: 39,
+        links: [
+          { source: 'Course Direct', url: 'https://www.seattlegolf.com/westseattle/rates/' },
+          { source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/washington/seattle/west-seattle-golf-course' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 69.50, walkPrice: 47.50, dynamicPricing: 'west-seattle-am', source: 'Course Direct', url: 'https://www.seattlegolf.com/westseattle/rates/', note: 'Published walking + $22 cart' }
+        ]
+      },
+      {
+        id: 'chambers-bay-sea', hub: 'sea', name: 'Chambers Bay Golf Course', city: 'University Place, WA', distance: 38.0, rating: 4.7,
+        peakCart: null, cartRange: 'Walking-only ($149 winter – $325 summer)', walkPrice: 149, walkPolicy: 'Walking-only (push cart included)', twilightPrice: 120,
+        links: [{ source: 'Course Direct', url: 'https://chambersbaygolf.com/' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: null, walkPrice: 149.00, source: 'Course Direct', url: 'https://chambersbaygolf.com/', note: 'Walking-only U.S. Open links (push cart incl.)' }
+        ]
+      },
+
+      // --- DETROIT METRO, MI ---
+      {
+        id: 'rackham-dtw', hub: 'dtw', name: 'Rackham Golf Course', city: 'Huntington Woods, MI', distance: 12.5, rating: 3.9,
+        peakCart: 48, cartRange: 'Detroit Parks $25–$38', walkPrice: 32, walkPolicy: 'Walking allowed (Donald Ross)', twilightPrice: 25,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/michigan/detroit' }],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 48.00, walkPrice: 32.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/michigan/detroit', note: '1924 Donald Ross muni' }
+        ]
+      },
+      {
+        id: 'dearborn-hills-dtw', hub: 'dtw', name: 'Dearborn Hills Golf Course', city: 'Dearborn, MI', distance: 13.0, rating: 3.6,
+        peakCart: 45, cartRange: '$27 weekday (+cart)', walkPrice: 27, walkPolicy: 'Walking $27 weekday', twilightPrice: 22,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/michigan/detroit' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 45.00, walkPrice: 27.00, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/michigan/detroit', note: 'Most affordable Detroit tracked' }
+        ]
+      },
+      {
+        id: 'shepherds-hollow-dtw', hub: 'dtw', name: "Shepherd's Hollow Golf Club", city: 'Clarkston, MI', distance: 35.0, rating: 4.3,
+        peakCart: 100, cartRange: '$65–$100 Oakland County', walkPrice: null, walkPolicy: 'Cart included', twilightPrice: 65,
+        links: [{ source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/michigan/detroit' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 100.00, walkPrice: null, source: 'TrueGreenFee', url: 'https://www.greenfeetracker.com/michigan/detroit', note: '27-hole Clarkston daily fee' }
+        ]
+      },
+
+      // --- NORTHERN MICHIGAN ---
+      {
+        id: 'arcadia-bluffs-tvc', hub: 'tvc', name: 'Arcadia Bluffs Golf Club', city: 'Arcadia, MI', distance: 48.0, rating: 4.6,
+        peakCart: 275, cartRange: 'Bluffs & South Courses', walkPrice: 245, walkPolicy: 'Walking welcome', twilightPrice: 165,
+        links: [{ source: 'Course Direct', url: 'https://arcadiabluffs.com/' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 275.00, walkPrice: 245.00, source: 'Course Direct', url: 'https://arcadiabluffs.com/', note: 'Lake Michigan bluff links' }
+        ]
+      },
+
+      // --- MILWAUKEE / KOHLER, WI ---
+      {
+        id: 'erin-hills-mke', hub: 'mke', name: 'Erin Hills Golf Course', city: 'Hartford, WI', distance: 34.0, rating: 4.8,
+        peakCart: null, cartRange: 'Walking-only U.S. Open venue', walkPrice: 365, walkPolicy: 'Walking-only (caddie optional)', twilightPrice: null,
+        links: [{ source: 'Course Direct', url: 'https://www.greenfeetracker.com/' }],
+        slots: [
+          { time: '08:50 AM', minutes: 530, window: 'morning', cartPrice: null, walkPrice: 365.00, source: 'Course Direct', url: 'https://www.greenfeetracker.com/', note: 'Walking-only 2017 U.S. Open site' }
+        ]
+      },
+      {
+        id: 'whistling-straits-mke', hub: 'mke', name: 'Whistling Straits Golf Course', city: 'Sheboygan, WI', distance: 55.0, rating: 4.8,
+        peakCart: null, cartRange: 'Walking & caddie (Lake Michigan)', walkPrice: 495, walkPolicy: 'Walking & caddie required', twilightPrice: null,
+        links: [{ source: 'Course Direct', url: 'https://www.greenfeetracker.com/' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: null, walkPrice: 495.00, source: 'Course Direct', url: 'https://www.greenfeetracker.com/', note: '55 mi north on Lake Michigan' }
+        ]
+      },
+
+      // --- BOSTON METRO, MA ---
+      {
+        id: 'george-wright-bos', hub: 'bos', name: 'George Wright Golf Course', city: 'Hyde Park / Boston, MA', distance: 7.2, rating: 4.5,
+        peakCart: 75, cartRange: '$46 wkday / $55 wknd (+$20 cart)', walkPrice: 46, walkPolicy: 'Walking $46 wkday / $55 wknd', twilightPrice: 36,
+        links: [
+          { source: 'Course Direct', url: 'https://cityofbostongolf.com/george-wright-golf-course/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/massachusetts/boston/george-wright' }
+        ],
+        slots: [
+          { time: '08:10 AM', minutes: 490, window: 'morning', cartPrice: 66.00, walkPrice: 46.00, dynamicPricing: 'boston-muni', source: 'Course Direct', url: 'https://cityofbostongolf.com/rates/', note: 'Donald Ross muni ($46 wkday / $55 wknd)' }
+        ]
+      },
+      {
+        id: 'franklin-park-bos', hub: 'bos', name: 'William J. Devine Golf Course (Franklin Park)', city: 'Boston, MA', distance: 4.5, rating: 4.2,
+        peakCart: 75, cartRange: '$46 wkday / $55 wknd (+$20 cart)', walkPrice: 46, walkPolicy: 'Walking $46 wkday / $55 wknd', twilightPrice: 36,
+        links: [
+          { source: 'Course Direct', url: 'https://cityofbostongolf.com/william-j-devine-golf-course/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/massachusetts/boston' }
+        ],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 66.00, walkPrice: 46.00, dynamicPricing: 'boston-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/massachusetts/boston', note: '2nd oldest public course in US ($46 wkday)' }
+        ]
+      },
+      {
+        id: 'ponkapoag-bos', hub: 'bos', name: 'Ponkapoag Golf Course', city: 'Canton, MA', distance: 11.7, rating: 3.1,
+        peakCart: 47, cartRange: '$27 Mon–Thu state green fee (+cart)', walkPrice: 27, walkPolicy: 'Walking $27 Mon–Thu (Mass.gov)', twilightPrice: 19,
+        links: [{ source: 'Mass.gov', url: 'https://www.mass.gov/location-details/green-fees' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 47.00, walkPrice: 27.00, dynamicPricing: 'state-muni', source: 'Mass.gov', url: 'https://www.mass.gov/location-details/green-fees', note: 'State DCR course ($27 Mon–Thu 18H)' }
+        ]
+      },
+
+      // --- CAPE COD & PLYMOUTH, MA ---
+      {
+        id: 'pinehills-pym', hub: 'pym', name: 'Pinehills Golf Club (Jones & Nicklaus)', city: 'Plymouth, MA', distance: 1.5, rating: 4.7,
+        peakCart: 175, cartRange: '$95–$140 wkday / $105–$175 wknd (cart incl.)', walkPrice: 95, walkPolicy: 'Cart & range balls included ($85 twilight)', twilightPrice: 85,
+        links: [
+          { source: 'Course Direct', url: 'https://www.pinehillsgolf.com/rates-policies/' },
+          { source: 'GolfNow', url: 'https://www.golfnow.com/tee-times/facility/4981-pinehills-golf-club-jones-course/search' }
+        ],
+        slots: [
+          { time: '08:20 AM', minutes: 500, window: 'morning', cartPrice: 100.00, walkPrice: 100.00, dynamicPricing: 'resort-seasonal', source: 'Course Direct', url: 'https://www.pinehillsgolf.com/rates-policies/', note: 'Includes cart & range balls ($95–$175 seasonal)' },
+          { time: '02:15 PM', minutes: 855, window: 'afternoon', cartPrice: 85.00, walkPrice: 85.00, dynamicPricing: 'resort-seasonal', source: 'Course Direct', url: 'https://www.pinehillsgolf.com/rates-policies/', note: 'Twilight rate after 2 PM ($85)' }
+        ]
+      },
+      {
+        id: 'cape-cod-pym', hub: 'pym', name: 'Captains Golf Course & Cape Cod Public', city: 'Brewster / Cape Cod, MA', distance: 38.0, rating: 4.5,
+        peakCart: 95, cartRange: 'Cape Cod public rates from $48', walkPrice: 48, walkPolicy: 'Walking allowed (rates from $48)', twilightPrice: 38,
+        links: [{ source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/massachusetts/cape-cod' }],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 68.00, walkPrice: 48.00, dynamicPricing: 'cape-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/massachusetts/cape-cod', note: 'Cape Cod weekday rates from $48' }
+        ]
+      },
+
+      // --- NYC & LONG ISLAND, NY ---
+      {
+        id: 'bethpage-black-nyc', hub: 'nyc', name: 'Bethpage State Park (Black Course)', city: 'Farmingdale, NY', distance: 28.9, rating: 4.8,
+        peakCart: null, cartRange: 'Walking only ($70 NYS res / $140–$160 visitor)', walkPrice: 70, walkPolicy: 'Walking only (no carts)', twilightPrice: 55,
+        links: [
+          { source: 'Course Direct', url: 'https://www.bethpagegolfcourse.com/tee-times/' },
+          { source: 'Where2Golf', url: 'https://www.where2golf.com/usa-new-england/bethpage-state-park-black-course/' }
+        ],
+        slots: [
+          { time: '07:40 AM', minutes: 460, window: 'morning', cartPrice: null, walkPrice: 70.00, dynamicPricing: 'ny-state', source: 'Course Direct', url: 'https://www.bethpagegolfcourse.com/tee-times/', note: 'Walking only (~$70 NYS res / $140–$160 visitor)' }
+        ]
+      },
+      {
+        id: 'bethpage-red-nyc', hub: 'nyc', name: 'Bethpage State Park (Red / Green / Blue / Yellow)', city: 'Farmingdale, NY', distance: 28.9, rating: 4.5,
+        peakCart: 140, cartRange: '$38 NYS res / $90–$100 Red visitor (+$40 cart)', walkPrice: 38, walkPolicy: 'Walking $38 NYS res (Green/Blue/Yellow)', twilightPrice: 30,
+        links: [
+          { source: 'Course Direct', url: 'https://www.bethpagegolfcourse.com/tee-times/' },
+          { source: 'Where2Golf', url: 'https://www.where2golf.com/usa-new-england/bethpage-state-park-black-course/' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 78.00, walkPrice: 38.00, dynamicPricing: 'ny-state', source: 'Course Direct', url: 'https://www.bethpagegolfcourse.com/tee-times/', note: 'Green/Blue/Yellow $38 walk (+$40 cart)' }
+        ]
+      },
+      {
+        id: 'van-cortlandt-nyc', hub: 'nyc', name: 'Van Cortlandt Park Golf Course', city: 'Bronx, NY', distance: 11.0, rating: 4.1,
+        peakCart: 94, cartRange: '$54 wkday / $70 wknd (+cart)', walkPrice: 54, walkPolicy: 'Walking $54 wkday / $70 wknd', twilightPrice: 40,
+        links: [{ source: 'GolfNYC', url: 'https://www.golfnyc.com/van-cortlandt-rates/' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 84.00, walkPrice: 54.00, dynamicPricing: 'nyc-muni', source: 'GolfNYC', url: 'https://www.golfnyc.com/van-cortlandt-rates/', note: 'Oldest public course in US ($54 wkday)' }
+        ]
+      },
+
+      // --- SARATOGA SPRINGS / UPSTATE, NY ---
+      {
+        id: 'saratoga-spa-alb', hub: 'alb', name: 'Saratoga Spa Golf Course (Championship 18)', city: 'Saratoga Springs, NY', distance: 2.0, rating: 4.4,
+        peakCart: 65, cartRange: '$19 cart fee (NYS Parks 27-hole facility)', walkPrice: 31, walkPolicy: 'Walking allowed ($19 cart rental)', twilightPrice: 24,
+        links: [
+          { source: 'Course Direct', url: 'https://www.saratogaspagolf.com/golf/championship-rates' },
+          { source: 'GolfPass', url: 'https://www.golfpass.com/travel-advisor/courses/9715-championship-at-saratoga-spa-state-park' }
+        ],
+        slots: [
+          { time: '08:20 AM', minutes: 500, window: 'morning', cartPrice: 50.00, walkPrice: 31.00, dynamicPricing: 'ny-state', source: 'Course Direct', url: 'https://www.saratogaspagolf.com/golf/championship-rates', note: 'NYS State Park ($19 cart fee)' }
+        ]
+      },
+      {
+        id: 'saratoga-par3-alb', hub: 'alb', name: 'Saratoga Spa Par 29 Course', city: 'Saratoga Springs, NY', distance: 2.0, rating: 3.8,
+        peakCart: 40, cartRange: '$16 9H wkday / $24–$36 18H', walkPrice: 24, walkPolicy: 'Walking $16 (9H) / $24 (18H early)', twilightPrice: 16,
+        links: [{ source: 'Course Direct', url: 'https://www.saratogaspagolf.com/golf/par-3-rates' }],
+        slots: [
+          { time: '10:00 AM', minutes: 600, window: 'morning', cartPrice: 36.00, walkPrice: 24.00, dynamicPricing: 'ny-state', source: 'Course Direct', url: 'https://www.saratogaspagolf.com/golf/par-3-rates', note: 'Par 29 walking course ($16–$24)' }
+        ]
+      },
+
+      // --- BALTIMORE & MONTGOMERY CO., MD ---
+      {
+        id: 'needwood-bwi', hub: 'bwi', name: 'Needwood Golf Course (MCG)', city: 'Derwood, MD', distance: 27.1, rating: 4.4,
+        peakCart: 74, cartRange: 'Dynamic green fee (+$18 cart / $13 twilight)', walkPrice: 42, walkPolicy: 'Walking allowed (+$18 cart / $13 twilight)', twilightPrice: 32,
+        links: [
+          { source: 'MCG Golf', url: 'https://mcggolf.com/needwood-golf-course/' },
+          { source: 'Cart Rates', url: 'https://mcggolf.com/mcg-cart-pricing/' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 60.00, walkPrice: 42.00, dynamicPricing: 'mcg-county', source: 'MCG Golf', url: 'https://mcggolf.com/needwood-golf-course/', note: 'Montgomery County (+$18 cart)' }
+        ]
+      },
+      {
+        id: 'falls-road-bwi', hub: 'bwi', name: 'Falls Road Golf Course (MCG)', city: 'Potomac, MD', distance: 30.0, rating: 3.9,
+        peakCart: 74, cartRange: 'Dynamic green fee (+$18 cart / $13 twilight)', walkPrice: 42, walkPolicy: 'Walking allowed (+$18 cart)', twilightPrice: 32,
+        links: [
+          { source: 'MCG Golf', url: 'https://mcggolf.com/falls-road-golf-course/' },
+          { source: 'Cart Rates', url: 'https://mcggolf.com/mcg-cart-pricing/' }
+        ],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 60.00, walkPrice: 42.00, dynamicPricing: 'mcg-county', source: 'MCG Golf', url: 'https://mcggolf.com/falls-road-golf-course/', note: 'Montgomery County (+$18 cart)' }
+        ]
+      },
+      {
+        id: 'rocky-point-bwi', hub: 'bwi', name: 'Rocky Point Golf Course (Baltimore County)', city: 'Essex / Baltimore, MD', distance: 12.5, rating: 4.3,
+        peakCart: 75, cartRange: 'Baltimore County Golf public rates', walkPrice: 45, walkPolicy: 'Walking allowed (Baltimore County)', twilightPrice: 35,
+        links: [{ source: 'Baltimore County', url: 'https://baltimoregolfing.com/course/rocky-point/rocky-point-rates' }],
+        slots: [
+          { time: '08:45 AM', minutes: 525, window: 'morning', cartPrice: 63.00, walkPrice: 45.00, dynamicPricing: 'bco-county', source: 'Baltimore County', url: 'https://baltimoregolfing.com/course/rocky-point/rocky-point-rates', note: 'Waterfront Baltimore County course' }
+        ]
+      },
+
+      // --- OCEAN CITY, MD ---
+      {
+        id: 'eagles-landing-oce', hub: 'oce', name: "Eagle's Landing Golf Course", city: 'Berlin / Ocean City, MD', distance: 4.0, rating: 4.6,
+        peakCart: 95, cartRange: 'Dynamic pricing (from $31 wkday)', walkPrice: 31, walkPolicy: 'Walk/ride rates shown separately', twilightPrice: 31,
+        links: [
+          { source: 'Course Direct', url: 'https://www.eagleslandinggolf.com/courseinfo/golf-rates' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/maryland/ocean-city/eagles-landing-golf-course' }
+        ],
+        slots: [
+          { time: '08:15 AM', minutes: 495, window: 'morning', cartPrice: 51.00, walkPrice: 31.00, dynamicPricing: 'oc-dynamic', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/maryland/ocean-city/eagles-landing-golf-course', note: 'Sinepuxent Bay views (from $31 wkday)' }
+        ]
+      },
+      {
+        id: 'rum-pointe-oce', hub: 'oce', name: 'Rum Pointe Seaside Golf Links', city: 'Berlin / Ocean City, MD', distance: 5.5, rating: 4.5,
+        peakCart: 125, cartRange: 'Cart included ($49 twilight after 2 PM)', walkPrice: 75, walkPolicy: 'Cart included in green fees', twilightPrice: 49,
+        links: [
+          { source: 'Course Direct', url: 'https://rumpointe.com/ocean-city-md-golf-reservations/book-a-tee-time/' },
+          { source: 'GolfPass', url: 'https://www.golfpass.com/travel-advisor/courses/669-rum-pointe-golf-course' }
+        ],
+        slots: [
+          { time: '02:15 PM', minutes: 855, window: 'afternoon', cartPrice: 49.00, walkPrice: 49.00, dynamicPricing: 'oc-dynamic', source: 'GolfPass', url: 'https://www.golfpass.com/travel-advisor/courses/669-rum-pointe-golf-course', note: 'Pete Dye links ($49 twilight w/ cart)' }
+        ]
+      },
+      {
+        id: 'lighthouse-sound-oce', hub: 'oce', name: 'Links at Lighthouse Sound', city: 'Bishopville / Ocean City, MD', distance: 6.0, rating: 4.4,
+        peakCart: 145, cartRange: 'Dynamic pricing (incl. cart, range & GPS)', walkPrice: 95, walkPolicy: 'Cart, range balls & GPS included', twilightPrice: 65,
+        links: [{ source: 'Course Direct', url: 'https://lighthousesound.com/rates-fees/1000/' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 115.00, walkPrice: 95.00, dynamicPricing: 'oc-dynamic', source: 'Course Direct', url: 'https://lighthousesound.com/rates-fees/1000/', note: 'Includes cart, range balls & GPS' }
+        ]
+      },
+
+      // --- CLEVELAND METROPARKS, OH ---
+      {
+        id: 'manakiki-cle', hub: 'cle', name: 'Manakiki Golf Course', city: 'Willoughby Hills, OH', distance: 15.2, rating: 4.5,
+        peakCart: 58, cartRange: '$38 M–Th peak / $24 off-season (+cart)', walkPrice: 38, walkPolicy: 'Walking $38 peak / $24 off-season', twilightPrice: 24,
+        links: [
+          { source: 'Cleveland Metroparks', url: 'https://www.clevelandmetroparks.com/golf/pricing/green-fees' },
+          { source: 'Course Direct', url: 'https://www.clevelandmetroparks.com/golf/courses/manakiki-golf-course' }
+        ],
+        slots: [
+          { time: '08:10 AM', minutes: 490, window: 'morning', cartPrice: 56.00, walkPrice: 38.00, dynamicPricing: 'cle-muni', source: 'Cleveland Metroparks', url: 'https://www.clevelandmetroparks.com/golf/pricing/green-fees', note: 'Donald Ross championship ($38 M–Th / $24 off-season)' }
+        ]
+      },
+      {
+        id: 'sleepy-hollow-cle', hub: 'cle', name: 'Sleepy Hollow Golf Course', city: 'Brecksville / Cleveland, OH', distance: 13.9, rating: 4.4,
+        peakCart: 58, cartRange: '$38 M–Th peak / $24 off-season (+cart)', walkPrice: 38, walkPolicy: 'Walking $38 peak / $24 off-season', twilightPrice: 24,
+        links: [
+          { source: 'Cleveland Metroparks', url: 'https://www.clevelandmetroparks.com/golf/pricing/green-fees' },
+          { source: 'Course Direct', url: 'https://www.clevelandmetroparks.com/golf/courses/sleepy-hollow-golf-course' }
+        ],
+        slots: [
+          { time: '08:50 AM', minutes: 530, window: 'morning', cartPrice: 56.00, walkPrice: 38.00, dynamicPricing: 'cle-muni', source: 'Cleveland Metroparks', url: 'https://www.clevelandmetroparks.com/golf/pricing/green-fees', note: 'Stanley Thompson design ($38 M–Th peak)' }
+        ]
+      },
+      {
+        id: 'big-met-cle', hub: 'cle', name: 'Big Met Golf Course', city: 'Fairview Park, OH', distance: 8.4, rating: 4.4,
+        peakCart: 52, cartRange: 'Cleveland Metroparks public rates', walkPrice: 34, walkPolicy: 'Walking allowed (Metroparks)', twilightPrice: 22,
+        links: [{ source: 'Cleveland Metroparks', url: 'https://www.clevelandmetroparks.com/golf/pricing/green-fees' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 52.00, walkPrice: 34.00, dynamicPricing: 'cle-muni', source: 'Cleveland Metroparks', url: 'https://www.clevelandmetroparks.com/golf/pricing/green-fees', note: 'Rocky River valley Metroparks layout' }
+        ]
+      },
+
+      // --- COLUMBUS, OH ---
+      {
+        id: 'raymond-memorial-cmh', hub: 'cmh', name: 'Raymond Memorial Golf Course', city: 'Columbus, OH', distance: 5.5, rating: 3.9,
+        peakCart: 55, cartRange: '$35 wkday / $45 wknd w/ cart deals', walkPrice: 28, walkPolicy: 'Walking allowed (City of Columbus)', twilightPrice: 25,
+        links: [
+          { source: 'Course Direct', url: 'https://crpdgolf.com/golf-courses/raymond-memorial/' },
+          { source: 'TeeTimeGolfPass', url: 'https://teetimegolfpass.com/courses/oh/columbus/raymond-memorial/' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 35.00, walkPrice: 28.00, dynamicPricing: 'cbus-muni', source: 'TeeTimeGolfPass', url: 'https://teetimegolfpass.com/courses/oh/columbus/raymond-memorial/', note: 'City of Columbus muni ($35 M–Th w/ cart)' }
+        ]
+      },
+      {
+        id: 'champions-cmh', hub: 'cmh', name: 'Champions Golf Course', city: 'Columbus, OH', distance: 7.5, rating: 4.3,
+        peakCart: 60, cartRange: 'City of Columbus public rates', walkPrice: 34, walkPolicy: 'Walking allowed (Robert Trent Jones)', twilightPrice: 26,
+        links: [{ source: 'Course Direct', url: 'https://crpdgolf.com/golf-courses/champions-golf-course/' }],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 52.00, walkPrice: 34.00, dynamicPricing: 'cbus-muni', source: 'Course Direct', url: 'https://crpdgolf.com/golf-courses/champions-golf-course/', note: 'City of Columbus championship track' }
+        ]
+      },
+      {
+        id: 'mentel-memorial-cmh', hub: 'cmh', name: 'Mentel Memorial Golf Course', city: 'Galloway / Columbus, OH', distance: 10.5, rating: 4.3,
+        peakCart: 58, cartRange: 'City of Columbus public rates', walkPrice: 32, walkPolicy: 'Walking allowed (City of Columbus)', twilightPrice: 24,
+        links: [{ source: 'Course Direct', url: 'https://crpdgolf.com/golf-courses/mentel-memorial/' }],
+        slots: [
+          { time: '10:00 AM', minutes: 600, window: 'morning', cartPrice: 50.00, walkPrice: 32.00, dynamicPricing: 'cbus-muni', source: 'Course Direct', url: 'https://crpdgolf.com/golf-courses/mentel-memorial/', note: 'City of Columbus public layout' }
+        ]
+      },
+
+      // --- MINNEAPOLIS / ST. PAUL, MN ---
+      {
+        id: 'theodore-wirth-msp', hub: 'msp', name: 'Theodore Wirth Golf Club', city: 'Minneapolis, MN', distance: 7.1, rating: 4.1,
+        peakCart: 71, cartRange: '$47 walk / $71 w/ cart ($31 / $50 twilight)', walkPrice: 47, walkPolicy: 'Walking $47 ($31 twilight after 4 PM)', twilightPrice: 31,
+        links: [{ source: 'Minneapolis Parks', url: 'https://www.minneapolisparks.org/golf/courses/theodore_wirth_golf_club/' }],
+        slots: [
+          { time: '08:20 AM', minutes: 500, window: 'morning', cartPrice: 71.00, walkPrice: 47.00, dynamicPricing: 'mpls-muni', source: 'Minneapolis Parks', url: 'https://www.minneapolisparks.org/golf/courses/theodore_wirth_golf_club/', note: 'Historic MN public ($47 walk / $71 cart)' },
+          { time: '04:05 PM', minutes: 965, window: 'twilight', cartPrice: 50.00, walkPrice: 31.00, dynamicPricing: 'mpls-muni', source: 'Minneapolis Parks', url: 'https://www.minneapolisparks.org/golf/courses/theodore_wirth_golf_club/', note: 'Twilight after 4 PM ($31 walk / $50 cart)' }
+        ]
+      },
+      {
+        id: 'gross-msp', hub: 'msp', name: 'Francis A. Gross Golf Club', city: 'Minneapolis, MN', distance: 5.0, rating: 4.2,
+        peakCart: 71, cartRange: 'Minneapolis Parks (from $22–$47)', walkPrice: 45, walkPolicy: 'Popular walking course', twilightPrice: 31,
+        links: [
+          { source: 'Minneapolis Parks', url: 'https://www.minneapolisparks.org/golf/courses/francis-a-gross_golf_club/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/minnesota/minneapolis' }
+        ],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 69.00, walkPrice: 45.00, dynamicPricing: 'mpls-muni', source: 'Minneapolis Parks', url: 'https://www.minneapolisparks.org/golf/courses/francis-a-gross_golf_club/', note: 'Walking-friendly rolling parkland' }
+        ]
+      },
+      {
+        id: 'braemar-msp', hub: 'msp', name: 'Braemar Golf Course', city: 'Edina, MN', distance: 10.5, rating: 4.5,
+        peakCart: 85, cartRange: 'City of Edina Championship 18', walkPrice: 58, walkPolicy: 'Walking allowed (City of Edina)', twilightPrice: 42,
+        links: [{ source: 'Course Direct', url: 'https://braemargolf.com/' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 80.00, walkPrice: 58.00, dynamicPricing: 'edina-muni', source: 'Course Direct', url: 'https://braemargolf.com/', note: 'Renovated Edina championship course' }
+        ]
+      },
+
+      // --- NORTHERN MN / GIANTS RIDGE ---
+      {
+        id: 'quarry-giants-brd', hub: 'brd', name: 'The Quarry at Giants Ridge', city: 'Biwabik, MN', distance: 4.0, rating: 4.6,
+        peakCart: 130, cartRange: '$100 early / $130 prime ($100 twilight 3 PM)', walkPrice: 100, walkPolicy: 'Check pro shop for walking hours', twilightPrice: 100,
+        links: [{ source: 'Course Direct', url: 'https://www.giantsridge.com/the-quarry/' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 130.00, walkPrice: 100.00, dynamicPricing: 'resort-seasonal', source: 'Course Direct', url: 'https://www.giantsridge.com/the-quarry/', note: '#1 public course in MN ($100 early / $130 prime)' },
+          { time: '03:00 PM', minutes: 900, window: 'afternoon', cartPrice: 100.00, walkPrice: 100.00, dynamicPricing: 'resort-seasonal', source: 'Course Direct', url: 'https://www.giantsridge.com/the-quarry/', note: 'Twilight 3 PM ($100)' }
+        ]
+      },
+      {
+        id: 'legend-giants-brd', hub: 'brd', name: 'The Legend at Giants Ridge', city: 'Biwabik, MN', distance: 4.0, rating: 4.6,
+        peakCart: 115, cartRange: 'Top-100 Northwoods public resort', walkPrice: 90, walkPolicy: 'Walking allowed (check tee times)', twilightPrice: 75,
+        links: [
+          { source: 'Course Direct', url: 'https://www.giantsridge.com/the-legend/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/minnesota/brainerd' }
+        ],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 115.00, walkPrice: 90.00, dynamicPricing: 'resort-seasonal', source: 'Course Direct', url: 'https://www.giantsridge.com/the-legend/', note: 'Carved through Superior National Forest' }
+        ]
+      },
+
+      // --- OAHU / HONOLULU, HI ---
+      {
+        id: 'ala-wai-hnl', hub: 'hnl', name: 'Ala Wai Golf Course', city: 'Honolulu, HI', distance: 2.5, rating: 3.7,
+        peakCart: 75, cartRange: '$55–$86 visitor / $24–$26 resident (+$20 cart)', walkPrice: 55, walkPolicy: 'Walking $55 visitor / $24–$26 resident', twilightPrice: 28,
+        links: [
+          { source: 'Honolulu.gov', url: 'https://www.honolulu.gov/des/golf-courses/fees/' },
+          { source: 'Frommers', url: 'https://www.frommers.com/destinations/oahu/attractions/ala-wai-municipal-golf-course/' }
+        ],
+        slots: [
+          { time: '08:00 AM', minutes: 480, window: 'morning', cartPrice: 75.00, walkPrice: 55.00, dynamicPricing: 'hnl-muni', source: 'Frommers', url: 'https://www.frommers.com/destinations/oahu/attractions/ala-wai-municipal-golf-course/', note: 'Diamond Head views ($55 walk + $20 cart)' }
+        ]
+      },
+      {
+        id: 'pali-hnl', hub: 'hnl', name: 'Pali Golf Course', city: 'Kaneohe, HI', distance: 10.5, rating: 3.8,
+        peakCart: 63, cartRange: '$43 non-resident / $24–$26 resident (+cart)', walkPrice: 43, walkPolicy: 'Walking $43 non-res / $24–$26 res', twilightPrice: 28,
+        links: [{ source: 'Honolulu.gov', url: 'https://www.honolulu.gov/des/golf-courses/fees/' }],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 63.00, walkPrice: 43.00, dynamicPricing: 'hnl-muni', source: 'Honolulu.gov', url: 'https://www.honolulu.gov/des/golf-courses/fees/', note: 'Koʻolau Mountain backdrop ($43 non-res)' }
+        ]
+      },
+      {
+        id: 'ko-olina-hnl', hub: 'hnl', name: 'Ko Olina Golf Club', city: 'Kapolei, HI', distance: 22.0, rating: 4.5,
+        peakCart: 245, cartRange: '$245 18H / $210 twilight after 1 PM (cart incl.)', walkPrice: 245, walkPolicy: 'Cart, range balls & water included', twilightPrice: 210,
+        links: [
+          { source: 'Course Direct', url: 'https://www.koolinagolf.com/tee-times-and-rates/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/hawaii/honolulu/ko-olina-golf-club' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 245.00, walkPrice: 245.00, dynamicPricing: 'resort', source: 'Course Direct', url: 'https://www.koolinagolf.com/tee-times-and-rates/', note: 'Includes cart & range ($245 18H)' },
+          { time: '01:15 PM', minutes: 795, window: 'afternoon', cartPrice: 210.00, walkPrice: 210.00, dynamicPricing: 'resort', source: 'Course Direct', url: 'https://www.koolinagolf.com/tee-times-and-rates/', note: 'Twilight after 1 PM ($210)' }
+        ]
+      },
+
+      // --- MAUI, HI ---
+      {
+        id: 'waiehu-ogg', hub: 'ogg', name: 'Waiehu Municipal Golf Course', city: 'Wailuku, HI', distance: 14.0, rating: 4.5,
+        peakCart: 45, cartRange: 'Maui County muni (from $17 wkday)', walkPrice: 17, walkPolicy: 'Walking from $17 weekday', twilightPrice: 17,
+        links: [{ source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/hawaii/maui' }],
+        slots: [
+          { time: '08:15 AM', minutes: 495, window: 'morning', cartPrice: 41.00, walkPrice: 17.00, dynamicPricing: 'maui-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/hawaii/maui', note: 'Oceanfront Maui County muni (from $17)' }
+        ]
+      },
+      {
+        id: 'wailea-ogg', hub: 'ogg', name: 'Wailea Golf Club (Gold / Emerald / Blue)', city: 'Wailea / Kihei, HI', distance: 2.0, rating: 4.6,
+        peakCart: 345, cartRange: '$285 Blue / $345 Gold & Emerald ($180–$235 PM)', walkPrice: 285, walkPolicy: 'Cart & practice balls included', twilightPrice: 180,
+        links: [{ source: 'Course Direct', url: 'https://www.waileagolf.com/rates-offers' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 285.00, walkPrice: 285.00, dynamicPricing: 'resort', source: 'Course Direct', url: 'https://www.waileagolf.com/rates-offers', note: 'Wailea Blue ($285) / Gold & Emerald ($345)' },
+          { time: '12:30 PM', minutes: 750, window: 'afternoon', cartPrice: 180.00, walkPrice: 180.00, dynamicPricing: 'resort', source: 'Course Direct', url: 'https://www.waileagolf.com/rates-offers', note: 'Afternoon after 12 PM ($180 Blue / $235 G&E)' }
+        ]
+      },
+
+      // --- KAUAI, HI ---
+      {
+        id: 'wailua-lih', hub: 'lih', name: 'Wailua Municipal Golf Course', city: 'Lihue, HI', distance: 5.0, rating: 4.5,
+        peakCart: 72, cartRange: '$48 non-res walk (+$24 motorized / +$7 pull cart)', walkPrice: 48, walkPolicy: 'Walking $48 non-res (+$7 pull cart)', twilightPrice: 40,
+        links: [
+          { source: 'Kauai County', url: 'https://www.kauai.gov/Government/Departments-Agencies/Parks/Golf' },
+          { source: 'HawaiiActivities', url: 'https://www.hawaiiactivities.com/travelguide/wailua-golf-course/' }
+        ],
+        slots: [
+          { time: '08:10 AM', minutes: 490, window: 'morning', cartPrice: 72.00, walkPrice: 48.00, dynamicPricing: 'kauai-muni', source: 'Kauai County', url: 'https://www.kauai.gov/Government/Departments-Agencies/Parks/Golf', note: 'Oceanfront muni ($48 walk + $24 cart)' }
+        ]
+      },
+
+      // --- CHARLOTTE, NC ---
+      {
+        id: 'sunset-hills-clt', hub: 'clt', name: 'Sunset Hills Golf Course', city: 'Charlotte, NC', distance: 6.1, rating: 3.9,
+        peakCart: 46.25, cartRange: '$38.50 M–Th / $46.25 Fri–Sun', walkPrice: 28, walkPolicy: 'Meck County municipal ($27.50–$46.25)', twilightPrice: 27.50,
+        links: [
+          { source: 'Meck County Golf', url: 'https://www.meckcountygolf.com/sunset-hills-golf-course/' },
+          { source: 'Rates', url: 'https://www.meckcountygolf.com/book-a-tee-time/' }
+        ],
+        slots: [
+          { time: '08:20 AM', minutes: 500, window: 'morning', cartPrice: 38.50, walkPrice: 28.00, dynamicPricing: 'meck-muni', source: 'Meck County Golf', url: 'https://www.meckcountygolf.com/book-a-tee-time/', note: 'Sunset Hills Old ($38.50 M–Th / $46.25 Wknd)' }
+        ]
+      },
+      {
+        id: 'charles-myers-clt', hub: 'clt', name: 'Charles T. Myers Golf Course', city: 'Charlotte, NC', distance: 8.7, rating: 3.8,
+        peakCart: 55, cartRange: '$42 wkday / $55 wknd', walkPrice: 32, walkPolicy: 'Meck County municipal', twilightPrice: 28,
+        links: [
+          { source: 'Meck County Golf', url: 'https://www.meckcountygolf.com/book-a-tee-time/' },
+          { source: 'Linx Edition', url: 'https://linxedition.com/country-club/charles-t.-myers-golf-course-1757' }
+        ],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 42.00, walkPrice: 32.00, dynamicPricing: 'meck-muni', source: 'Linx Edition', url: 'https://linxedition.com/country-club/charles-t.-myers-golf-course-1757', note: 'Charlotte public ($42 wkday / $55 wknd)' }
+        ]
+      },
+
+      // --- ASHEVILLE / ARDEN, NC ---
+      {
+        id: 'asheville-muni-avl', hub: 'avl', name: 'Asheville Municipal Golf Course', city: 'Asheville, NC', distance: 2.9, rating: 3.6,
+        peakCart: 48, cartRange: 'Donald Ross muni from $30 (+$2 walk fee)', walkPrice: 30, walkPolicy: 'Walking allowed ($2 walking fee)', twilightPrice: 22,
+        links: [
+          { source: 'Course Direct', url: 'https://www.ashevillegc.com/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/north-carolina/asheville' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 45.00, walkPrice: 30.00, dynamicPricing: 'avl-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/north-carolina/asheville', note: 'Donald Ross muni from $30' }
+        ]
+      },
+      {
+        id: 'broadmoor-avl', hub: 'avl', name: 'Broadmoor Golf Links', city: 'Fletcher / Arden, NC', distance: 12.0, rating: 4.3,
+        peakCart: 68, cartRange: 'Blue Ridge public (walking allowed)', walkPrice: 48, walkPolicy: 'Walking allowed (2026 renovation)', twilightPrice: 38,
+        links: [{ source: 'Course Direct', url: 'https://www.broadmoorgolflinks.com/' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 65.00, walkPrice: 48.00, dynamicPricing: 'daily-fee', source: 'Course Direct', url: 'https://www.broadmoorgolflinks.com/', note: 'Near Arden PGA FedExCup Fall host' }
+        ]
+      },
+
+      // --- GREENSBORO / TRIAD, NC ---
+      {
+        id: 'gillespie-gso', hub: 'gso', name: 'Gillespie Golf Course', city: 'Greensboro, NC', distance: 1.7, rating: 4.4,
+        peakCart: 38, cartRange: '$16–$22 wkday / $20–$28 wknd (+cart)', walkPrice: 16, walkPolicy: 'Walking $16–$22 wkday / $20–$28 wknd', twilightPrice: 16,
+        links: [
+          { source: 'Greensboro.gov', url: 'https://www.greensboro-nc.gov/departments/parks-recreation/golf-courses/gillespie-golf-course' },
+          { source: 'TeeTimeGo', url: 'https://teetimego.com/courses/gillespie-golf-course-greensboro-nc' }
+        ],
+        slots: [
+          { time: '08:40 AM', minutes: 520, window: 'morning', cartPrice: 32.00, walkPrice: 16.00, dynamicPricing: 'gso-muni', source: 'TeeTimeGo', url: 'https://teetimego.com/courses/gillespie-golf-course-greensboro-nc', note: 'Perry Maxwell design ($16–$22 wkday)' }
+        ]
+      },
+      {
+        id: 'bryan-park-gso', hub: 'gso', name: 'Bryan Park (Champions & Players)', city: 'Browns Summit / Greensboro, NC', distance: 10.5, rating: 4.5,
+        peakCart: 60, cartRange: '36-hole championship ($60 and below)', walkPrice: 42, walkPolicy: 'Walking allowed (check pro shop)', twilightPrice: 35,
+        links: [{ source: 'Course Direct', url: 'https://bryanpark.com/course-rates/' }],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 58.00, walkPrice: 42.00, dynamicPricing: 'gso-muni', source: 'Course Direct', url: 'https://bryanpark.com/course-rates/', note: 'Includes green fee, cart & tax ($5 res discount)' }
+        ]
+      },
+
+      // --- MEMPHIS, TN ---
+      {
+        id: 'galloway-mem', hub: 'mem', name: 'The Links at Galloway', city: 'Memphis, TN', distance: 6.7, rating: 4.3,
+        peakCart: 53, cartRange: '$27 M–Th / $35 Fri–Sun (+$18 cart / $10 pull)', walkPrice: 27, walkPolicy: 'Walking $27 M–Th / $35 Wknd ($18 twilight)', twilightPrice: 18,
+        links: [{ source: 'Memphis Public Links', url: 'https://memphispubliclinks.com/galloway/' }],
+        slots: [
+          { time: '08:15 AM', minutes: 495, window: 'morning', cartPrice: 45.00, walkPrice: 27.00, dynamicPricing: 'mem-muni', source: 'Memphis Public Links', url: 'https://memphispubliclinks.com/galloway/', note: 'Memphis muni ($27 M–Th / $35 Wknd)' }
+        ]
+      },
+      {
+        id: 'overton-park-mem', hub: 'mem', name: 'Overton Park 9', city: 'Memphis, TN', distance: 3.5, rating: 4.5,
+        peakCart: 35, cartRange: 'Rob Collins municipal 9 ($20–$35)', walkPrice: 20, walkPolicy: 'Walking-first municipal 9-hole', twilightPrice: 20,
+        links: [
+          { source: 'Course Direct', url: 'https://www.overtonpark9.org/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/tennessee/memphis' }
+        ],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 30.00, walkPrice: 20.00, dynamicPricing: 'mem-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/tennessee/memphis', note: 'Redesigned 9-hole municipal ($20–$35)' }
+        ]
+      },
+
+      // --- PHILADELPHIA, PA ---
+      {
+        id: 'cobbs-creek-phl', hub: 'phl', name: 'Cobbs Creek Golf Course', city: 'Philadelphia, PA', distance: 6.0, rating: 4.5,
+        peakCart: 95, cartRange: 'Restored historic Philly municipal', walkPrice: 65, walkPolicy: 'Walking-friendly historic muni', twilightPrice: 45,
+        links: [{ source: 'Course Direct', url: 'https://www.cobbscreekgolf.org/tee-times/' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 85.00, walkPrice: 65.00, dynamicPricing: 'phl-muni', source: 'Course Direct', url: 'https://www.cobbscreekgolf.org/tee-times/', note: 'Newly restored 2026 Philly muni' }
+        ]
+      },
+      {
+        id: 'jeffersonville-phl', hub: 'phl', name: 'Jeffersonville Golf Club', city: 'Norristown, PA', distance: 15.0, rating: 4.3,
+        peakCart: 83, cartRange: '$65 M–Th ($45 twilight)', walkPrice: 65, walkPolicy: 'Walking $65 M–Th ($45 twilight)', twilightPrice: 45,
+        links: [{ source: 'Course Direct', url: 'https://jeffersonvillegolfclub.org/green-fees/' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 65.00, walkPrice: 65.00, dynamicPricing: 'phl-muni', source: 'Course Direct', url: 'https://jeffersonvillegolfclub.org/green-fees/', note: 'Donald Ross design ($65 M–Th / $45 twilight)' }
+        ]
+      },
+      {
+        id: 'walnut-lane-phl', hub: 'phl', name: 'Walnut Lane Golf Club', city: 'Philadelphia, PA', distance: 9.0, rating: 4.0,
+        peakCart: 55, cartRange: 'Philly executive par-62 (+$18 cart)', walkPrice: 37, walkPolicy: 'Walking allowed (+$18 cart)', twilightPrice: 28,
+        links: [{ source: 'Course Direct', url: 'https://walnutlanegolf.com/rates/' }],
+        slots: [
+          { time: '09:45 AM', minutes: 585, window: 'morning', cartPrice: 55.00, walkPrice: 37.00, dynamicPricing: 'phl-muni', source: 'Course Direct', url: 'https://walnutlanegolf.com/rates/', note: '18-hole par-62 Philly public' }
+        ]
+      },
+
+      // --- CHICAGO, IL ---
+      {
+        id: 'cog-hill-ord', hub: 'ord', name: 'Cog Hill Golf & Country Club (No. 1, 3 & Dubsdread)', city: 'Lemont, IL', distance: 26.0, rating: 4.4,
+        peakCart: 64, cartRange: 'Courses 1 & 3 from $40 (+$24 cart / $25 twilight)', walkPrice: 40, walkPolicy: 'Walking from $40 ($25 twilight)', twilightPrice: 25,
+        links: [{ source: 'Course Direct', url: 'https://coghillgolf.com/rates/' }],
+        slots: [
+          { time: '08:15 AM', minutes: 495, window: 'morning', cartPrice: 64.00, walkPrice: 40.00, dynamicPricing: 'chi-daily', source: 'Course Direct', url: 'https://coghillgolf.com/rates/', note: 'Courses 1 & 3 from $40 (+$24 cart)' },
+          { time: '02:30 PM', minutes: 870, window: 'afternoon', cartPrice: 49.00, walkPrice: 25.00, dynamicPricing: 'chi-daily', source: 'Course Direct', url: 'https://coghillgolf.com/rates/', note: 'Twilight from $25 (+$24 cart)' }
+        ]
+      },
+      {
+        id: 'sydney-marovitz-ord', hub: 'ord', name: 'Sydney R. Marovitz Golf Course (9-Hole)', city: 'Chicago, IL', distance: 6.5, rating: 3.9,
+        peakCart: 50.50, cartRange: '$33 wkday / $38 wknd 9H (+$12.50 cart)', walkPrice: 33, walkPolicy: 'Walking $33 wkday / $38 wknd ($4 pull cart)', twilightPrice: 28,
+        links: [
+          { source: 'Chicago Park District', url: 'https://sydneymarovitz.cpdgolf.com/golf-rates/' },
+          { source: 'SimplyStroke', url: 'https://www.simplystroke.app/courses/illinois/chicago/sydney-marovitz/' }
+        ],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 45.50, walkPrice: 33.00, dynamicPricing: 'chi-muni', source: 'SimplyStroke', url: 'https://www.simplystroke.app/courses/illinois/chicago/sydney-marovitz/', note: 'Lakefront 9H ($33 wkday / $12.50 cart)' }
+        ]
+      },
+
+      // --- QUAD CITIES, IL / IA ---
+      {
+        id: 'tpc-deere-run-mli', hub: 'mli', name: 'TPC Deere Run', city: 'Silvis, IL', distance: 6.0, rating: 4.8,
+        peakCart: 269, cartRange: '$79–$269 seasonal (John Deere Classic host)', walkPrice: 79, walkPolicy: 'Check pro shop for walking policy', twilightPrice: 79,
+        links: [
+          { source: 'TPC Network', url: 'https://tpc.com/deererun/' },
+          { source: 'Golf Monthly', url: 'https://www.golfmonthly.com/news/how-to-play-tpc-deere-run' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 129.00, walkPrice: 79.00, dynamicPricing: 'tpc-seasonal', source: 'Golf Monthly', url: 'https://www.golfmonthly.com/news/how-to-play-tpc-deere-run', note: 'PGA Tour John Deere Classic host ($79–$269)' }
+        ]
+      },
+      {
+        id: 'sunrise-golf-mli', hub: 'mli', name: 'Sunrise Golf & Quad Cities Munis', city: 'Bettendorf, IA', distance: 4.5, rating: 4.6,
+        peakCart: 36, cartRange: 'Quad Cities weekday rates from $20', walkPrice: 20, walkPolicy: 'Walking allowed (from $20)', twilightPrice: 16,
+        links: [{ source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/illinois/quad-cities' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 34.00, walkPrice: 20.00, dynamicPricing: 'qc-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/illinois/quad-cities', note: 'Quad Cities public from $20' }
+        ]
+      },
+
+      // --- ST. LOUIS, MO ---
+      {
+        id: 'forest-park-stl', hub: 'stl', name: 'The Courses at Forest Park (27 Holes)', city: 'St. Louis, MO', distance: 5.4, rating: 4.3,
+        peakCart: 55, cartRange: '$25–$47 public rates (walking allowed)', walkPrice: 34, walkPolicy: 'Walking allowed ($25–$38 city range)', twilightPrice: 25,
+        links: [
+          { source: 'Course Direct', url: 'https://arcisgolf.com/clubs/the-courses-at-forest-park/home' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/missouri/st-louis' }
+        ],
+        slots: [
+          { time: '08:20 AM', minutes: 500, window: 'morning', cartPrice: 47.00, walkPrice: 34.00, dynamicPricing: 'stl-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/missouri/st-louis', note: '27 holes in Forest Park ($25–$47)' }
+        ]
+      },
+      {
+        id: 'gateway-national-stl', hub: 'stl', name: 'Gateway National Golf Links', city: 'Madison, IL (St. Louis Metro)', distance: 7.0, rating: 4.5,
+        peakCart: 95, cartRange: 'Cart included (walking allowed anytime)', walkPrice: 75, walkPolicy: 'Cart included; may walk anytime', twilightPrice: 55,
+        links: [{ source: 'Course Direct', url: 'https://booking.gatewaynational.com/' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 85.00, walkPrice: 75.00, dynamicPricing: 'stl-daily', source: 'Course Direct', url: 'https://booking.gatewaynational.com/', note: 'Top St. Louis public (cart included)' }
+        ]
+      },
+
+      // --- HARTFORD / CROMWELL, CT ---
+      {
+        id: 'keney-park-bdl', hub: 'bdl', name: 'Keney Park Golf Course', city: 'Hartford / Windsor, CT', distance: 4.0, rating: 4.2,
+        peakCart: 65, cartRange: '$39 wkday / $41 wknd resident (+cart)', walkPrice: 39, walkPolicy: 'Walking $39 wkday / $41 wknd', twilightPrice: 26,
+        links: [{ source: 'Course Direct', url: 'https://www.keneyparkgolfcourse.com/course/rates' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 59.00, walkPrice: 39.00, dynamicPricing: 'hfd-muni', source: 'Course Direct', url: 'https://www.keneyparkgolfcourse.com/course/rates', note: 'CT #1 public muni ($39 wkday / $41 wknd)' }
+        ]
+      },
+      {
+        id: 'goodwin-park-bdl', hub: 'bdl', name: 'Goodwin Park Golf Course', city: 'Hartford, CT', distance: 3.5, rating: 4.0,
+        peakCart: 58, cartRange: '$30–$45 weekday (36-hole municipal)', walkPrice: 35, walkPolicy: 'Walking allowed ($30–$45 wkday)', twilightPrice: 25,
+        links: [{ source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/blog/golf-green-fees-hartford-2026' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 52.00, walkPrice: 35.00, dynamicPricing: 'hfd-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/blog/golf-green-fees-hartford-2026', note: '15 min from TPC River Highlands ($30–$45)' }
+        ]
+      },
+
+      // --- LOUISVILLE, KY ---
+      {
+        id: 'seneca-sdf', hub: 'sdf', name: 'Seneca Golf Course', city: 'Louisville, KY', distance: 5.2, rating: 4.2,
+        peakCart: 47, cartRange: '$20–$35 wkday (+$12 cart)', walkPrice: 22, walkPolicy: 'Unrestricted walking ($20–$35)', twilightPrice: 15,
+        links: [
+          { source: 'Louisville Metro Parks', url: 'https://metroparksgolf.net/seneca/course-info/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/blog/golf-green-fees-louisville-2026' }
+        ],
+        slots: [
+          { time: '08:15 AM', minutes: 495, window: 'morning', cartPrice: 34.00, walkPrice: 22.00, dynamicPricing: 'lou-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/blog/golf-green-fees-louisville-2026', note: 'Louisville Metro Parks ($20–$35 + $12 cart)' }
+        ]
+      },
+      {
+        id: 'charlie-vettiner-sdf', hub: 'sdf', name: 'Charlie Vettiner Golf Course', city: 'Louisville, KY', distance: 12.1, rating: 4.1,
+        peakCart: 36, cartRange: '$20.50 wkday / $24 wknd (+$12 cart)', walkPrice: 20.50, walkPolicy: 'Walking $20.50 wkday / $24 wknd ($8 twilight)', twilightPrice: 8,
+        links: [
+          { source: 'Louisville Metro Parks', url: 'https://metroparksgolf.net/charlievettiner/' },
+          { source: 'Golf Rocks', url: 'https://www.golfrocks.org/courses/charlie-vettiner-golf-course/' }
+        ],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 32.50, walkPrice: 20.50, dynamicPricing: 'lou-muni', source: 'Golf Rocks', url: 'https://www.golfrocks.org/courses/charlie-vettiner-golf-course/', note: 'Louisville Metro Parks ($20.50 wkday + $12 cart)' }
+        ]
+      },
+
+      // --- SEDONA, AZ ---
+      {
+        id: 'sedona-resort-sdx', hub: 'sdx', name: 'Sedona Golf Resort', city: 'Sedona, AZ', distance: 6.7, rating: 4.5,
+        peakCart: 79, cartRange: '$59–$79 seasonal (cart incl.)', walkPrice: 59, walkPolicy: 'Cart included in seasonal rates', twilightPrice: 59,
+        links: [
+          { source: 'Course Direct', url: 'https://azhideawaycollection.com/sedona-golf-resort/' },
+          { source: 'GolfTrips', url: 'https://www.golftrips.com/golfcourses/sedona-golf-resort' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 79.00, walkPrice: 79.00, dynamicPricing: 'az-seasonal', source: 'GolfTrips', url: 'https://www.golftrips.com/golfcourses/sedona-golf-resort', note: 'Red Rock Gary Panks design ($79 AM / $59 PM)' }
+        ]
+      },
+      {
+        id: 'oakcreek-sdx', hub: 'sdx', name: 'The Oakcreek Country Club', city: 'Sedona, AZ', distance: 6.0, rating: 4.7,
+        peakCart: 85, cartRange: '$50–$85 seasonal (cart & range balls incl.)', walkPrice: 50, walkPolicy: 'Cart & range balls included', twilightPrice: 50,
+        links: [{ source: 'Course Direct', url: 'https://oakcreekcc.com/rates/' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 85.00, walkPrice: 85.00, dynamicPricing: 'az-seasonal', source: 'Course Direct', url: 'https://oakcreekcc.com/rates/', note: 'RTJ Sr. design ($85 AM / $50 after 3 PM)' }
+        ]
+      },
+
+      // --- KANSAS CITY, MO ---
+      {
+        id: 'swope-memorial-mci', hub: 'mci', name: 'Swope Memorial Golf Course', city: 'Kansas City, MO', distance: 8.5, rating: 4.4,
+        peakCart: 84, cartRange: '$51 walk / $70 ride M–Th ($84 Wknd)', walkPrice: 51, walkPolicy: 'Walking $51 M–Th ($39 twilight)', twilightPrice: 39,
+        links: [
+          { source: 'Course Direct', url: 'https://www.swopememorialgolfcourse.com/Rates' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/missouri/kansas-city/swope-memorial-golf-course' }
+        ],
+        slots: [
+          { time: '08:20 AM', minutes: 500, window: 'morning', cartPrice: 70.00, walkPrice: 51.00, dynamicPricing: 'kc-muni', source: 'Course Direct', url: 'https://www.swopememorialgolfcourse.com/Rates', note: 'A.W. Tillinghast muni ($51 walk / $70 ride)' }
+        ]
+      },
+      {
+        id: 'shoal-creek-mci', hub: 'mci', name: 'Shoal Creek Golf Course', city: 'Kansas City, MO', distance: 14.0, rating: 4.5,
+        peakCart: 85, cartRange: '$72 wkday / $85 wknd cart incl. ($53 twilight)', walkPrice: 72, walkPolicy: 'Cart included ($53 twilight)', twilightPrice: 53,
+        links: [{ source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/missouri/kansas-city/shoal-creek-golf-course' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 72.00, walkPrice: 72.00, dynamicPricing: 'kc-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/missouri/kansas-city/shoal-creek-golf-course', note: 'Top KC public ($72 wkday / $53 twilight)' }
+        ]
+      },
+
+      // --- CINCINNATI, OH ---
+      {
+        id: 'avon-fields-cvg', hub: 'cvg', name: 'Avon Fields Golf Course', city: 'Cincinnati, OH', distance: 4.4, rating: 3.8,
+        peakCart: 37, cartRange: '$19 wkday / $22 wknd (+$15 cart)', walkPrice: 19, walkPolicy: 'Walking $19 wkday / $22 wknd', twilightPrice: 15,
+        links: [
+          { source: 'Cincy Golf', url: 'https://www.cincygolf.org/avon-fields/' },
+          { source: 'SkyGolf 360', url: 'https://smclubsg.skygolf.com/courses/course/17038/Avon_Fields_Golf_Course.html' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 34.00, walkPrice: 19.00, dynamicPricing: 'cincy-muni', source: 'SkyGolf 360', url: 'https://smclubsg.skygolf.com/courses/course/17038/Avon_Fields_Golf_Course.html', note: 'Historic 1914 muni ($19 walk + $15 cart)' }
+        ]
+      },
+      {
+        id: 'blue-ash-cvg', hub: 'cvg', name: 'Blue Ash Golf Course', city: 'Blue Ash, OH', distance: 14.5, rating: 4.6,
+        peakCart: 72, cartRange: 'Top-75 US municipal course', walkPrice: 48, walkPolicy: 'Walking allowed (City of Blue Ash)', twilightPrice: 35,
+        links: [{ source: 'Course Direct', url: 'https://www.blueashgolfcourse.com/' }],
+        slots: [
+          { time: '09:10 AM', minutes: 550, window: 'morning', cartPrice: 68.00, walkPrice: 48.00, dynamicPricing: 'cincy-muni', source: 'Course Direct', url: 'https://www.blueashgolfcourse.com/', note: 'Golf Digest Top-75 US municipal' }
+        ]
+      },
+
+      // --- BANDON, OR ---
+      {
+        id: 'bandon-dunes-bdn', hub: 'bdn', name: 'Bandon Dunes Golf Resort (Bandon & Pacific Dunes)', city: 'Bandon, OR', distance: 5.0, rating: 4.8,
+        peakCart: null, cartRange: 'Walking-only Scottish links', walkPrice: 225, walkPolicy: 'Walking only (caddies available)', twilightPrice: 175,
+        links: [{ source: 'Course Direct', url: 'https://bandondunesgolf.com/golf/bandon-dunes-green-fees/' }],
+        slots: [
+          { time: '08:00 AM', minutes: 480, window: 'morning', cartPrice: null, walkPrice: 225.00, dynamicPricing: 'resort-seasonal', source: 'Course Direct', url: 'https://bandondunesgolf.com/golf/bandon-dunes-green-fees/', note: 'Walking-only ocean links' }
+        ]
+      },
+      {
+        id: 'bandon-crossings-bdn', hub: 'bdn', name: 'Bandon Crossings Golf Course', city: 'Bandon, OR', distance: 6.0, rating: 4.6,
+        peakCart: 106, cartRange: '$80–$95 Crossings Club 18H', walkPrice: 80, walkPolicy: 'Walking or lithium cart allowed', twilightPrice: 60,
+        links: [{ source: 'Course Direct', url: 'https://bandoncrossings.com/daily-rates/' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 95.00, walkPrice: 80.00, dynamicPricing: 'daily-fee', source: 'Course Direct', url: 'https://bandoncrossings.com/daily-rates/', note: 'Top-100 heathland layout ($80–$95)' }
+        ]
+      },
+
+      // --- SPOKANE, WA ---
+      {
+        id: 'indian-canyon-geg', hub: 'geg', name: 'Indian Canyon Golf Course', city: 'Spokane, WA', distance: 2.5, rating: 4.4,
+        peakCart: 60, cartRange: 'Spokane City Golf (from $32)', walkPrice: 32, walkPolicy: 'Walking from $32 (City of Spokane)', twilightPrice: 24,
+        links: [
+          { source: 'City of Spokane', url: 'https://my.spokanecity.org/golf/fees/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/washington/spokane' }
+        ],
+        slots: [
+          { time: '08:15 AM', minutes: 495, window: 'morning', cartPrice: 54.00, walkPrice: 32.00, dynamicPricing: 'spk-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/washington/spokane', note: '1930 Chandler Egan muni (from $32)' }
+        ]
+      },
+      {
+        id: 'qualchan-geg', hub: 'geg', name: 'The Creek at Qualchan Golf Course', city: 'Spokane, WA', distance: 3.4, rating: 4.2,
+        peakCart: 59, cartRange: '$29 M–Th / $31 Fri–Sun (+$28 cart)', walkPrice: 29, walkPolicy: 'Walking $29 M–Th / $31 Fri–Sun', twilightPrice: 22,
+        links: [
+          { source: 'City of Spokane', url: 'https://my.spokanecity.org/golf/fees/' },
+          { source: 'SkyGolf 360', url: 'https://smclubsg.skygolf.com/courses/course/3144/Creek_at_Qualchan_Golf_Course.html' }
+        ],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 57.00, walkPrice: 29.00, dynamicPricing: 'spk-muni', source: 'SkyGolf 360', url: 'https://smclubsg.skygolf.com/courses/course/3144/Creek_at_Qualchan_Golf_Course.html', note: 'City of Spokane ($29 M–Th + $28 cart)' }
+        ]
+      },
+
+      // --- BOISE, ID ---
+      {
+        id: 'warm-springs-boi', hub: 'boi', name: 'Warm Springs Golf Course', city: 'Boise, ID', distance: 3.5, rating: 4.5,
+        peakCart: 69, cartRange: '$47 18H (+$22 cart / $5 push cart)', walkPrice: 47, walkPolicy: 'Walking $47 ($5 push cart)', twilightPrice: 39,
+        links: [{ source: 'Course Direct', url: 'https://www.warmspringsgolfcourse.com/golf-rates/' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 69.00, walkPrice: 47.00, dynamicPricing: 'boise-muni', source: 'Course Direct', url: 'https://www.warmspringsgolfcourse.com/golf-rates/', note: 'Boise River greenbelt ($47 walk + $22 cart)' }
+        ]
+      },
+
+      // --- COEUR D'ALENE, ID ---
+      {
+        id: 'circling-raven-coe', hub: 'coe', name: 'Circling Raven Golf Club', city: "Worley / Coeur d'Alene, ID", distance: 24.0, rating: 4.7,
+        peakCart: 125, cartRange: 'From $55 seasonal (cart incl.)', walkPrice: 55, walkPolicy: 'Ranked #1 public course in Idaho', twilightPrice: 55,
+        links: [
+          { source: 'Course Direct', url: 'https://www.cdacasino.com/golf/' },
+          { source: 'GolfVacationsMag', url: 'https://golfvacationsmag.com/coeur-dalene-casino-resort-hotel-amenity-maintains-green-fees-at-55/' }
+        ],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 55.00, walkPrice: 55.00, dynamicPricing: 'id-resort', source: 'GolfVacationsMag', url: 'https://golfvacationsmag.com/coeur-dalene-casino-resort-hotel-amenity-maintains-green-fees-at-55/', note: '#1 public course in ID ($55 seasonal)' }
+        ]
+      },
+
+      // --- PITTSBURGH, PA ---
+      {
+        id: 'south-park-pit', hub: 'pit', name: 'South Park Golf Course', city: 'Pittsburgh, PA', distance: 10.0, rating: 4.2,
+        peakCart: 45, cartRange: 'Allegheny County ($22–$40)', walkPrice: 26, walkPolicy: 'Walking allowed ($22–$40)', twilightPrice: 20,
+        links: [
+          { source: 'Allegheny County', url: 'https://www.alleghenycounty.us/Parks-and-Events/Activities/Golf-Courses' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/pennsylvania/pittsburgh' }
+        ],
+        slots: [
+          { time: '08:20 AM', minutes: 500, window: 'morning', cartPrice: 40.00, walkPrice: 26.00, dynamicPricing: 'pgh-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/pennsylvania/pittsburgh', note: 'Allegheny County muni ($22–$40)' }
+        ]
+      },
+      {
+        id: 'bob-oconnor-pit', hub: 'pit', name: "Bob O'Connor Golf Course (Schenley Park)", city: 'Pittsburgh, PA', distance: 3.5, rating: 4.1,
+        peakCart: 36, cartRange: '$18–$20 (9H) / $14 online deals', walkPrice: 18, walkPolicy: 'Walking-first urban course', twilightPrice: 14,
+        links: [{ source: 'Course Direct', url: 'https://www.thebobgc.com/golf-course/course-rates' }],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 30.00, walkPrice: 18.00, dynamicPricing: 'pgh-muni', source: 'Course Direct', url: 'https://www.thebobgc.com/golf-course/course-rates', note: 'Schenley Park ($18 wkday / $20 wknd 9H)' }
+        ]
+      },
+      {
+        id: 'quicksilver-pit', hub: 'pit', name: 'Quicksilver Golf Club', city: 'Midway / Pittsburgh, PA', distance: 15.7, rating: 4.5,
+        peakCart: 75, cartRange: '$45 wkday / $75 wknd', walkPrice: 45, walkPolicy: 'Check pro shop for walking hours', twilightPrice: 35,
+        links: [{ source: 'pgh.golf', url: 'https://pgh.golf/courses/quicksilver-golf-club' }],
+        slots: [
+          { time: '09:40 AM', minutes: 580, window: 'morning', cartPrice: 65.00, walkPrice: 45.00, dynamicPricing: 'daily-fee', source: 'pgh.golf', url: 'https://pgh.golf/courses/quicksilver-golf-club', note: 'Top Western PA daily-fee ($45 wkday)' }
+        ]
+      },
+
+      // --- GREAT LAKES, WI ---
+      {
+        id: 'peninsula-grb', hub: 'grb', name: 'Peninsula State Park Golf Course', city: 'Ephraim / Door County, WI', distance: 28.0, rating: 4.2,
+        peakCart: 75, cartRange: 'Door County Lake Michigan 18H', walkPrice: 52, walkPolicy: 'Walking allowed (Eagle Harbor views)', twilightPrice: 38,
+        links: [
+          { source: 'Course Direct', url: 'https://www.peninsulagolf.org/golf/rates' },
+          { source: 'Wisconsin DNR', url: 'https://dnr.wisconsin.gov/topic/parks/peninsula/recreation/golf' }
+        ],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 70.00, walkPrice: 52.00, dynamicPricing: 'wi-park', source: 'Course Direct', url: 'https://www.peninsulagolf.org/golf/rates', note: 'Door County / Lake Michigan views' }
+        ]
+      },
+      {
+        id: 'whistling-grb', hub: 'grb', name: 'Whistling Straits & Blackwolf Run', city: 'Sheboygan / Kohler, WI', distance: 55.0, rating: 4.8,
+        peakCart: null, cartRange: 'Lake Michigan walking/caddie championship', walkPrice: 295, walkPolicy: 'Walking / caddie required on Straits', twilightPrice: 225,
+        links: [{ source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: null, walkPrice: 295.00, dynamicPricing: 'resort-seasonal', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/', note: 'Lake Michigan championship links' }
+        ]
+      },
+
+      // --- FRESNO, CA ---
+      {
+        id: 'riverside-fat', hub: 'fat', name: 'Riverside Golf Course', city: 'Fresno, CA', distance: 8.5, rating: 4.3,
+        peakCart: 70, cartRange: '$37 wkday / $49 wknd (+$21 cart)', walkPrice: 37, walkPolicy: 'Walking $37 wkday / $49 wknd ($31 twilight)', twilightPrice: 31,
+        links: [
+          { source: 'Course Direct', url: 'https://www.playriverside.com/course/rates-2' },
+          { source: 'GolfTheBay', url: 'https://www.golfthebay.com/course/riverside-golf-course' }
+        ],
+        slots: [
+          { time: '08:15 AM', minutes: 495, window: 'morning', cartPrice: 58.00, walkPrice: 37.00, dynamicPricing: 'fresno-muni', source: 'Course Direct', url: 'https://www.playriverside.com/course/rates-2', note: 'San Joaquin River ($37 wkday + $21 cart)' }
+        ]
+      },
+      {
+        id: 'airways-fat', hub: 'fat', name: 'Airways Golf Course', city: 'Fresno, CA', distance: 5.5, rating: 3.9,
+        peakCart: 44, cartRange: 'Fresno city course (from $22)', walkPrice: 22, walkPolicy: 'Walking from $22 (push carts available)', twilightPrice: 18,
+        links: [
+          { source: 'Course Direct', url: 'https://airways.golf/' },
+          { source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/california/fresno' }
+        ],
+        slots: [
+          { time: '09:00 AM', minutes: 540, window: 'morning', cartPrice: 40.00, walkPrice: 22.00, dynamicPricing: 'fresno-muni', source: 'GreenFeeTracker', url: 'https://www.greenfeetracker.com/california/fresno', note: 'Fresno municipal (from $22)' }
+        ]
+      },
+
+      // --- SAN LUIS OBISPO, CA ---
+      {
+        id: 'morro-bay-sbp', hub: 'sbp', name: 'Morro Bay Golf Course', city: 'Morro Bay, CA', distance: 11.4, rating: 4.4,
+        peakCart: 95, cartRange: '$60 wkday / $75 wknd ($30 twilight)', walkPrice: 60, walkPolicy: 'Walking $60 wkday / $75 wknd ($42 midday)', twilightPrice: 30,
+        links: [{ source: 'Course Direct', url: 'https://golfmorrobay.com/golf/' }],
+        slots: [
+          { time: '08:30 AM', minutes: 510, window: 'morning', cartPrice: 80.00, walkPrice: 60.00, dynamicPricing: 'slo-county', source: 'Course Direct', url: 'https://golfmorrobay.com/golf/', note: 'Morro Rock views ($60 wkday / $30 twilight)' }
+        ]
+      },
+      {
+        id: 'dairy-creek-sbp', hub: 'sbp', name: 'Dairy Creek Golf Course', city: 'San Luis Obispo, CA', distance: 5.4, rating: 4.5,
+        peakCart: 78, cartRange: 'SLO County Golf public rates', walkPrice: 52, walkPolicy: 'Walking allowed (SLO County)', twilightPrice: 32,
+        links: [{ source: 'Course Direct', url: 'https://dairycreekslo.com/play/' }],
+        slots: [
+          { time: '09:15 AM', minutes: 555, window: 'morning', cartPrice: 72.00, walkPrice: 52.00, dynamicPricing: 'slo-county', source: 'Course Direct', url: 'https://dairycreekslo.com/play/', note: 'SLO County public layout' }
+        ]
+      },
+
+      // --- VENTURA, CA ---
+      {
+        id: 'olivas-links-oxr', hub: 'oxr', name: 'Olivas Links', city: 'Ventura, CA', distance: 4.5, rating: 4.4,
+        peakCart: 87, cartRange: '$56 wkday / $67 wknd ($33 twilight)', walkPrice: 56, walkPolicy: 'Walking $56 wkday / $67 wknd ($33 twilight)', twilightPrice: 33,
+        links: [{ source: 'Course Direct', url: 'https://olivaslinks.com/rates/' }],
+        slots: [
+          { time: '08:10 AM', minutes: 490, window: 'morning', cartPrice: 76.00, walkPrice: 56.00, dynamicPricing: 'ventura-muni', source: 'Course Direct', url: 'https://olivaslinks.com/rates/', note: 'Ventura coastal links ($56 wkday / $33 twilight)' }
+        ]
+      },
+      {
+        id: 'rustic-canyon-oxr', hub: 'oxr', name: 'Rustic Canyon Golf Course', city: 'Moorpark, CA', distance: 26.0, rating: 4.3,
+        peakCart: 110, cartRange: '$65 M–Th / $90 Fri–Sun ($45 twilight)', walkPrice: 65, walkPolicy: 'Walking $65 M–Th / $90 Fri–Sun', twilightPrice: 45,
+        links: [{ source: 'Course Direct', url: 'https://www.rusticcanyongolfcourse.com/golf/fees' }],
+        slots: [
+          { time: '08:50 AM', minutes: 530, window: 'morning', cartPrice: 85.00, walkPrice: 65.00, dynamicPricing: 'daily-fee', source: 'Course Direct', url: 'https://www.rusticcanyongolfcourse.com/golf/fees', note: 'Gil Hanse Top-100 value ($65 M–Th)' }
+        ]
+      },
+      {
+        id: 'buenaventura-oxr', hub: 'oxr', name: 'Buenaventura Golf Course', city: 'Ventura, CA', distance: 3.5, rating: 4.2,
+        peakCart: 78, cartRange: 'City of Ventura municipal', walkPrice: 48, walkPolicy: 'Walking allowed (City of Ventura)', twilightPrice: 30,
+        links: [{ source: 'Course Direct', url: 'https://buenaventuragolf.com/' }],
+        slots: [
+          { time: '09:30 AM', minutes: 570, window: 'morning', cartPrice: 68.00, walkPrice: 48.00, dynamicPricing: 'ventura-muni', source: 'Course Direct', url: 'https://buenaventuragolf.com/', note: 'Classic Ventura municipal' }
+        ]
       }
     ];
 
@@ -1293,6 +3114,26 @@
               walkPrice = isWkndOrFri ? 72.00 : 35.00;
               cartPrice = isWkndOrFri ? 72.00 : 60.00;
               note = isWkndOrFri ? 'Fri–Sun $72 (walk = ride)' : 'Mon–Thu $35 walk ($29.75 w/ 15% off) / $60 ride';
+            } else if (slot.dynamicPricing === 'crandon-am') {
+              cartPrice = dt.isWeekend ? 185.00 : 165.00;
+              note = dt.isWeekend ? 'Weekend $185 w/ cart' : 'Weekday $165 w/ cart';
+            } else if (slot.dynamicPricing === 'presidio-am') {
+              cartPrice = dt.isWeekend ? 137.00 : 127.00;
+              walkPrice = dt.isWeekend ? 115.00 : 105.00;
+              note = dt.isWeekend ? 'Weekend from $137 w/ cart' : 'Weekday from $127 w/ cart';
+            } else if (slot.dynamicPricing === 'forest-hills-am') {
+              const isWkndOrFri = dt.isWeekend || dt.isFriday;
+              walkPrice = isWkndOrFri ? 50.00 : 40.00;
+              cartPrice = isWkndOrFri ? 85.00 : 70.00;
+              note = isWkndOrFri ? 'Fri–Sun ($50 walk / $85 cart)' : 'Mon–Thu ($40 walk / $70 cart)';
+            } else if (slot.dynamicPricing === 'austin-muni') {
+              if (dt.isWeekend) { walkPrice = 44.00; cartPrice = 64.00; note = 'Weekend ($44 walk / $28 sunset)'; }
+              else if (dt.isFriday) { walkPrice = 41.00; cartPrice = 61.00; note = 'Friday ($41 walk / $28 sunset)'; }
+              else { walkPrice = 35.00; cartPrice = 55.00; note = 'Mon–Thu ($35 walk / $28 sunset)'; }
+            } else if (slot.dynamicPricing === 'west-seattle-am') {
+              walkPrice = dt.isWeekend ? 53.50 : 47.50;
+              cartPrice = walkPrice + 22.00;
+              note = dt.isWeekend ? 'Weekend ($53.50 walk + $22 cart)' : 'Mon–Fri ($47.50 walk + $22 cart)';
             }
 
             list.push({
@@ -1468,6 +3309,31 @@
       }).sort((a, b) => a.distance - b.distance);
     }
 
+
+    const IG_HUBS = new Set([
+      'wgv','jax','gnv','orl','tpa','pbc','fll','mia',
+      'ie','noc','soc','lax','sd','ps','sb','mry','sfo','fat','sbp','oxr',
+      'phx','tus','sdx',
+      'aus','hou','dfw','sat','lbb','ama','elp'
+    ]);
+    const PGA_TIED_IDS = new Set([
+      'pinehurst-sop','chambers-bay-sea','erin-hills-mke','whistling-straits-mke','whistling-grb',
+      'bethpage-black-nyc','bethpage-red-nyc','cog-hill-ord','bandon-dunes-bdn','tpc-deere-run-mli',
+      'tpc-tampa-bay','tpc-harding-sfo','tpc-scottsdale-phx','torrey-pines-n','lpga-intl',
+      'memorial-park-hou','ko-olina-hnl','wailea-ogg','quarry-giants-brd','arcadia-bluffs-tvc'
+    ]);
+    const VERIFIED_INSTAGRAM = {
+      'corica-park-sfo': 'https://www.instagram.com/coricapark/'
+    };
+    function getInstagramUrl(courseObj) {
+      if (!courseObj) return null;
+      const isPgaTied = PGA_TIED_IDS.has(courseObj.id) || /\b(tpc|pga|lpga|pinehurst|bethpage|whistling|erin hills|chambers bay|bandon dunes|pebble beach|harbour town|sawgrass)\b/i.test(courseObj.name);
+      if (!IG_HUBS.has(courseObj.hub) && !isPgaTied) return null;
+      if (VERIFIED_INSTAGRAM[courseObj.id]) return VERIFIED_INSTAGRAM[courseObj.id];
+      const q = encodeURIComponent(`${courseObj.name} ${courseObj.city}`);
+      return `https://www.instagram.com/explore/search/keyword/?q=${q}`;
+    }
+
     function renderTeeTimeCard(item) {
       const isSaved = state.savedIds.has(item.id);
       const walkSavings = (item.cartPrice !== null && item.walkPrice !== null)
@@ -1507,10 +3373,17 @@
 
         <div class="flex items-center justify-between gap-2 pt-2 border-t border-slate-100">
           <span class="text-xs text-slate-500 truncate">${walkSavings ? `Save $${walkSavings} walking · ` : ''}${item.note || ''}</span>
-          <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700 transition">
-            <span>Book on ${item.source}</span>
-            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-          </a>
+          <div class="shrink-0 flex items-center gap-1.5">
+            ${(() => {
+              const cObj = COURSES.find(x => x.id === item.courseId);
+              const igUrl = getInstagramUrl(cObj);
+              return igUrl ? `<a href="${igUrl}" target="_blank" rel="noopener noreferrer" title="Course Instagram" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-pink-200 bg-pink-50 text-pink-700 text-xs font-semibold hover:bg-pink-100 transition"><span>IG</span><i data-lucide="external-link" class="w-3 h-3"></i></a>` : '';
+            })()}
+            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700 transition">
+              <span>Book on ${item.source}</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
         </div>
       `;
 
@@ -1534,7 +3407,7 @@
 
     function renderKPIs(filteredCourses, filteredSlots) {
       const hubInfo = HUBS[state.hub];
-      const isFlorida = ['wgv', 'jax', 'orl'].includes(state.hub);
+      const isFlorida = ['wgv', 'jax', 'gnv', 'orl', 'tpa', 'pbc', 'fll', 'mia', 'atl', 'sav', 'aug', 'myr', 'chs', 'sop', 'rdu', 'bna', 'msy', 'dtw', 'tvc', 'mke'].includes(state.hub);
       const heroImg = document.getElementById('heroBannerImg');
       const thumbImg = document.getElementById('heroThumbImg');
       const badgeEl = document.getElementById('heroRegionBadge');
@@ -1578,9 +3451,11 @@
       filteredCourses.forEach(c => {
         const tr = document.createElement('tr');
         tr.className = 'hover:bg-slate-50 transition';
+        const igUrl = getInstagramUrl(c);
+        const igBadge = igUrl ? ` <a href="${igUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs font-medium border border-pink-200 bg-pink-50 text-pink-700 hover:bg-pink-100 transition">Instagram</a>` : '';
         const linksHtml = c.links.map(l =>
           `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs font-medium border ${getSourceBadgeColor(l.source)} hover:opacity-80">${l.source} <i data-lucide="external-link" class="w-3 h-3"></i></a>`
-        ).join(' ');
+        ).join(' ') + igBadge;
 
         tr.innerHTML = `
           <td class="py-3 px-4">

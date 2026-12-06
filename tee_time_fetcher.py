@@ -2,18 +2,19 @@
 """
 Real-Time Tee Time Fetcher for GreenFeeFinder (GreenFeeFinder.com)
 --------------------------------------------------------------------
-Automatically reads all 1,207+ courses from index.html, scrapes live tee times
-across GolfNow, Teesnap, Chronogolf, and Course Direct pages via Playwright,
-and merges fresh results into tee_times_export.json (auto-loaded on page load).
+Automatically reads courses from index.html, filters strictly to live
+booking-engine URLs (GolfNow, Teesnap, Chronogolf, ForeUP), scrapes live
+tee times via Playwright in fast <5-minute rotating batches, and merges
+fresh results into tee_times_export.json (auto-loaded on page load).
 
 Setup (run once locally):
     pip install playwright
     playwright install chromium
 
 Usage:
-    python3 tee_time_fetcher.py                   # Refresh rotating batch (up to 45 courses, 7 days)
+    python3 tee_time_fetcher.py                   # Rotating batch (18 live-engine courses, 5 days)
     python3 tee_time_fetcher.py --hubs wgv,jax    # Refresh specific hub(s)
-    python3 tee_time_fetcher.py --all --days 14   # Full 14-day refresh across all scrapable courses
+    python3 tee_time_fetcher.py --all --days 7    # Refresh all live-engine courses
     python3 tee_time_fetcher.py --dry-run         # Parse index.html and print coverage stats
 """
 
@@ -25,9 +26,15 @@ from pathlib import Path
 
 HTML_FILE = Path("index.html")
 OUTPUT_FILE = Path("tee_times_export.json")
+LIVE_ENGINE_DOMAINS = ("golfnow.com", "teesnap.net", "chronogolf", "chrono.golf", "foreupsoftware.com", "foreup")
 
 
-def parse_courses_from_html(html_path: Path) -> list[dict]:
+def is_live_engine_url(url: str) -> bool:
+    u = (url or "").lower()
+    return any(k in u for k in LIVE_ENGINE_DOMAINS)
+
+
+def parse_courses_from_html(html_path: Path) -> tuple[list[dict], int]:
     html = html_path.read_text(encoding="utf-8")
     start = html.find("const COURSES = [")
     end = html.find("];", start)
@@ -36,7 +43,7 @@ def parse_courses_from_html(html_path: Path) -> list[dict]:
     block = html[start:end]
 
     id_matches = list(re.finditer(r"id:\s*'([^']+)'", block))
-    courses = []
+    live_courses = []
     for idx, m in enumerate(id_matches):
         cid = m.group(1)
         chunk_end = id_matches[idx + 1].start() if idx + 1 < len(id_matches) else len(block)
@@ -47,13 +54,17 @@ def parse_courses_from_html(html_path: Path) -> list[dict]:
         links = re.findall(r"source:\s*'([^']+)'\s*,\s*url:\s*'([^']+)'", chunk)
         if not hm or not links:
             continue
-        # Prefer GolfNow / Teesnap / Chronogolf URLs for structured scraping, else first direct URL
-        chosen_src, chosen_url = links[0]
+
+        chosen = None
         for src, url in links:
-            if any(k in url.lower() for k in ("golfnow.com", "teesnap.net", "chronogolf", "chrono.golf")):
-                chosen_src, chosen_url = src, url
+            if is_live_engine_url(url):
+                chosen = (src, url)
                 break
-        courses.append({
+        if not chosen:
+            continue
+
+        chosen_src, chosen_url = chosen
+        live_courses.append({
             "id": cid,
             "hub": hm.group(1),
             "course": nm.group(1)[1:-1].replace("\\'", "'").replace('\\"', '"') if nm else cid,
@@ -61,7 +72,7 @@ def parse_courses_from_html(html_path: Path) -> list[dict]:
             "source": chosen_src,
             "facility_url": chosen_url,
         })
-    return courses
+    return live_courses, len(id_matches)
 
 
 def parse_price(text: str):
@@ -69,18 +80,28 @@ def parse_price(text: str):
     return float(match.group(1)) if match else None
 
 
-def scrape_facility_for_date(page, facility: dict, target_date: date) -> list[dict]:
+def scrape_facility_for_date(page, facility: dict, target_date: date) -> tuple[list[dict], str]:
     date_str = target_date.strftime("%Y-%m-%d")
     base_url = facility["facility_url"]
     sep = "&" if "?" in base_url else "?"
-    url = f"{base_url}{sep}date={date_str}" if ("golfnow" in base_url or "teesnap" in base_url) else base_url
+    url = f"{base_url}{sep}date={date_str}" if ("golfnow" in base_url.lower() or "teesnap" in base_url.lower()) else base_url
     results = []
 
     try:
-        page.goto(url, wait_until="domcontentloaded", timeout=22000)
-        page.wait_for_timeout(2000)
+        page.goto(url, wait_until="domcontentloaded", timeout=15000)
+        page.wait_for_timeout(1200)
 
-        selectors = "[data-testid='tee-time-card'], .tee-time-card, .tt-row, .teetime-row, [class*='TeeTime']"
+        title_lower = (page.title() or "").lower()
+        body_head = (page.locator("body").inner_text(timeout=3000) or "")[:500].lower()
+        if any(sig in title_lower or sig in body_head for sig in (
+            "just a moment", "attention required", "access denied", "verify you are human", "cloudflare"
+        )):
+            return [], "blocked"
+
+        selectors = (
+            "[data-testid='tee-time-card'], .tee-time-card, .tt-row, .teetime-row, "
+            "[class*='TeeTime'], .teetime, [data-testid*='teetime'], .time-tile, .booking-slot"
+        )
         cards = page.locator(selectors)
         count = min(cards.count(), 25)
 
@@ -104,81 +125,115 @@ def scrape_facility_for_date(page, facility: dict, target_date: date) -> list[di
                 "url": url,
                 "distance": facility["distance"],
             })
+        return results, ("ok" if results else "empty")
     except Exception as exc:
         print(f"Skipping {facility['course']} ({date_str}): {exc}")
-
-    return results
+        return [], "error"
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--hubs", default="", help="Comma-separated hub IDs (e.g. wgv,jax,lax)")
-    parser.add_argument("--days", type=int, default=7, help="Days ahead to scrape (default: 7)")
-    parser.add_argument("--max-courses", type=int, default=45, help="Max courses per run (default: 45)")
-    parser.add_argument("--all", action="store_true", help="Scrape all courses without cap")
+    parser.add_argument("--days", type=int, default=5, help="Days ahead to scrape (default: 5)")
+    parser.add_argument("--max-courses", type=int, default=18, help="Max courses per run (default: 18)")
+    parser.add_argument("--all", action="store_true", help="Scrape all live-engine courses without cap")
     parser.add_argument("--dry-run", action="store_true", help="Parse index.html and exit")
     args = parser.parse_args()
 
-    all_courses = parse_courses_from_html(HTML_FILE)
+    live_courses, total_courses = parse_courses_from_html(HTML_FILE)
     if args.hubs:
         hub_set = {h.strip() for h in args.hubs.split(",") if h.strip()}
-        targets = [c for c in all_courses if c["hub"] in hub_set]
+        targets = [c for c in live_courses if c["hub"] in hub_set]
     else:
-        targets = all_courses
+        targets = live_courses
 
     if not args.all and len(targets) > args.max_courses:
-        # Rotate slice based on current hour so 30-min cron cycles through all hubs
-        slot = (datetime.now(timezone.utc).timetuple().tm_yday * 48 + datetime.now(timezone.utc).hour * 2)
+        now = datetime.now(timezone.utc)
+        slot = now.timetuple().tm_yday * 48 + now.hour * 2 + (1 if now.minute >= 30 else 0)
         start_idx = (slot * args.max_courses) % len(targets)
         targets = (targets[start_idx:] + targets[:start_idx])[:args.max_courses]
 
-    gn_count = sum(1 for c in all_courses if "golfnow.com" in c["facility_url"].lower())
-    ts_count = sum(1 for c in all_courses if "teesnap.net" in c["facility_url"].lower())
-    print(f"Loaded {len(all_courses)} courses from {HTML_FILE} (GolfNow: {gn_count}, Teesnap: {ts_count}) | Batch: {len(targets)} courses x {args.days} days")
+    gn_count = sum(1 for c in live_courses if "golfnow.com" in c["facility_url"].lower())
+    cg_count = sum(1 for c in live_courses if "chronogolf" in c["facility_url"].lower() or "chrono.golf" in c["facility_url"].lower())
+    ts_count = sum(1 for c in live_courses if "teesnap.net" in c["facility_url"].lower())
+    fu_count = sum(1 for c in live_courses if "foreup" in c["facility_url"].lower())
+
+    print(
+        f"Total courses: {total_courses} | Live-engine scrapable: {len(live_courses)} "
+        f"(GolfNow: {gn_count}, Chronogolf: {cg_count}, Teesnap: {ts_count}, ForeUP: {fu_count}) | "
+        f"Batch: {len(targets)} courses x {args.days} days"
+    )
     if args.dry_run:
         return
 
-    # Load existing tee_times_export.json to merge & retain fresh rows from other hubs
+    new_rows = []
+    courses_with_slots = set()
+    blocked_courses = set()
+    error_courses = set()
+    start = date.today()
+
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+        )
+        page = context.new_page()
+
+        for facility in targets:
+            facility_blocked = False
+            for offset in range(args.days):
+                target = start + timedelta(days=offset)
+                rows, status = scrape_facility_for_date(page, facility, target)
+                if status == "blocked":
+                    blocked_courses.add(facility["id"])
+                    facility_blocked = True
+                    print(f"Blocked on {facility['course']} ({facility['source']}); skipping remaining days")
+                    break
+                elif status == "error":
+                    error_courses.add(facility["id"])
+                elif rows:
+                    courses_with_slots.add(facility["id"])
+                    new_rows.extend(rows)
+                    print(f"{target} | {facility['course']}: {len(rows)} slots")
+            if facility_blocked:
+                continue
+
+        browser.close()
+
+    # Merge with existing tee_times_export.json: keep unexpired rows for non-refreshed OR blocked courses
     existing_rows = []
     if OUTPUT_FILE.exists():
         try:
             prev = json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))
             today_str = date.today().isoformat()
-            refreshed_ids = {c["id"] for c in targets}
+            replace_ids = courses_with_slots
             existing_rows = [
                 r for r in (prev.get("teeTimes") or [])
-                if r.get("date", "") >= today_str and r.get("courseId") not in refreshed_ids
+                if r.get("date", "") >= today_str and r.get("courseId") not in replace_ids
             ]
         except Exception:
             existing_rows = []
 
-    new_rows = []
-    start = date.today()
-    from playwright.sync_api import sync_playwright
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        context = browser.new_context(
-            user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
-        )
-        page = context.new_page()
-
-        for offset in range(args.days):
-            target = start + timedelta(days=offset)
-            for facility in targets:
-                rows = scrape_facility_for_date(page, facility, target)
-                new_rows.extend(rows)
-                if rows:
-                    print(f"{target} | {facility['course']}: {len(rows)} slots")
-
-        browser.close()
-
     merged = existing_rows + new_rows
+    stats = {
+        "totalCoursesInApp": total_courses,
+        "scrapableLiveEngineCourses": len(live_courses),
+        "batchCourses": len(targets),
+        "daysAhead": args.days,
+        "coursesWithLiveSlots": len(courses_with_slots),
+        "coursesBlocked": len(blocked_courses),
+        "coursesErrored": len(error_courses),
+        "newSlotsScraped": len(new_rows),
+        "totalLiveSlotsStored": len(merged),
+    }
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "stats": stats,
         "teeTimes": merged,
     }
     OUTPUT_FILE.write_text(json.dumps(payload, indent=2), encoding="utf-8")
-    print(f"\nSaved {len(merged)} total tee times ({len(new_rows)} new) to {OUTPUT_FILE.resolve()}")
+    print(f"Summary: {json.dumps(stats)}")
 
 
 if __name__ == "__main__":

@@ -94,7 +94,8 @@ def scrape_facility_for_date(page, facility: dict, target_date: date) -> tuple[l
         title_lower = (page.title() or "").lower()
         body_head = (page.locator("body").inner_text(timeout=3000) or "")[:500].lower()
         if any(sig in title_lower or sig in body_head for sig in (
-            "just a moment", "attention required", "access denied", "verify you are human", "cloudflare"
+            "just a moment", "attention required", "access denied", "verify you are human", "cloudflare",
+            "your request was blocked"
         )):
             return [], "blocked"
 

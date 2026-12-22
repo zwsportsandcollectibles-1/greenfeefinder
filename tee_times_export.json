@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T22:40:29.491319+00:00",
+  "updatedAt": "2026-12-22T23:36:40.756031+00:00",
   "stats": {
     "totalCoursesInApp": 1207,
     "scrapableLiveEngineCourses": 94,
     "batchCourses": 18,
     "daysAhead": 5,
-    "coursesWithLiveSlots": 1,
+    "coursesWithLiveSlots": 0,
     "coursesBlocked": 0,
     "coursesErrored": 0,
-    "newSlotsScraped": 10,
+    "newSlotsScraped": 0,
     "totalLiveSlotsStored": 10
   },
   "teeTimes": [

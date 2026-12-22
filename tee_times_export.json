@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:43:47.934701+00:00",
+  "updatedAt": "2026-12-22T21:36:17.097109+00:00",
   "stats": {
     "totalCoursesInApp": 1207,
     "scrapableLiveEngineCourses": 94,
@@ -7,7 +7,7 @@
     "daysAhead": 5,
     "coursesWithLiveSlots": 0,
     "coursesBlocked": 0,
-    "coursesErrored": 1,
+    "coursesErrored": 0,
     "newSlotsScraped": 0,
     "totalLiveSlotsStored": 125
   },

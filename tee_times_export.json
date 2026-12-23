@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:36:40.756031+00:00",
+  "updatedAt": "2026-12-23T00:58:56.007082+00:00",
   "stats": {
     "totalCoursesInApp": 1207,
     "scrapableLiveEngineCourses": 94,
@@ -9,33 +9,9 @@
     "coursesBlocked": 0,
     "coursesErrored": 0,
     "newSlotsScraped": 0,
-    "totalLiveSlotsStored": 10
+    "totalLiveSlotsStored": 8
   },
   "teeTimes": [
-    {
-      "hub": "lbb",
-      "course": "Reese Golf Center",
-      "courseId": "reese-gc-lbb",
-      "date": "2026-12-22",
-      "time": "4:44 PM",
-      "cartPrice": 26.79,
-      "walkPrice": null,
-      "source": "Course Direct",
-      "url": "https://reesegolfcenter.teesnap.net/?date=2026-12-22",
-      "distance": 10.0
-    },
-    {
-      "hub": "lbb",
-      "course": "Reese Golf Center",
-      "courseId": "reese-gc-lbb",
-      "date": "2026-12-22",
-      "time": "4:52 PM",
-      "cartPrice": 26.79,
-      "walkPrice": null,
-      "source": "Course Direct",
-      "url": "https://reesegolfcenter.teesnap.net/?date=2026-12-22",
-      "distance": 10.0
-    },
     {
       "hub": "lbb",
       "course": "Reese Golf Center",

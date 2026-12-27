@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-27T11:40:17.117444+00:00",
+  "updatedAt": "2026-12-27T12:47:47.382470+00:00",
   "stats": {
     "totalCoursesInApp": 1207,
     "scrapableLiveEngineCourses": 94,
     "batchCourses": 18,
     "daysAhead": 5,
-    "coursesWithLiveSlots": 0,
+    "coursesWithLiveSlots": 1,
     "coursesBlocked": 0,
     "coursesErrored": 0,
-    "newSlotsScraped": 0,
-    "totalLiveSlotsStored": 100
+    "newSlotsScraped": 95,
+    "totalLiveSlotsStored": 95
   },
   "teeTimes": [
     {
@@ -17,18 +17,6 @@
       "course": "Reese Golf Center",
       "courseId": "reese-gc-lbb",
       "date": "2026-12-27",
-      "time": "8:00 AM",
-      "cartPrice": 44.35,
-      "walkPrice": null,
-      "source": "Course Direct",
-      "url": "https://reesegolfcenter.teesnap.net/?date=2026-12-27",
-      "distance": 10.0
-    },
-    {
-      "hub": "lbb",
-      "course": "Reese Golf Center",
-      "courseId": "reese-gc-lbb",
-      "date": "2026-12-27",
       "time": "8:10 AM",
       "cartPrice": 44.35,
       "walkPrice": null,
@@ -250,18 +238,6 @@
       "walkPrice": null,
       "source": "Course Direct",
       "url": "https://reesegolfcenter.teesnap.net/?date=2026-12-27",
-      "distance": 10.0
-    },
-    {
-      "hub": "lbb",
-      "course": "Reese Golf Center",
-      "courseId": "reese-gc-lbb",
-      "date": "2026-12-28",
-      "time": "8:00 AM",
-      "cartPrice": 44.35,
-      "walkPrice": null,
-      "source": "Course Direct",
-      "url": "https://reesegolfcenter.teesnap.net/?date=2026-12-28",
       "distance": 10.0
     },
     {
@@ -497,18 +473,6 @@
       "course": "Reese Golf Center",
       "courseId": "reese-gc-lbb",
       "date": "2026-12-29",
-      "time": "8:00 AM",
-      "cartPrice": 44.35,
-      "walkPrice": null,
-      "source": "Course Direct",
-      "url": "https://reesegolfcenter.teesnap.net/?date=2026-12-29",
-      "distance": 10.0
-    },
-    {
-      "hub": "lbb",
-      "course": "Reese Golf Center",
-      "courseId": "reese-gc-lbb",
-      "date": "2026-12-29",
       "time": "8:10 AM",
       "cartPrice": 44.35,
       "walkPrice": null,
@@ -737,18 +701,6 @@
       "course": "Reese Golf Center",
       "courseId": "reese-gc-lbb",
       "date": "2026-12-30",
-      "time": "8:00 AM",
-      "cartPrice": 44.35,
-      "walkPrice": null,
-      "source": "Course Direct",
-      "url": "https://reesegolfcenter.teesnap.net/?date=2026-12-30",
-      "distance": 10.0
-    },
-    {
-      "hub": "lbb",
-      "course": "Reese Golf Center",
-      "courseId": "reese-gc-lbb",
-      "date": "2026-12-30",
       "time": "8:10 AM",
       "cartPrice": 44.35,
       "walkPrice": null,
@@ -970,18 +922,6 @@
       "walkPrice": null,
       "source": "Course Direct",
       "url": "https://reesegolfcenter.teesnap.net/?date=2026-12-30",
-      "distance": 10.0
-    },
-    {
-      "hub": "lbb",
-      "course": "Reese Golf Center",
-      "courseId": "reese-gc-lbb",
-      "date": "2026-12-31",
-      "time": "8:00 AM",
-      "cartPrice": 44.35,
-      "walkPrice": null,
-      "source": "Course Direct",
-      "url": "https://reesegolfcenter.teesnap.net/?date=2026-12-31",
       "distance": 10.0
     },
     {
